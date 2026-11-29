@@ -1,7 +1,7 @@
 # Kit README — mode d'emploi
 
 **Date** : 2026-10-03
-**Dernière révision** : 2026-11-28
+**Dernière révision** : 2026-11-29
 **Statut** : généré par `scripts/readme-kit.mjs` (dépôt du site) à chaque déploiement — ne pas éditer à la main
 **Référencé par** : `.github/workflows/deploy.yml` du site (job « README de l'org »), `readme-kit/README.md` du site
 
@@ -63,6 +63,29 @@ tampons « Software · … » et « Hardware · … ».
 
 GitHub met en cache les images des README : après un build, un badge peut montrer l'ancienne valeur
 pendant quelques minutes.
+
+**Une affiche provisoire, en attendant la sienne.** La fiche d'un produit exige une affiche
+(`poster:` de `9_Assets/zurp.yml`), mais le style des affiches n'est pas encore décidé. En attendant,
+le site sert des **affiches provisoires** : des plans d'ingénieur ratés, avec cartouche, cotes et
+tampon « APPROVED », sous le slogan « Trust me, I'm an engineer ». Carrées, 1200 px de
+côté, en WebP, elles sont redessinées à chaque build du site, à ces adresses :
+
+- https://zurp-embedded.github.io/brand/placeholders/square-wheel-bicycle.webp (Bicycle, square-wheeled)
+- https://zurp-embedded.github.io/brand/placeholders/half-bridge.webp (Bridge, phase 1 of 1)
+- https://zurp-embedded.github.io/brand/placeholders/locked-gear-train.webp (Gear train, infinite torque)
+- https://zurp-embedded.github.io/brand/placeholders/upside-down-rocket.webp (Launch vehicle, inverted)
+- https://zurp-embedded.github.io/brand/placeholders/self-fed-pipe.webp (Coolant loop, fully closed)
+
+Pour en poser une dans un dépôt qui n'a pas encore son affiche :
+
+1. choisis-en une et télécharge-la depuis son adresse (plusieurs produits peuvent prendre la même) ;
+2. pose-la dans le dépôt en `9_Assets/<produit>.webp`, le chemin que l'en-tête du README attend
+   (ci-dessus) ;
+3. nomme-la dans la fiche : `poster: <produit>.webp` (le chemin est relatif à `9_Assets/`).
+
+Elles sont **provisoires** : quand le style des affiches sera décidé, l'affiche définitive du produit
+remplacera ce fichier, au même chemin, sans toucher à la fiche ni au README. Le site ne copie rien dans
+les dépôts : chaque dépôt pose la sienne. Ces adresses sont stables, elles ne changent pas de nom.
 
 **Un bloc collé avant cette version** (affiche et badge de statut seulement, ou avec l'ancien badge
 de licence de GitHub, `![licence](https://img.shields.io/github/license/…)`) : **recolle-le une
@@ -230,7 +253,7 @@ fichier de plus de 100 Mo.
 | `6_Driver/` | drivers (INDI, ASCOM…) | Les drivers. |
 | `7_Docs/` | documentation du projet : protocole, notes de conception | La documentation du projet ; le README racine reste la porte d'entrée. |
 | `8_References/` | documents de référence externes (normes, projets amont) | Ce que le projet consulte, pas ce qu'il produit. |
-| `9_Assets/` | images des README et de la doc ; vitrine du site (`zurp.yml` + affiche) ; manuel du produit, publié par le site (`manual/`, § 7) | Les ressources pour l'extérieur, et la vitrine lue par le site. |
+| `9_Assets/` | images des README et de la doc ; vitrine du site (`zurp.yml` + affiche, ou une affiche provisoire du site en attendant la sienne : § 2) ; manuel du produit, publié par le site (`manual/`, § 7) | Les ressources pour l'extérieur, et la vitrine lue par le site. |
 
 ### Fichiers de carte (`1_Board/`)
 
