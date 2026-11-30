@@ -34,6 +34,15 @@ Welcome to DIY hell. We build embedded systems with the discipline of a space ag
 </tr>
 </table>
 
+#### Tools
+
+<table>
+<tr>
+<td width="112"><a href="https://zurp-embedded.github.io/zurp-o-matic/"><img src="https://zurp-embedded.github.io/brand/posters/zurp-o-matic.webp" alt="zurp-o-matic poster" width="100"></a></td>
+<td><b><a href="https://zurp-embedded.github.io/zurp-o-matic/">zurp-o-matic</a></b> — Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs. <a href="https://github.com/zUrp-Embedded/zUrp-O-matic"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
+</tr>
+</table>
+
 ### Released ✅
 
 *Soon ©️*

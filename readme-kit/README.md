@@ -228,6 +228,7 @@ site déployé.
 | Produit | En-tête à coller | Dépôt GitHub | Carte d'aperçu à téléverser |
 |---|---|---|---|
 | libcoadd | [`repos/libcoadd.md`](repos/libcoadd.md) | [zUrp-Embedded/libcoadd](https://github.com/zUrp-Embedded/libcoadd) | https://zurp-embedded.github.io/brand/social/libcoadd.jpg |
+| zurp-o-matic | [`repos/zurp-o-matic.md`](repos/zurp-o-matic.md) | [zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic) | https://zurp-embedded.github.io/brand/social/zurp-o-matic.jpg |
 
 ## 4. Avatar de l'organisation
 
