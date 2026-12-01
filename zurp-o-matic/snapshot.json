@@ -1,0 +1,357 @@
+{
+  "contract": 8,
+  "source": "github",
+  "org": "zUrp-Embedded",
+  "read": "GitHub (zUrp-Embedded, authenticated)",
+  "products": [
+    {
+      "slug": "libcoadd",
+      "origin": "repository libcoadd",
+      "name": "libcoadd",
+      "section": "libraries",
+      "status": "wip",
+      "tagline": "Placeholder entry for the zUrp Embedded catalogue.",
+      "slogan": "Placeholder",
+      "category": "Library",
+      "description": [
+        "Placeholder entry. The real description comes later."
+      ],
+      "posterAlt": "Provisional poster: an engineering drawing of a bicycle with square wheels, stamped APPROVED, under the slogan “Trust me, I'm an engineer”.",
+      "accent": "#4a6fa5",
+      "measurements": {
+        "illustrative": true,
+        "conditions": {
+          "machine": "Lorem Ipsum workstation, 8 cores at 3.0 GHz",
+          "runs": 10,
+          "statistic": "median",
+          "date": "2026-11-29",
+          "commit": "deadbee"
+        },
+        "results": [
+          {
+            "quantity": "Coadd time, 100 frames of 4096 × 4096",
+            "value": 1.8,
+            "unit": "s",
+            "protocol": "BENCHMARKS.md#lorem",
+            "reference": {
+              "name": "Lorem Stack 1.0",
+              "value": 4.5,
+              "better": "lower"
+            }
+          },
+          {
+            "quantity": "Peak memory, same stack",
+            "value": 410,
+            "unit": "MB",
+            "protocol": "BENCHMARKS.md#lorem",
+            "reference": {
+              "name": "Ipsum Coadd 2.3",
+              "value": 290,
+              "better": "lower"
+            }
+          },
+          {
+            "quantity": "Sigma-clipping rejection pass",
+            "value": 0.6,
+            "unit": "s",
+            "protocol": "BENCHMARKS.md#ipsum"
+          }
+        ]
+      },
+      "fileStatus": [
+        {
+          "state": "done",
+          "text": "Lorem ipsum — mean and median stacking of aligned frames."
+        },
+        {
+          "state": "in-progress",
+          "text": "Dolor sit amet — sigma-clipped rejection."
+        },
+        {
+          "state": "not-started",
+          "text": "Consectetur — drizzle."
+        },
+        {
+          "state": "out-of-scope",
+          "text": "Adipiscing — frame registration; frames come in already aligned."
+        }
+      ],
+      "installCommand": "cargo add --git https://github.com/zUrp-Embedded/libcoadd coadd",
+      "repo": "https://github.com/zUrp-Embedded/libcoadd",
+      "release": null,
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "artifacts": null,
+      "repoFiles": {
+        "LICENSE-HARDWARE": null
+      },
+      "manual": null,
+      "posterPath": "9_Assets/libcoadd.webp",
+      "posterFile": "libcoadd.webp"
+    },
+    {
+      "slug": "starust",
+      "origin": "repository starust",
+      "name": "starust",
+      "section": "libraries",
+      "status": "wip",
+      "tagline": "A Rust toolkit for astrophotography, from the camera's raw FITS frame to the linear stack.",
+      "slogan": "The same result, to the bit.",
+      "category": "Rust library",
+      "description": [
+        "starust prepares the raw frames (dark, hot pixels, demosaicing), detects and measures the stars, aligns and stacks live, during the session, and solves the astrometry. Each stage is an independent library, and five command-line tools drive them.",
+        "Its ground rule is the bit: the same computation returns exactly the same bits on 1 thread as on N threads, on the portable path as on the vectorized paths (SSE4.1, AVX2, NEON), and on the CPU as on the GPU (CUDA today; Metal in progress).",
+        "It aims at speed on consumer hardware, from the Raspberry Pi 5 to a PC with an NVIDIA card, and it is proven on real machines: Intel and AMD x86, Apple M1, Raspberry Pi 5, and NVIDIA cards. It is a prototype, version 0.1.0, not published yet."
+      ],
+      "posterAlt": "A failed engineering drawing of a launch vehicle mounted upside down on its pad, nose cone on the ground and flames pointing at the sky, stamped APPROVED, signed without looking.",
+      "accent": "#e8641b",
+      "measurements": {
+        "conditions": {
+          "machine": "Intel Core i7-7700HQ, 4 cores / 8 threads, laptop, Linux",
+          "runs": 1,
+          "statistic": "Total over the measurement window divided by the frames received; median for the latency",
+          "date": "2026-11-25",
+          "commit": "516779d"
+        },
+        "results": [
+          {
+            "quantity": "Energy per frame at 80 % load (CPU package, net of idle)",
+            "value": 11.47,
+            "unit": "J",
+            "protocol": "BENCHMARKS.md#package-energy-per-frame",
+            "reference": {
+              "name": "ALS (Python, als-app fork)",
+              "value": 14.31,
+              "better": "lower"
+            }
+          },
+          {
+            "quantity": "DRAM energy per frame at 80 % load (net of idle)",
+            "value": 0.44,
+            "unit": "J",
+            "protocol": "BENCHMARKS.md#dram-energy-per-frame",
+            "reference": {
+              "name": "ALS (Python, als-app fork)",
+              "value": 0.83,
+              "better": "lower"
+            }
+          },
+          {
+            "quantity": "Frames processed per second at 80 % load",
+            "value": 2.53,
+            "unit": "frames/s",
+            "protocol": "BENCHMARKS.md#frames-per-second",
+            "reference": {
+              "name": "ALS (Python, als-app fork)",
+              "value": 1.56,
+              "better": "higher"
+            }
+          },
+          {
+            "quantity": "Median live latency at 80 % load",
+            "value": 320.2,
+            "unit": "ms",
+            "protocol": "BENCHMARKS.md#median-live-latency"
+          },
+          {
+            "quantity": "Peak memory (RSS) at 80 % load",
+            "value": 664,
+            "unit": "MB",
+            "protocol": "BENCHMARKS.md#peak-memory"
+          }
+        ]
+      },
+      "fileStatus": [
+        {
+          "state": "done",
+          "text": "The CPU stack: preparation, star detection, alignment, registration, and accumulation with sigma rejection."
+        },
+        {
+          "state": "done",
+          "text": "Live stacking, during the session, at a given frame cadence."
+        },
+        {
+          "state": "done",
+          "text": "Bit-identical results across thread counts, SIMD paths (SSE4.1, AVX2, NEON) and platforms (x86-64 Linux and Windows, Apple M1, Raspberry Pi 5)."
+        },
+        {
+          "state": "done",
+          "text": "The CUDA path on NVIDIA cards, bit-identical to the CPU (proven on Pascal and Blackwell)."
+        },
+        {
+          "state": "done",
+          "text": "The hot-pixel map."
+        },
+        {
+          "state": "done",
+          "text": "FITS reading."
+        },
+        {
+          "state": "done",
+          "text": "starsolve's `solve` (plate solving) and `bench` commands, bit-for-bit equivalent to the solver of Asterion v0.5.0."
+        },
+        {
+          "state": "in-progress",
+          "text": "The Metal path on Apple Silicon (bit-identical prototype, being integrated)."
+        },
+        {
+          "state": "in-progress",
+          "text": "Reducing the memory footprint."
+        },
+        {
+          "state": "in-progress",
+          "text": "starsolve's index generator, `starindex`."
+        },
+        {
+          "state": "not-started",
+          "text": "Rendering (stretch, colour, display)."
+        },
+        {
+          "state": "not-started",
+          "text": "Release binaries for each platform."
+        },
+        {
+          "state": "not-started",
+          "text": "A starsolve command line aligned with the other starust tools (`--threads`, `--config`, `--output`, `--record`)."
+        },
+        {
+          "state": "out-of-scope",
+          "text": "AMD GPU acceleration; AMD cards run on the CPU path."
+        },
+        {
+          "state": "out-of-scope",
+          "text": "macOS on Intel."
+        },
+        {
+          "state": "out-of-scope",
+          "text": "Image reading in starsolve (that is the job of `startract`), ASTAP files, and deep-sky object catalogs."
+        }
+      ],
+      "installCommand": "cargo add --git https://github.com/zUrp-Embedded/starust-foo starstack",
+      "repo": "https://github.com/zUrp-Embedded/starust",
+      "release": null,
+      "license": null,
+      "artifacts": null,
+      "repoFiles": {
+        "LICENSE-HARDWARE": null
+      },
+      "manual": null,
+      "posterPath": "9_Assets/starust.webp",
+      "posterFile": "starust.webp"
+    },
+    {
+      "slug": "zurp-o-matic",
+      "origin": "repository zUrp-O-matic",
+      "name": "zurp-o-matic",
+      "section": "tools",
+      "status": "wip",
+      "tagline": "Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs.",
+      "slogan": "Your repositories are the catalog.",
+      "category": "Tool",
+      "description": [
+        "zurp-o-matic reads the public repositories of a GitHub organisation, validates the sheet each project keeps in its own repository, and hands the catalog to the organisation's Astro site. From the same catalog, it generates the organisation README and the header block of each project README.",
+        "It renders nothing: the pages are the site's own. It checks what is about to be published, and refuses to publish a catalog that was not read from GitHub."
+      ],
+      "posterAlt": "A technical drawing of a coolant loop whose outlet runs straight back into its own inlet, driven by a pump and captioned \"Coolant loop, fully closed\".",
+      "accent": "#e8641b",
+      "measurements": {
+        "conditions": {
+          "machine": "The zurp-o-matic repository and its fleet, against one lazy human",
+          "runs": 28,
+          "statistic": "median",
+          "date": "2026-12-01",
+          "commit": "5a1a1143912df75e710cb958b986beb75ebdd8e3"
+        },
+        "results": [
+          {
+            "quantity": "Documentation kept up to date",
+            "value": 100,
+            "unit": "%",
+            "protocol": "9_Assets/MEASUREMENTS.md#documentation-kept-up-to-date",
+            "reference": {
+              "name": "Lazy human",
+              "value": 0.2,
+              "better": "higher"
+            }
+          }
+        ]
+      },
+      "fileStatus": [
+        {
+          "state": "done",
+          "text": "One configuration file per organisation (zurp-o-matic.yml)"
+        },
+        {
+          "state": "done",
+          "text": "One product schema, extended by the organisation"
+        },
+        {
+          "state": "done",
+          "text": "The manual delivered as written; release files read by declared kinds"
+        },
+        {
+          "state": "done",
+          "text": "Kit URLs checked against the built site; a publication gate"
+        },
+        {
+          "state": "done",
+          "text": "One model of problem, a strict mode, a comparison with the last deployment"
+        },
+        {
+          "state": "done",
+          "text": "Manual languages, the H1 rule and the report: moved out of the engine"
+        },
+        {
+          "state": "done",
+          "text": "Propagation: a daily rebuild, a reference member workflow"
+        },
+        {
+          "state": "done",
+          "text": "The pack: the engine's folder, its own test suite, its manifest, its update rule"
+        },
+        {
+          "state": "done",
+          "text": "The member's contract generated from the schema"
+        },
+        {
+          "state": "in-progress",
+          "text": "The GitHub setup guide and the member template"
+        },
+        {
+          "state": "in-progress",
+          "text": "Two sites on one engine"
+        },
+        {
+          "state": "in-progress",
+          "text": "A project's kinds, and the upstream check in its CI"
+        },
+        {
+          "state": "out-of-scope",
+          "text": "Rendering pages: Astro does it"
+        }
+      ],
+      "repo": "https://github.com/zUrp-Embedded/zUrp-O-matic",
+      "release": null,
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "artifacts": null,
+      "repoFiles": {
+        "LICENSE-HARDWARE": null
+      },
+      "manual": null,
+      "posterPath": "9_Assets/zurp-o-matic.webp",
+      "posterFile": "zurp-o-matic.webp"
+    }
+  ],
+  "problems": [],
+  "comparison": {
+    "repo": "zUrp-Embedded/.github",
+    "file": "zurp-o-matic/snapshot.json",
+    "state": "none",
+    "products": null
+  }
+}
