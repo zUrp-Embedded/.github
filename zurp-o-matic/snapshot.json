@@ -247,6 +247,10 @@
       "name": "zurp-o-matic",
       "section": "tools",
       "status": "wip",
+      "kinds": [
+        "software"
+      ],
+      "docs": "https://github.com/zUrp-Embedded/zUrp-O-matic/blob/main/zurp-o-matic/setup/README.md",
       "tagline": "Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs.",
       "slogan": "Your repositories are the catalog.",
       "category": "Tool",
@@ -316,15 +320,19 @@
           "text": "The member's contract generated from the schema"
         },
         {
-          "state": "in-progress",
-          "text": "The GitHub setup guide and the member template"
+          "state": "done",
+          "text": "The GitHub setup guide"
         },
         {
-          "state": "in-progress",
+          "state": "done",
+          "text": "The member template"
+        },
+        {
+          "state": "done",
           "text": "Two sites on one engine"
         },
         {
-          "state": "in-progress",
+          "state": "done",
           "text": "A project's kinds, and the upstream check in its CI"
         },
         {
