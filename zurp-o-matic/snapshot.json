@@ -10,6 +10,9 @@
       "name": "libcoadd",
       "section": "libraries",
       "status": "wip",
+      "kinds": [
+        "software"
+      ],
       "tagline": "Placeholder entry for the zUrp Embedded catalogue.",
       "slogan": "Placeholder",
       "category": "Library",
@@ -97,6 +100,10 @@
       "name": "starust",
       "section": "libraries",
       "status": "wip",
+      "kinds": [
+        "software"
+      ],
+      "docs": "https://github.com/zUrp-Embedded/starust/tree/main/docs",
       "tagline": "A Rust toolkit for astrophotography, from the camera's raw FITS frame to the linear stack.",
       "slogan": "The same result, to the bit.",
       "category": "Rust library",
