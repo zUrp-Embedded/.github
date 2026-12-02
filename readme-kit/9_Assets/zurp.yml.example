@@ -1,0 +1,65 @@
+# The sheet of a project of zUrp-Embedded — readme-kit/9_Assets/zurp.yml.example of zUrp-Embedded/.github, regenerated at each
+# deployment of the site of zUrp-Embedded (https://zurp-embedded.github.io/) from its configuration.
+#
+# Copy it ONCE to 9_Assets/zurp.yml in the repository of the project, then fill it: that file is
+# the sheet the site reads, never this one.
+#
+# Each field is under a comment that says what it must be. A required field is empty: until each one
+# is filled, the site leaves the project out of its catalog, and its report — and the check of a
+# member in the CI of the project — names each field to fill. An optional field is commented out:
+# uncomment it to write it. A field that is not below is refused. The guide of the members,
+# readme-kit/README.md of zUrp-Embedded/.github, says the whole contract.
+
+# name — required; text.
+name:
+
+# section — required; text: one of `libraries`, `tools`, `future`.
+section:
+
+# status — required; text: one of `wip`, `future`, `released`.
+status:
+
+# poster — required; text: the path of the poster in `9_Assets/`, a file of one of these formats: `.png`, `.jpg`, `.jpeg`, `.webp`, `.avif`.
+poster:
+
+# kinds — optional; list of text: the natures of the project, each one of `hardware`, `firmware`, `software`, `web`, `custom` — an empty list declares none.
+# kinds:
+
+# custom — optional; text: what the project is, the label of the nature `custom`: written when `kinds` holds `custom`, and only then.
+# custom:
+
+# url — optional; text: an https:// URL, the page of the project.
+# url:
+
+# docs — optional; text: an https:// URL, the documentation of the project where it lives.
+# docs:
+
+# tagline — required; text.
+tagline:
+
+# slogan — required; text.
+slogan:
+
+# category — required; text.
+category:
+
+# description — required; list of text.
+description:
+
+# basedOn — optional; text.
+# basedOn:
+
+# posterAlt — required; text.
+posterAlt:
+
+# accent — required; text: a #rrggbb colour — it matches the regular expression `^#[0-9a-fA-F]{6}$`.
+accent:
+
+# measurements — optional; opaque: any YAML value, of the form the documentation of zUrp-Embedded gives.
+# measurements:
+
+# fileStatus — optional; opaque: any YAML value, of the form the documentation of zUrp-Embedded gives.
+# fileStatus:
+
+# installCommand — optional; opaque: any YAML value, of the form the documentation of zUrp-Embedded gives.
+# installCommand:

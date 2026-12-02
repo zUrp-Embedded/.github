@@ -3463,9 +3463,12 @@ var KINDS = Object.freeze({
   "release-receded": "notice",
   "comparison-impossible": "notice",
   "member-kit": "notice",
-  "nature-notice": "notice"
+  "nature-notice": "notice",
+  "nature-unmet": "notice",
+  "nature-unmet-blocking": "notice"
 });
 var STRICT_KINDS = Object.freeze(["product-skipped", "release-ignored", "org-left-out", "manual-left-out"]);
+var NATURE_KINDS = Object.freeze(["nature-notice", "nature-unmet", "nature-unmet-blocking"]);
 var ORGANISATION_KINDS = Object.freeze(["org-left-out", "org-notice"]);
 function problem(kind, { repo, release = null, file: file2 = null, field = null, message }) {
   if (!Object.hasOwn(KINDS, kind)) throw new Error(`zurp-o-matic: no kind of problem ${JSON.stringify(kind)}`);
@@ -3907,6 +3910,13 @@ function evaluateNatures(product, natures, releasedStatus) {
   }
   return out;
 }
+function requirementPlace(req, members2) {
+  if ("manual" in req) return `${members2.manual}/${req.manual}.<lang>.md`;
+  if ("field" in req) return members2.sheet;
+  if ("repoFile" in req) return req.repoFile;
+  return req.anyOf.map((r) => requirementPlace(r, members2)).join(" or ");
+}
+var findingPlace = (finding, members2) => finding.reason === "requirement" ? requirementPlace(finding.requirement, members2) : members2.sheet;
 
 // zurp-o-matic/config.mjs
 var CONFIG_FILE = "zurp-o-matic.yml";
@@ -24356,6 +24366,11 @@ async function readRepoFiles(backend, repo, paths) {
   }
   return out;
 }
+function requirementWhere(req, members2) {
+  if ("field" in req) return { file: members2.sheet, field: req.field };
+  if ("repoFile" in req) return { file: req.repoFile, field: null };
+  return { file: null, field: null };
+}
 async function posterImageProblem(bytes) {
   try {
     const meta3 = await sharp(bytes).metadata();
@@ -24454,7 +24469,12 @@ async function readRepoProducts(backend, { config: config2 }) {
     }
     problems.push(...manualOwn);
     for (const f of evaluateNatures(product, config2.natures, config2.readmeKit?.releasedStatus ?? null)) {
-      if (f.reason === "declaration") problems.push(problem("nature-notice", { repo: repoName, file: sheetPath, field: f.field, message: `${where}: ${f.message}` }));
+      const message = `${origin} (${findingPlace(f, config2.members)}): ${f.message}`;
+      if (f.reason === "declaration") problems.push(problem("nature-notice", { repo: repoName, file: sheetPath, field: f.field, message }));
+      if (f.reason === "requirement") {
+        const kind = f.severity === "error" ? "nature-unmet-blocking" : "nature-unmet";
+        problems.push(problem(kind, { repo: repoName, ...requirementWhere(f.requirement, config2.members), message }));
+      }
     }
     products.push({
       ...product,
@@ -24517,12 +24537,6 @@ function memberBackend(root, { org, repo }) {
     }
   };
 }
-function requirementPlace(req, config2) {
-  if ("manual" in req) return `${config2.members.manual}/${req.manual}.<lang>.md`;
-  if ("field" in req) return config2.members.sheet;
-  if ("repoFile" in req) return req.repoFile;
-  return req.anyOf.map((r) => requirementPlace(r, config2)).join(" or ");
-}
 async function checkMember({ root, config: config2, repo = basename(resolve3(root)) }) {
   const backend = memberBackend(root, { org: config2.org, repo });
   const sheet = config2.members.sheet;
@@ -24537,7 +24551,7 @@ async function checkMember({ root, config: config2, repo = basename(resolve3(roo
   const findings = [];
   const say = (severity, message) => findings.push({ severity, message });
   for (const p of problems) {
-    if (p.kind === "nature-notice") continue;
+    if (NATURE_KINDS.includes(p.kind)) continue;
     say(p.kind === "product-skipped" ? "error" : "warning", p.message);
   }
   const posterPath = product ? product.posterPath : [...backend.read.keys()].find((p) => p !== sheet) ?? null;
@@ -24558,8 +24572,7 @@ async function checkMember({ root, config: config2, repo = basename(resolve3(roo
     else if (product.status === released) status = `${where}: ${publishes}, and this project is \`${product.status}\`: every requirement of its natures is blocking`;
     else status = `${where}: ${publishes}, and this project is \`${product.status}\`: the requirements of its natures are warnings (blocking at \`${released}\`)`;
     for (const f of evaluateNatures(product, config2.natures, released)) {
-      const place = f.reason === "requirement" ? requirementPlace(f.requirement, config2) : sheet;
-      say(f.severity, `${where} (${place}): ${f.message}`);
+      say(f.severity, `${where} (${findingPlace(f, config2.members)}): ${f.message}`);
     }
   }
   return { member: true, status, findings, product };
