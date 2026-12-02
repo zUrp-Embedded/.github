@@ -1,7 +1,7 @@
 # Kit README — mode d'emploi
 
 **Date** : 2026-10-03
-**Dernière révision** : 2026-12-01
+**Dernière révision** : 2026-12-02
 **Statut** : généré par `zurp-o-matic/readme-kit.mjs` (dépôt du site) à chaque déploiement — ne pas éditer à la main
 **Référencé par** : `.github/workflows/deploy.yml` du site (job « README de l'org »), `readme-kit/README.md` du site
 
@@ -27,6 +27,26 @@ push sur `main` du site, à chaque signal `zurp-catalog` envoyé par un dépôt
 produit (son workflow de signal : release publiée, dépubliée ou supprimée, ce que le site lit du
 dépôt modifié sur `main` — § 5, « Le workflow de signal »), ou à la main (onglet **Actions** du
 site → « Deploy to GitHub Pages » → **Run workflow**).
+
+## Démarrer un projet
+
+Un nouveau projet de l'organisation commence par ce dossier. Chaque fichier ci-dessous est copié
+**une fois** dans son dépôt, puis il est au projet :
+
+1. **Sa fiche.** [`9_Assets/zurp.yml.example`](9_Assets/zurp.yml.example) (ce dossier) est l'**exemple de fiche** :
+   chaque champ que la fiche peut porter, sous un commentaire (en anglais) qui dit ce qu'il doit
+   être. Copie-le en `9_Assets/zurp.yml` du dépôt, puis remplis-le : un champ obligatoire y est
+   vide, et tant qu'il l'est, le site laisse le projet hors de son catalogue, son rapport nommant le
+   champ ; un champ facultatif y est en commentaire, à décommenter quand il s'écrit. Le site ne lit
+   jamais le fichier `.example`. Pose ensuite l'affiche que la fiche nomme (§ 2, « Une affiche
+   provisoire ») et déclare les natures du projet (§ 5, « Les natures du projet »).
+2. **Son README.** [`member-readme.md`](member-readme.md) (ce dossier) est le **squelette de
+   README** : un README presque vide, en anglais, dont les commentaires disent où coller le bloc
+   d'en-tête du produit et le bloc de pied de page (§ 2). Copie-le en `README.md` à la racine du
+   dépôt ; le reste s'écrit à la main, selon la norme du README produit (§ 2).
+3. **Ses workflows.** Le workflow de signal et l'étape
+   de CI du contrôle d'un membre, posés tels quels (§ 5, « Le workflow de signal » et « Le contrôle
+   en CI »).
 
 ## 1. README de l'organisation
 
@@ -321,51 +341,54 @@ POINTS D'ATTENTION
 ### Les natures du projet (`kinds`)
 
 La fiche (`9_Assets/zurp.yml`) dit ce qu'est le projet : ses **natures**, dans
-le champ facultatif `kinds`, une liste. Il en existe cinq, chacune avec son **exigence**, ce que le
-dépôt doit porter pour la tenir :
+le champ facultatif `kinds`, une liste. Voici celles de l'organisation, chacune avec son
+**exigence**, ce que le dépôt doit porter pour la tenir :
 
 | nature | exigence |
 |---|---|
-| `hardware` | une page `assembly` du manuel : `9_Assets/manual/assembly.<langue>.md` |
-| `firmware` | une page `setup` du manuel : `9_Assets/manual/setup.<langue>.md` |
-| `software` | une page `docs` du manuel (`9_Assets/manual/docs.<langue>.md`), **ou** le champ `docs` de la fiche |
+| `hardware` | une page `assembly` du manuel : `9_Assets/manual/assembly.<lang>.md` |
+| `firmware` | une page `setup` du manuel : `9_Assets/manual/setup.<lang>.md` |
+| `software` | au choix, une page `docs` du manuel : `9_Assets/manual/docs.<lang>.md`, **ou** le champ `docs` de la fiche |
 | `web` | le champ `url` de la fiche |
-| `custom` | aucune : la nature d'un projet que les quatre autres ne disent pas ; la fiche porte son libellé, le champ `custom` |
+| `custom` | aucune : la nature d'un projet que les autres ne disent pas ; la fiche porte son libellé, le champ `custom` |
 
 Une page du manuel tient l'exigence quand elle est lisible et pas vide une fois son en-tête `---`
-retiré ; une seule langue suffit. Trois champs facultatifs vont avec `kinds` :
+retiré ; une seule langue suffit. Des champs facultatifs vont avec `kinds` :
 
-- **`custom`** — un texte non vide, le libellé de la nature `custom` (ce qu'est le projet) : écrit
-  quand `kinds` porte `custom`, et seulement alors ;
+- **`custom`** — un texte non vide, le libellé de la nature `custom` (ce qu'est le projet) :
+  écrit quand `kinds` porte `custom`, et seulement alors ;
 - **`url`** — une adresse `https://`, la page du projet ;
 - **`docs`** — une adresse `https://`, la documentation du projet, là où elle vit.
 
 ```yaml
-kinds: [hardware, firmware]        # [] : aucune nature déclarée
-# custom: Star tracker mount       # seulement quand kinds porte custom
-# url: https://…                   # la page du projet (exigence de web)
-# docs: https://…                  # sa documentation (une des deux exigences de software)
+kinds: [<nature>, <nature>]        # des natures du tableau ; [] : aucune nature déclarée
+# custom: <ce qu'est le projet>  # seulement quand kinds porte custom
+# url: https://…                   # la page du projet
+# docs: https://…                  # sa documentation, là où elle vit
 ```
 
 Ce qu'en font le build du site et le contrôle en CI (plus bas, « Le contrôle en CI ») :
 
 - **Un champ mal formé écarte le produit**, comme tout champ de la fiche : `kinds` qui n'est pas une
-  liste ou qui porte une nature vide, `custom` vide, `url` ou `docs` qui n'est pas une adresse
-  `https://`. Le build saute le produit et son rapport nomme le champ ; le contrôle échoue.
+  liste ou qui porte une nature vide, `custom` vide, `url`
+  ou `docs` qui n'est pas une adresse `https://`. Le build saute le produit et son rapport nomme le
+  champ ; le contrôle échoue.
 - **Une faute de déclaration n'écarte pas le produit, mais fait échouer le contrôle, quel que soit
-  le statut du projet** : une nature inconnue, une nature écrite deux fois, `custom` dans `kinds`
-  sans le champ `custom`, ou le champ `custom` sans `custom` dans `kinds`. Le build publie le produit
-  avec ses natures telles qu'écrites, et son rapport signale la faute.
+  le statut du projet** : une nature inconnue, une nature écrite deux fois,
+  `custom` dans `kinds` sans le champ `custom`, ou le champ `custom` sans `custom` dans
+  `kinds`. Le build publie le produit avec ses natures telles qu'écrites, et son
+  rapport signale la faute.
 - **Une exigence non remplie ne bloque qu'au statut publié, `released`** : le contrôle
   échoue pour un projet `status: released` qui ne la tient pas, et l'écrit en
-  avertissement à tout autre statut. Le build ne la vérifie pas : il publie le produit.
+  avertissement à tout autre statut. Le build publie le produit quand même : son rapport signale
+  l'exigence non remplie, et la dit bloquante pour le contrôle au statut `released`.
 - **Aucune nature déclarée** (`kinds` absent ou vide) : un avertissement du contrôle, jamais un
   échec.
 
-**Le contrôle lit le manuel comme le moteur, pas comme le site.** Une page `docs` tient l'exigence
-de `software`, mais `docs` n'est pas un onglet du site (§ 7) : le site ne la publie pas, et son build
-la signale. De même, une page `assembly` ou `setup` écrite dans une autre langue que `en`, `fr`
-tient l'exigence de sa nature, mais le site ne la montre pas.
+**Le contrôle lit le manuel comme le moteur, pas comme le site.** Une page qu'exige une nature tient
+son exigence même quand son nom n'est pas un onglet du site (§ 7) : le site ne la publie pas, et son
+build la signale. De même, une page écrite dans une autre langue que `en`, `fr` tient
+l'exigence de sa nature, mais le site ne la montre pas.
 
 ### Les données facultatives de la fiche (`9_Assets/zurp.yml`)
 
@@ -694,8 +717,8 @@ pour tous les produits. Le voici, dans l'ordre de la page ; chaque onglet est un
   `<onglet>.<langue>.md`, avec un onglet de ce vocabulaire et une langue parmi `en`, `fr`
   (`api.en.md`, `Overview.md`, `setup.md`, `notes.en.md`…), n'est pas publié, et il est **signalé
   au build** (voir plus bas). Les images du manuel, et ce qui est rangé dans un sous-dossier, ne
-  sont pas concernés. Un tel fichier peut pourtant tenir une exigence de nature : une page `docs`
-  tient celle de `software` sans être publiée (§ 5, « Les natures du projet »).
+  sont pas concernés. Un tel fichier peut pourtant tenir l'exigence d'une nature, sans être publié
+  (§ 5, « Les natures du projet »).
 - **Les titres des onglets sont ceux du site**, pas ceux du projet : le fichier n'en porte pas.
 - **Un onglet sans fichier n'apparaît pas.** Un produit sans aucun fichier de manuel garde sa page
   sans onglets : la présentation de sa fiche (`description` de `zurp.yml`), puis son bloc Install.
