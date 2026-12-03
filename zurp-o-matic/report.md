@@ -12,11 +12,3 @@ Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/sna
 | starust | `starust` | repository starust | https://github.com/zUrp-Embedded/starust | no release artifact | no manual |
 | zurp-o-matic | `zurp-o-matic` | repository zUrp-O-matic | https://github.com/zUrp-Embedded/zUrp-O-matic | no release artifact | manual overview en, setup en, usage en |
 
-## Members against the README kit
-
-3 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 1 notice(s), nothing left out of the publication.
-
-### Members out of step with the README kit (the product is published)
-
-- repository libcoadd: .github/workflows/zurp-site.yml differs from readme-kit/zurp-site.yml of the README kit — copy it again, as is
-
