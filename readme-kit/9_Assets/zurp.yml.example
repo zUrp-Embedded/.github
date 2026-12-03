@@ -7,7 +7,7 @@
 # Each field is under a comment that says what it must be. A required field is empty: until each one
 # is filled, the site leaves the project out of its catalog, and its report — and the check of a
 # member in the CI of the project — names each field to fill. An optional field is commented out:
-# uncomment it to write it. A field that is not below is refused. The guide of the members,
+# uncomment it to write it. A field that is not below is ignored, and said. The guide of the members,
 # readme-kit/README.md of zUrp-Embedded/.github, says the whole contract.
 
 # name — required; text.
@@ -19,8 +19,8 @@ section:
 # status — required; text: one of `wip`, `future`, `released`.
 status:
 
-# poster — required; text: the path of the poster in `9_Assets/`, a file of one of these formats: `.png`, `.jpg`, `.jpeg`, `.webp`, `.avif`.
-poster:
+# poster — optional; text: the path of the poster in `9_Assets/`, a file of one of these formats: `.png`, `.jpg`, `.jpeg`, `.webp`, `.avif`.
+# poster:
 
 # kinds — optional; list of text: the natures of the project, each one of `hardware`, `firmware`, `software`, `web`, `custom` — an empty list declares none.
 # kinds:
