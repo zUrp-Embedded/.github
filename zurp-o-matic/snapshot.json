@@ -257,7 +257,6 @@
       "kinds": [
         "software"
       ],
-      "docs": "https://github.com/zUrp-Embedded/zUrp-O-matic/blob/main/zurp-o-matic/setup/README.md",
       "tagline": "Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs.",
       "slogan": "Your repositories are the catalog.",
       "category": "Tool",
@@ -408,6 +407,15 @@
       "file": null,
       "field": null,
       "message": "repository libcoadd (9_Assets/manual/docs.<lang>.md or 9_Assets/zurp.yml): nature software: requires one of: a file of the manual named `docs` (`docs.<lang>.md`, readable and not empty); or the field `docs` in the sheet"
+    },
+    {
+      "kind": "nature-unmet",
+      "severity": "notice",
+      "repo": "zUrp-O-matic",
+      "release": null,
+      "file": null,
+      "field": null,
+      "message": "repository zUrp-O-matic (9_Assets/manual/docs.<lang>.md or 9_Assets/zurp.yml): nature software: requires one of: a file of the manual named `docs` (`docs.<lang>.md`, readable and not empty); or the field `docs` in the sheet"
     }
   ],
   "comparison": {
