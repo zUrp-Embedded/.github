@@ -34,26 +34,26 @@ status:
 # docs — optional; text: an https:// URL, the documentation of the project where it lives.
 # docs:
 
-# tagline — required; text.
-tagline:
+# tagline — optional; text.
+# tagline:
 
-# slogan — required; text.
-slogan:
+# slogan — optional; text.
+# slogan:
 
-# category — required; text.
-category:
+# category — optional; text.
+# category:
 
-# description — required; list of text.
-description:
+# description — optional; list of text.
+# description:
 
 # basedOn — optional; text.
 # basedOn:
 
-# posterAlt — required; text.
-posterAlt:
+# posterAlt — optional; text.
+# posterAlt:
 
-# accent — required; text: a #rrggbb colour — it matches the regular expression `^#[0-9a-fA-F]{6}$`.
-accent:
+# accent — optional; text: a #rrggbb colour — it matches the regular expression `^#[0-9a-fA-F]{6}$`.
+# accent:
 
 # measurements — optional; opaque: any YAML value, of the form the documentation of zUrp-Embedded gives.
 # measurements:
