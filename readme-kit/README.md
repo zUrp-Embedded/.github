@@ -36,9 +36,10 @@ Un nouveau projet de l'organisation commence par ce dossier. Chaque fichier ci-d
 1. **Sa fiche.** [`9_Assets/zurp.yml.example`](9_Assets/zurp.yml.example) (ce dossier) est l'**exemple de fiche** :
    chaque champ que la fiche peut porter, sous un commentaire (en anglais) qui dit ce qu'il doit
    être. Copie-le en `9_Assets/zurp.yml` du dépôt, puis remplis-le : un champ obligatoire y est
-   vide, et tant qu'il l'est, le site laisse le projet hors de son catalogue, son rapport nommant le
-   champ ; un champ facultatif y est en commentaire, à décommenter quand il s'écrit. Un champ
-   facultatif absent ne retire que lui-même : la page du projet, sa tuile, sa carte d'aperçu et sa
+   vide. Tant que `name`, `section` ou `status` l'est, le site laisse le projet hors de son
+   catalogue, son rapport nommant le champ ; un autre champ obligatoire vide ou absent est signalé,
+   et le projet publié sans lui. Un champ facultatif y est en commentaire, à décommenter quand il
+   s'écrit. Un champ facultatif absent ne retire que lui-même : la page du projet, sa tuile, sa carte d'aperçu et sa
    ligne du README de l'organisation montrent ce que la fiche écrit, et rien à la place du reste.
    Le site ne lit jamais le fichier `.example`. Pose ensuite l'affiche que la fiche nomme, si elle en nomme une
    (§ 2, « L'affiche, facultative »), et déclare les natures du projet (§ 5, « Les natures du
@@ -52,21 +53,28 @@ Un nouveau projet de l'organisation commence par ce dossier. Chaque fichier ci-d
    en CI »).
 
 **Ce que le site fait d'une fiche qui se trompe.** Seul ce qu'il ne peut pas publier laisse le
-projet hors du catalogue : une fiche qui n'est pas du YAML lisible, un champ obligatoire (l'exemple
-de fiche marque chacun `required`) absent ou qui n'est pas de son type, un slug qu'une page ne peut
-pas porter. Le reste est publié, et dit :
+projet hors du catalogue : une fiche qui n'est pas du YAML lisible, un `name`, une `section` ou un
+`status` absent ou qui n'est pas un texte, un slug qu'une page ne peut pas porter. Le reste est
+publié, et dit :
 
-- **un champ facultatif mal formé est retiré** (un type faux, un texte vide, un texte hors de sa
-  forme, une liste vide, une adresse qui n'est pas `https://`) : le produit est publié sans lui ;
+- **un autre champ obligatoire absent est signalé** (un champ propre à l'organisation que
+  l'exemple de fiche marque `required` ; aucun aujourd'hui, ils sont tous facultatifs) : le produit
+  est publié sans lui ;
+- **un champ mal formé est retiré**, hors de `name`, `section` et `status` (un type faux, un texte
+  vide, un texte hors de sa forme, une liste vide, une adresse qui n'est pas `https://`) : le
+  produit est publié sans lui ;
 - **un champ que la fiche ne connaît pas est ignoré** (une faute de frappe, un champ d'une autre
   organisation, un champ que le site déduit) : le produit est publié sans lui ;
-- **une section ou un statut écrit hors du vocabulaire** : un `status:` qui n'est aucun de
-  `wip`, `future`, `released` est publié au statut
-  `wip` ;
-  une `section:` qui n'est aucune de `libraries`, `tools`, `future`
-  laisse le projet hors du catalogue.
-  Une section ou un statut absent, ou qui n'est pas un texte, laisse toujours le projet hors du
-  catalogue.
+- **une section ou un statut écrit hors du vocabulaire est publié tel qu'écrit**, jamais remplacé
+  par une autre valeur : un `status:` qui n'est aucun de
+  `wip`, `future`, `released`, une `section:` qui n'est aucune de
+  `libraries`, `tools`, `future`. Le site l'affiche sous son nom, après
+  les valeurs connues : une telle section a son étagère sur l'accueil, titrée par sa valeur, après
+  celles du catalogue (plusieurs entre elles par leur nom) ; un tel statut est dit par sa valeur
+  dans la case STATUS de la page du produit et dans son badge de statut, gris. Le contrôle en CI du
+  dépôt l'écrit en avertissement, et passe. Une faute de frappe se corrige dans la fiche ; une section ou un statut que le projet veut se demande aux mainteneurs
+  du site, qui l'ajoutent au vocabulaire ou répondent. Une section ou un statut absent, ou qui
+  n'est pas un texte, laisse toujours le projet hors du catalogue.
 
 Chaque cas est nommé, avec son champ, par le rapport du build du site (résumé du job `build` de son
 déploiement, onglet **Actions**) et par le contrôle en CI du dépôt (§ 5, « Le contrôle en CI ») : en
@@ -379,14 +387,17 @@ POINTS D'ATTENTION
 
 La fiche (`9_Assets/zurp.yml`) dit ce qu'est le projet : ses **natures**, dans
 le champ facultatif `kinds`, une liste. Voici celles de l'organisation, chacune avec son
-**exigence**, ce que le dépôt doit porter pour la tenir :
+**exigence**, ce que le dépôt doit porter pour la tenir. **Aucune nature n'a d'exigence
+aujourd'hui** : l'organisation n'en déclare pas d'avance (pas de section `natures` dans la
+configuration du site), et le tableau dit « aucune » pour chacune ; un projet qui a besoin d'une
+exigence la demande aux mainteneurs du site.
 
 | nature | exigence |
 |---|---|
-| `hardware` | une page `assembly` du manuel : `9_Assets/manual/assembly.<lang>.md` |
-| `firmware` | une page `setup` du manuel : `9_Assets/manual/setup.<lang>.md` |
-| `software` | au choix, une page `docs` du manuel : `9_Assets/manual/docs.<lang>.md`, **ou** le champ `docs` de la fiche |
-| `web` | le champ `url` de la fiche |
+| `hardware` | aucune |
+| `firmware` | aucune |
+| `software` | aucune |
+| `web` | aucune |
 | `custom` | aucune : la nature d'un projet que les autres ne disent pas ; la fiche porte son libellé, le champ `custom` |
 
 Une page du manuel tient l'exigence quand elle est lisible et pas vide une fois son en-tête `---`
@@ -564,12 +575,12 @@ récupère `member-check.mjs` et `zurp-o-matic.yml` à <https://raw.githubuserco
 GitHub, jamais son API, sans jeton), puis contrôle le dépôt :
 
 - **elle échoue** quand le contrôle trouve une erreur, son journal nommant le fichier et le champ :
-  ce pour quoi le build écarterait le produit — sa fiche (un champ obligatoire absent ou mal formé),
-  son slug —, et rien d'autre ; elle échoue aussi quand la configuration de l'organisation est
+  ce pour quoi le build écarterait le produit — sa fiche (illisible, ou son `name`, sa `section` ou
+  son `status` absent ou qui n'est pas un texte), son slug —, et rien d'autre ; elle échoue aussi quand la configuration de l'organisation est
   refusée ;
 - **elle passe** sinon, les avertissements dans son journal : ce que le build publierait sans, ou
-  sous une autre valeur (un champ facultatif mal formé, un champ inconnu, une section ou un statut
-  hors du vocabulaire : « Démarrer un projet »), une affiche absente, illisible ou dont l'extension
+  tel qu'écrit (un champ obligatoire absent, un champ mal formé, un champ inconnu, une section ou un
+  statut hors du vocabulaire : « Démarrer un projet »), une affiche absente, illisible ou dont l'extension
   n'est pas le format de ses octets, une faute de déclaration des natures, une exigence de nature
   non remplie, à tout statut, aucune nature déclarée, un fichier ou une image du manuel, et les écarts
   au kit (plus bas), avec les mots du rapport du build. Quand il ne peut pas lire un fichier du kit

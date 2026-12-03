@@ -3457,8 +3457,9 @@ var KINDS = Object.freeze({
   "product-skipped": "unpublished",
   "sheet-field-left-out": "partial",
   "poster-left-out": "partial",
+  "sheet-field-missing": "partial",
   "sheet-field-ignored": "notice",
-  "sheet-fallback": "notice",
+  "sheet-off-vocabulary": "notice",
   "release-ignored": "partial",
   "org-left-out": "partial",
   "org-notice": "notice",
@@ -3471,8 +3472,8 @@ var KINDS = Object.freeze({
   "nature-unmet": "notice",
   "nature-unmet-blocking": "notice"
 });
-var STRICT_KINDS = Object.freeze(["product-skipped", "sheet-field-left-out", "poster-left-out", "release-ignored", "org-left-out", "manual-left-out"]);
-var SHEET_KINDS = Object.freeze(["sheet-field-left-out", "poster-left-out", "sheet-field-ignored", "sheet-fallback"]);
+var STRICT_KINDS = Object.freeze(["product-skipped", "sheet-field-left-out", "sheet-field-missing", "sheet-off-vocabulary", "poster-left-out", "release-ignored", "org-left-out", "manual-left-out"]);
+var SHEET_KINDS = Object.freeze(["sheet-field-left-out", "sheet-field-missing", "poster-left-out", "sheet-field-ignored", "sheet-off-vocabulary"]);
 var NATURE_KINDS = Object.freeze(["nature-notice", "nature-unmet", "nature-unmet-blocking"]);
 var ORGANISATION_KINDS = Object.freeze(["org-left-out", "org-notice"]);
 function problem(kind, { repo, release = null, file: file2 = null, field = null, message }) {
@@ -3758,10 +3759,10 @@ var REQUIREMENT_FORMS = (
   ["manual", "field", "repoFile", "anyOf"]
 );
 var DEFAULT_NATURES = deepFreeze({
-  hardware: { requires: [{ manual: "assembly" }] },
-  firmware: { requires: [{ manual: "setup" }] },
-  software: { requires: [{ anyOf: [{ manual: "docs" }, { field: "docs" }] }] },
-  web: { requires: [{ field: "url" }] },
+  hardware: { requires: [] },
+  firmware: { requires: [] },
+  software: { requires: [] },
+  web: { requires: [] },
   [CUSTOM_NATURE]: { requires: [] }
 });
 function deepFreeze(value) {
@@ -3929,14 +3930,13 @@ var siteRoot = resolve(dirname(fileURLToPath(__engineModuleUrl)), "..");
 var KEYS = {
   "": ["org", "site", "siteRepo", "reservedSlugs", "orgReadmeRepo", "strict", "members", "vocabulary", "readmeKit", "sheetFields", "artifacts", "repoFiles", "natures", "files"],
   members: ["assets", "sheet", "manual"],
-  vocabulary: ["sections", "statuses", "manualTabs", "fallbackSection", "fallbackStatus"],
+  vocabulary: ["sections", "statuses", "manualTabs"],
   readmeKit: ["releasedStatus", "futureSection"],
   artifacts: ["kinds", "select"],
   files: ["simulator", "readmeKitTemplates", "readmeKitSiteTexts", "readmeKitSections", "readmeKitPitch", "dist", "interpretation"]
 };
 var DEFAULTS = {
   "": { strict: false, siteRepo: null, artifacts: { kinds: {}, select: [] }, repoFiles: [], natures: null, readmeKit: null },
-  vocabulary: { fallbackSection: null, fallbackStatus: null },
   readmeKit: { releasedStatus: null, futureSection: null },
   files: { interpretation: null, readmeKitTemplates: null, readmeKitSiteTexts: null, readmeKitSections: null, readmeKitPitch: null }
 };
@@ -4171,11 +4171,6 @@ function parseConfig(raw, { root, file: file2 = join(root, CONFIG_FILE) }) {
   };
   oneOf("`readmeKit.releasedStatus`", readmeKit?.releasedStatus, statuses, "`vocabulary.statuses`");
   oneOf("`readmeKit.futureSection`", readmeKit?.futureSection, sections, "`vocabulary.sections`");
-  oneOf("`vocabulary.fallbackSection`", vocabulary.fallbackSection, sections, "`vocabulary.sections`");
-  oneOf("`vocabulary.fallbackStatus`", vocabulary.fallbackStatus, statuses, "`vocabulary.statuses`");
-  if (readmeKit?.releasedStatus != null && vocabulary.fallbackStatus === readmeKit.releasedStatus) {
-    problems.push(`\`vocabulary.fallbackStatus\`: ${JSON.stringify(vocabulary.fallbackStatus)} is \`readmeKit.releasedStatus\` \u2014 a sheet whose status is not of the vocabulary is never published at the status the organisation publishes`);
-  }
   for (const k of KEYS.files) {
     if (k in files && !(isText2(files[k]) && !isAbsolute(files[k]))) problems.push(`${key("files", k)}: must be a path relative to the folder of ${CONFIG_FILE}`);
   }
@@ -4198,8 +4193,7 @@ function parseConfig(raw, { root, file: file2 = join(root, CONFIG_FILE) }) {
     vocabulary: {
       sections: [...sections],
       statuses: [...statuses],
-      manualTabs: [...manualTabs],
-      ...Object.fromEntries(["fallbackSection", "fallbackStatus"].map((k) => [k, k in vocabulary ? vocabulary[k] : DEFAULTS.vocabulary[k]]))
+      manualTabs: [...manualTabs]
     },
     readmeKit: readmeKit && Object.fromEntries(KEYS.readmeKit.map((k) => [k, k in readmeKit ? readmeKit[k] : DEFAULTS.readmeKit[k]])),
     sheetFields,
@@ -24306,22 +24300,18 @@ var httpsUrlSchema = () => v4_exports.string({ error: (iss) => `${JSON.stringify
   if (!ok) ctx.addIssue({ code: "custom", message: `${JSON.stringify(v)} is not an https:// URL` });
 }).optional();
 var kindsSchema = () => v4_exports.array(v4_exports.string({ error: "must be a non-empty text (a nature)" }).trim().min(1, { error: "must be a non-empty text (a nature)" }), { error: "must be a list of natures ([] for none)" }).optional();
-function sheetShape({ members: { assets }, vocabulary: { sections, statuses }, sheetFields }) {
-  const ids = (list) => (
-    /** @type {[string, ...string[]]} */
-    [...list]
-  );
+function sheetShape({ members: { assets }, sheetFields }) {
   return {
     name: fieldSchema({ type: "text" }),
-    section: v4_exports.enum(ids(sections), { error: missingOr((v) => `unknown section ${JSON.stringify(v)} (expected one of: ${sections.join(", ")})`) }),
-    status: v4_exports.enum(ids(statuses), { error: missingOr((v) => `${JSON.stringify(v)} is not one of: ${statuses.join(", ")}`) }),
+    section: fieldSchema({ type: "text" }),
+    status: fieldSchema({ type: "text" }),
     poster: posterSchema(assets).optional(),
     kinds: kindsSchema(),
     // The label of the nature `custom` (natures.mjs): a non-empty text — written empty, it is ill-typed.
     custom: v4_exports.string({ error: "must be a non-empty text (the label of the nature custom)" }).trim().min(1, { error: "must be a non-empty text (the label of the nature custom)" }).optional(),
     url: httpsUrlSchema(),
     docs: httpsUrlSchema(),
-    ...Object.fromEntries(Object.entries(sheetFields).map(([name, spec]) => [name, fieldSchema(spec)]))
+    ...Object.fromEntries(Object.entries(sheetFields).map(([name, spec]) => [name, fieldSchema({ ...spec, optional: true })]))
   };
 }
 var fieldOf2 = (path) => path.map((k, i) => typeof k === "number" ? `[${k}]` : i ? `.${String(k)}` : String(k)).join("");
@@ -24337,24 +24327,24 @@ function issueProblems(issues) {
 }
 var ignoredText = (key) => Object.hasOwn(DEDUCED, key) ? `field \`${key}\`: not allowed in the sheet (${DEDUCED[key]}) \u2014 ignored, the engine's value is published` : `field \`${key}\`: unknown field \u2014 ignored, the product is published without it`;
 function readSheet(sheet, config2) {
-  const notices = { ignored: [], leftOut: [], fallback: [] };
+  const notices = { ignored: [], leftOut: [], missing: [], offVocabulary: [] };
   if (!isMapping4(sheet)) return { problems: ["the sheet is not a YAML mapping of fields"], ...notices, fields: null };
   const shape = sheetShape(config2);
   const problems = [];
   for (const key of Object.keys(sheet)) if (!Object.hasOwn(shape, key)) notices.ignored.push({ field: key, text: ignoredText(key) });
-  const { sections, statuses, fallbackSection = null, fallbackStatus = null } = config2.vocabulary;
+  const vocabulary = { section: config2.vocabulary.sections, status: config2.vocabulary.statuses };
   const fields = {};
   for (const [key, schema2] of Object.entries(shape)) {
-    let value = sheet[key];
-    const fallback = key === "section" ? fallbackSection : key === "status" ? fallbackStatus : null;
-    if (fallback !== null && isText3(value) && !(key === "section" ? sections : statuses).includes(value)) {
-      const [why] = issueProblems(schema2.safeParse(value).error.issues.map((i) => ({ ...i, path: [key, ...i.path] })));
-      notices.fallback.push({ field: key, text: `${why} \u2014 published ${key === "section" ? "in the fallback section" : "at the fallback status"} \`${fallback}\`` });
-      value = fallback;
-    }
+    const own2 = config2.sheetFields[key];
+    const value = own2 && !own2.optional && sheet[key] === null ? void 0 : sheet[key];
     const parsed = schema2.safeParse(value);
     if (parsed.success) {
-      if (parsed.data !== void 0 && !(parsed.data === null && config2.sheetFields[key]?.type === "opaque")) fields[key] = parsed.data;
+      const absent = parsed.data === void 0 || parsed.data === null && own2?.type === "opaque";
+      if (!absent) fields[key] = parsed.data;
+      else if (own2 && !own2.optional) notices.missing.push({ field: key, text: `field \`${key}\`: missing \u2014 expected by the organisation, the product is published without it` });
+      if (Object.hasOwn(vocabulary, key) && !vocabulary[key].includes(parsed.data)) {
+        notices.offVocabulary.push({ field: key, text: `field \`${key}\`: ${JSON.stringify(parsed.data)} is not ${key === "section" ? "a section" : "a status"} of the vocabulary (expected one of: ${vocabulary[key].join(", ")}) \u2014 published as written` });
+      }
       continue;
     }
     const texts = issueProblems(parsed.error.issues.map((i) => ({ ...i, path: [key, ...i.path] })));
@@ -24442,7 +24432,7 @@ async function readRepoProducts(backend, { config: config2 }) {
       continue;
     }
     const slug = repoName2.toLowerCase();
-    const { problems: own2, ignored: unread, leftOut, fallback, fields } = readSheet(sheet, config2);
+    const { problems: own2, ignored: unread, leftOut, missing, offVocabulary, fields } = readSheet(sheet, config2);
     if (!SLUG.test(slug) || config2.reservedSlugs.includes(slug)) {
       const reserved = config2.reservedSlugs.length ? `; not ${config2.reservedSlugs.join(", ")}` : "";
       slugProblem = `repository name: slug ${JSON.stringify(slug)} cannot be a page of the site (lower-case letters, digits, - and _ only${reserved})`;
@@ -24468,7 +24458,7 @@ async function readRepoProducts(backend, { config: config2 }) {
       continue;
     }
     if (posterMissing !== null) posterBytes = null;
-    for (const [kind, list] of [["sheet-field-ignored", unread], ["sheet-field-left-out", leftOut], ["sheet-fallback", fallback]]) {
+    for (const [kind, list] of [["sheet-field-ignored", unread], ["sheet-field-left-out", leftOut], ["sheet-field-missing", missing], ["sheet-off-vocabulary", offVocabulary]]) {
       for (const { field, text } of list) problems.push(problem(kind, { repo: repoName2, file: sheetPath, field, message: `${where}: ${text}` }));
     }
     if (posterMissing !== null) {

@@ -4,9 +4,10 @@
 # Copy it ONCE to 9_Assets/zurp.yml in the repository of the project, then fill it: that file is
 # the sheet the site reads, never this one.
 #
-# Each field is under a comment that says what it must be. A required field is empty: until each one
-# is filled, the site leaves the project out of its catalog, and its report — and the check of a
-# member in the CI of the project — names each field to fill. An optional field is commented out:
+# Each field is under a comment that says what it must be. A required field is empty: until name,
+# section and status are filled, the site leaves the project out of its catalog; until each other
+# one is, it publishes the project without it. Its report — and the check of a member in the CI of
+# the project — names each field to fill. An optional field is commented out:
 # uncomment it to write it. A field that is not below is ignored, and said. The guide of the members,
 # readme-kit/README.md of zUrp-Embedded/.github, says the whole contract.
 

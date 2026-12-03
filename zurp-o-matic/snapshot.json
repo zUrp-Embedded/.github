@@ -1,5 +1,5 @@
 {
-  "contract": 11,
+  "contract": 12,
   "source": "github",
   "org": "zUrp-Embedded",
   "read": "GitHub (zUrp-Embedded, authenticated)",
@@ -400,28 +400,19 @@
   ],
   "problems": [
     {
-      "kind": "nature-unmet",
+      "kind": "comparison-impossible",
       "severity": "notice",
-      "repo": "libcoadd",
+      "repo": ".github",
       "release": null,
-      "file": null,
+      "file": "zurp-o-matic/snapshot.json",
       "field": null,
-      "message": "repository libcoadd (9_Assets/manual/docs.<lang>.md or 9_Assets/zurp.yml): nature software: requires one of: a file of the manual named `docs` (`docs.<lang>.md`, readable and not empty); or the field `docs` in the sheet"
-    },
-    {
-      "kind": "nature-unmet",
-      "severity": "notice",
-      "repo": "zUrp-O-matic",
-      "release": null,
-      "file": null,
-      "field": null,
-      "message": "repository zUrp-O-matic (9_Assets/manual/docs.<lang>.md or 9_Assets/zurp.yml): nature software: requires one of: a file of the manual named `docs` (`docs.<lang>.md`, readable and not empty); or the field `docs` in the sheet"
+      "message": "the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 11, this engine compares contract 12 only — comparison impossible, nothing compared"
     }
   ],
   "comparison": {
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",
-    "state": "compared",
-    "products": 3
+    "state": "impossible",
+    "products": null
   }
 }
