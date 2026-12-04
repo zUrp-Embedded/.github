@@ -3452,6 +3452,9 @@ function sharp(input2) {
   };
 }
 
+// zurp-o-matic/catalog/languages.mjs
+var LANG_TAG = /^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?$/;
+
 // zurp-o-matic/catalog/problems.mjs
 var KINDS = Object.freeze({
   "product-skipped": "unpublished",
@@ -3486,7 +3489,7 @@ function fieldOf(text) {
 }
 
 // zurp-o-matic/catalog/manual.mjs
-var MANUAL_LANG_TAG = /^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?$/;
+var MANUAL_LANG_TAG = LANG_TAG;
 var MANUAL_FILE_NAME = /^([^./]+)\.([^./]+)\.md$/;
 var MANUAL_NAME = /^[^./]+$/;
 var manualPath = (manualDir, name, lang) => `${manualDir}/${name}.${lang}.md`;
@@ -24280,6 +24283,41 @@ function fieldSchema(spec) {
   }
   return spec.optional ? schema2.optional() : schema2;
 }
+function sheetFieldSchema(spec) {
+  if (spec.type === "opaque") return fieldSchema(spec);
+  const value = fieldSchema({ ...spec, optional: false });
+  const schema2 = v4_exports.unknown().transform((input2, ctx) => {
+    const issue2 = (message, path = []) => ctx.issues.push({ code: "custom", message, input: input2, path });
+    if (!isMapping4(input2)) {
+      const parsed = value.safeParse(input2);
+      if (parsed.success) return parsed.data;
+      for (const i of parsed.error.issues) issue2(i.message, i.path);
+      return v4_exports.NEVER;
+    }
+    const entries = Object.entries(input2);
+    if (!entries.length) {
+      issue2("is an empty table of languages (write the value, or one value per language tag)");
+      return v4_exports.NEVER;
+    }
+    const table = {};
+    let ok = true;
+    for (const [lang, v] of entries) {
+      if (!LANG_TAG.test(lang)) {
+        issue2(`${JSON.stringify(lang)} is not a language tag (${LANG_TAG.source}): a mapping is written by language, one value per language tag`, [lang]);
+        ok = false;
+        continue;
+      }
+      const parsed = value.safeParse(v);
+      if (parsed.success) table[lang] = parsed.data;
+      else {
+        for (const i of parsed.error.issues) issue2(i.message, [lang, ...i.path]);
+        ok = false;
+      }
+    }
+    return ok ? table : v4_exports.NEVER;
+  });
+  return spec.optional ? schema2.optional() : schema2;
+}
 function posterSchema(assets) {
   return v4_exports.string({ error: missingOr(`must name a file of ${assets}/`) }).superRefine((p, ctx) => {
     if (!isText3(p)) ctx.addIssue({ code: "custom", message: `must name a file of ${assets}/` });
@@ -24311,7 +24349,7 @@ function sheetShape({ members: { assets }, sheetFields }) {
     custom: v4_exports.string({ error: "must be a non-empty text (the label of the nature custom)" }).trim().min(1, { error: "must be a non-empty text (the label of the nature custom)" }).optional(),
     url: httpsUrlSchema(),
     docs: httpsUrlSchema(),
-    ...Object.fromEntries(Object.entries(sheetFields).map(([name, spec]) => [name, fieldSchema({ ...spec, optional: true })]))
+    ...Object.fromEntries(Object.entries(sheetFields).map(([name, spec]) => [name, sheetFieldSchema({ ...spec, optional: true })]))
   };
 }
 var fieldOf2 = (path) => path.map((k, i) => typeof k === "number" ? `[${k}]` : i ? `.${String(k)}` : String(k)).join("");
