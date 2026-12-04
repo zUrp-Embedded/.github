@@ -398,21 +398,11 @@
       "posterFile": "zurp-o-matic.webp"
     }
   ],
-  "problems": [
-    {
-      "kind": "comparison-impossible",
-      "severity": "notice",
-      "repo": ".github",
-      "release": null,
-      "file": "zurp-o-matic/snapshot.json",
-      "field": null,
-      "message": "the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 12, this engine compares contract 13 only — comparison impossible, nothing compared"
-    }
-  ],
+  "problems": [],
   "comparison": {
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",
-    "state": "impossible",
-    "products": null
+    "state": "compared",
+    "products": 3
   }
 }

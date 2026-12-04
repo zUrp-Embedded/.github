@@ -35,14 +35,14 @@ status:
 # docs — optional; text: an https:// URL, the documentation of the project where it lives.
 # docs:
 
-# tagline — optional; text.
-# tagline:
+# tagline — required; text.
+tagline:
 
 # slogan — optional; text.
 # slogan:
 
-# category — optional; text.
-# category:
+# category — required; text.
+category:
 
 # description — optional; list of text.
 # description:
