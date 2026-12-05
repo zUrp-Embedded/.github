@@ -1,7 +1,7 @@
 # Kit README — mode d'emploi
 
 **Date** : 2026-10-03
-**Dernière révision** : 2026-12-04
+**Dernière révision** : 2026-12-05
 **Statut** : généré par `zurp-o-matic/readme-kit.mjs` (dépôt du site) à chaque déploiement — ne pas éditer à la main
 **Référencé par** : `.github/workflows/deploy.yml` du site (job « README de l'org »), `readme-kit/README.md` du site
 
@@ -134,8 +134,8 @@ pendant quelques minutes.
 `9_Assets/zurp.yml`). Un produit sans affiche — la fiche n'en nomme pas, ou le fichier qu'elle nomme
 est absent, hors de `9_Assets/`, d'un format refusé ou illisible — **est publié quand même** : le site
 lui montre l'une de ses affiches provisoires (ci-dessous), choisie d'après son nom (`<produit>`),
-toujours la même, sur sa tuile de l'accueil et dans sa carte d'aperçu ; l'en-tête de son README n'en
-montre aucune (plus haut). Le rapport du build du site et le contrôle en CI le signalent, en
+toujours la même, sur sa tuile de l'accueil, en haut de sa page et dans sa carte d'aperçu ;
+l'en-tête de son README n'en montre aucune (plus haut). Le rapport du build du site et le contrôle en CI le signalent, en
 avertissement.
 
 **Une affiche provisoire, en attendant la sienne.** Le style des affiches n'est pas encore décidé.
