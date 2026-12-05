@@ -30,11 +30,11 @@ Welcome to DIY hell. We build embedded systems with the discipline of a space ag
 <table>
 <tr>
 <td width="112"><a href="https://zurp-embedded.github.io/libcoadd/"><img src="https://zurp-embedded.github.io/brand/posters/libcoadd.webp" alt="libcoadd poster" width="100"></a></td>
-<td><b><a href="https://zurp-embedded.github.io/libcoadd/">libcoadd</a></b> — Placeholder entry for the zUrp Embedded catalogue. <a href="https://github.com/zUrp-Embedded/libcoadd"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
+<td><b><a href="https://zurp-embedded.github.io/libcoadd/">libcoadd</a></b> — An automatic wild strawberry planter, for clearings that deserve better than a beaver. / Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor. <a href="https://github.com/zUrp-Embedded/libcoadd"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
 </tr>
 <tr>
 <td width="112"><a href="https://zurp-embedded.github.io/starust/"><img src="https://zurp-embedded.github.io/brand/posters/starust.webp" alt="starust poster" width="100"></a></td>
-<td><b><a href="https://zurp-embedded.github.io/starust/">starust</a></b> — A Rust toolkit for astrophotography, from the camera's raw FITS frame to the linear stack. <a href="https://github.com/zUrp-Embedded/starust"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
+<td><b><a href="https://zurp-embedded.github.io/starust/">starust</a></b> — A Rust toolkit for astrophotography, from the camera's raw FITS frame to the linear stack. / Une boîte à outils en Rust pour l'astrophotographie, de la brute FITS de la caméra à la pile linéaire. <a href="https://github.com/zUrp-Embedded/starust"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
 </tr>
 </table>
 

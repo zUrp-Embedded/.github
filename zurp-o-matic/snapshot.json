@@ -13,73 +13,191 @@
       "kinds": [
         "software"
       ],
-      "tagline": "Placeholder entry for the zUrp Embedded catalogue.",
-      "slogan": "Placeholder",
-      "category": "Library",
-      "description": [
-        "Placeholder entry. The real description comes later."
-      ],
-      "posterAlt": "Provisional poster: an engineering drawing of a bicycle with square wheels, stamped APPROVED, under the slogan “Trust me, I'm an engineer”.",
+      "tagline": {
+        "en": "An automatic wild strawberry planter, for clearings that deserve better than a beaver.",
+        "fr": "Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor."
+      },
+      "slogan": {
+        "en": "Fewer teeth, more strawberries.",
+        "fr": "Moins de dents, plus de fraises."
+      },
+      "category": {
+        "en": "Automatic planter",
+        "fr": "Planteur automatique"
+      },
+      "description": {
+        "en": [
+          "libcoadd is an automatic wild strawberry planter. It crosses a clearing, picks a spot, sets one wild strawberry plant, and moves on to the next spot. It never fells a tree to get there.",
+          "This product is fictional. The repository contains no code and no hardware, and no planter exists. The figures on this page are test data, not measurements."
+        ],
+        "fr": [
+          "libcoadd est un planteur automatique de fraises des bois. Il traverse une clairière, choisit un emplacement, y pose un plant de fraisier des bois, et passe à l'emplacement suivant. Il n'abat jamais un arbre pour y arriver.",
+          "Ce produit est fictif. Le dépôt ne contient ni code ni matériel, et aucun planteur n'existe. Les chiffres de cette page sont des données de test, pas des mesures."
+        ]
+      },
+      "posterAlt": {
+        "en": "Provisional poster: an engineering drawing of a bicycle with square wheels, stamped APPROVED, under the slogan “Trust me, I'm an engineer”.",
+        "fr": "Affiche provisoire : un plan d'ingénieur d'une bicyclette à roues carrées, tamponné APPROVED, sous le slogan « Trust me, I'm an engineer »."
+      },
       "accent": "#4a6fa5",
       "measurements": {
-        "illustrative": true,
-        "conditions": {
-          "machine": "Lorem Ipsum workstation, 8 cores at 3.0 GHz",
-          "runs": 10,
-          "statistic": "median",
-          "date": "2026-11-29",
-          "commit": "deadbee"
+        "en": {
+          "illustrative": true,
+          "conditions": {
+            "machine": "Paper planter (it does not exist), 1 ha test clearing, loamy soil, dry weather",
+            "runs": 3,
+            "statistic": "median",
+            "date": "2026-12-05",
+            "commit": "5eed5ed"
+          },
+          "results": [
+            {
+              "quantity": "Wild strawberry plants set per hour",
+              "value": 240,
+              "unit": "plants/h",
+              "protocol": "BENCHMARKS.md#planting-rate",
+              "reference": {
+                "name": "Beaver reseeding a clearing",
+                "value": 3,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Plants still alive after 30 days",
+              "value": 41,
+              "unit": "%",
+              "protocol": "BENCHMARKS.md#survival",
+              "reference": {
+                "name": "Beaver reseeding a clearing",
+                "value": 88,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Trees felled per hectare planted",
+              "value": 0.2,
+              "unit": "trees/ha",
+              "protocol": "BENCHMARKS.md#trees-felled",
+              "reference": {
+                "name": "Beaver reseeding a clearing",
+                "value": 37,
+                "better": "lower"
+              }
+            },
+            {
+              "quantity": "Strawberries eaten by the operator during calibration",
+              "value": 1.2,
+              "unit": "kg",
+              "protocol": "BENCHMARKS.md#calibration"
+            }
+          ]
         },
-        "results": [
-          {
-            "quantity": "Coadd time, 100 frames of 4096 × 4096",
-            "value": 1.8,
-            "unit": "s",
-            "protocol": "BENCHMARKS.md#lorem",
-            "reference": {
-              "name": "Lorem Stack 1.0",
-              "value": 4.5,
-              "better": "lower"
+        "fr": {
+          "illustrative": true,
+          "conditions": {
+            "machine": "Planteur sur le papier (il n'existe pas), clairière d'essai de 1 ha, sol limoneux, temps sec",
+            "runs": 3,
+            "statistic": "médiane",
+            "date": "2026-12-05",
+            "commit": "5eed5ed"
+          },
+          "results": [
+            {
+              "quantity": "Plants de fraisier des bois posés par heure",
+              "value": 240,
+              "unit": "plants/h",
+              "protocol": "BENCHMARKS.md#cadence-de-plantation",
+              "reference": {
+                "name": "Castor qui repeuple une clairière",
+                "value": 3,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Plants encore vivants après 30 jours",
+              "value": 41,
+              "unit": "%",
+              "protocol": "BENCHMARKS.md#survie-des-plants",
+              "reference": {
+                "name": "Castor qui repeuple une clairière",
+                "value": 88,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Arbres abattus par hectare planté",
+              "value": 0.2,
+              "unit": "arbres/ha",
+              "protocol": "BENCHMARKS.md#arbres-abattus",
+              "reference": {
+                "name": "Castor qui repeuple une clairière",
+                "value": 37,
+                "better": "lower"
+              }
+            },
+            {
+              "quantity": "Fraises mangées par l'opérateur pendant le calibrage",
+              "value": 1.2,
+              "unit": "kg",
+              "protocol": "BENCHMARKS.md#calibrage"
             }
+          ]
+        }
+      },
+      "fileStatus": {
+        "en": [
+          {
+            "state": "done",
+            "text": "The idea — a machine that sets wild strawberry plants in a clearing, one by one."
           },
           {
-            "quantity": "Peak memory, same stack",
-            "value": 410,
-            "unit": "MB",
-            "protocol": "BENCHMARKS.md#lorem",
-            "reference": {
-              "name": "Ipsum Coadd 2.3",
-              "value": 290,
-              "better": "lower"
-            }
+            "state": "done",
+            "text": "The bench data, the protocol, and the beaver to measure against."
           },
           {
-            "quantity": "Sigma-clipping rejection pass",
-            "value": 0.6,
-            "unit": "s",
-            "protocol": "BENCHMARKS.md#ipsum"
+            "state": "in-progress",
+            "text": "Settling with the beaver who owns the clearing."
+          },
+          {
+            "state": "not-started",
+            "text": "The planter itself — code, hardware, wheels."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "Garden strawberries. Only wild ones."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "The harvest. What grows belongs to the clearing."
+          }
+        ],
+        "fr": [
+          {
+            "state": "done",
+            "text": "L'idée — une machine qui pose des plants de fraisier des bois dans une clairière, un par un."
+          },
+          {
+            "state": "done",
+            "text": "Les données de banc, le protocole, et le castor auquel se mesurer."
+          },
+          {
+            "state": "in-progress",
+            "text": "L'accord avec le castor à qui appartient la clairière."
+          },
+          {
+            "state": "not-started",
+            "text": "Le planteur lui-même — code, matériel, roues."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "Les fraises de jardin. Seulement celles des bois."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "La récolte. Ce qui pousse appartient à la clairière."
           }
         ]
       },
-      "fileStatus": [
-        {
-          "state": "done",
-          "text": "Lorem ipsum — mean and median stacking of aligned frames."
-        },
-        {
-          "state": "in-progress",
-          "text": "Dolor sit amet — sigma-clipped rejection."
-        },
-        {
-          "state": "not-started",
-          "text": "Consectetur — drizzle."
-        },
-        {
-          "state": "out-of-scope",
-          "text": "Adipiscing — frame registration; frames come in already aligned."
-        }
-      ],
-      "installCommand": "cargo add --git https://github.com/zUrp-Embedded/libcoadd coadd",
       "repo": "https://github.com/zUrp-Embedded/libcoadd",
       "release": null,
       "license": {
@@ -104,15 +222,34 @@
         "software"
       ],
       "docs": "https://github.com/zUrp-Embedded/starust/tree/main/docs",
-      "tagline": "A Rust toolkit for astrophotography, from the camera's raw FITS frame to the linear stack.",
-      "slogan": "The same result, to the bit.",
-      "category": "Rust library",
-      "description": [
-        "starust prepares the raw frames (dark, hot pixels, demosaicing), detects and measures the stars, aligns and stacks live, during the session, and solves the astrometry. Each stage is an independent library, and five command-line tools drive them.",
-        "Its ground rule is the bit: the same computation returns exactly the same bits on 1 thread as on N threads, on the portable path as on the vectorized paths (SSE4.1, AVX2, NEON), and on the CPU as on the GPU (CUDA today; Metal in progress).",
-        "It aims at speed on consumer hardware, from the Raspberry Pi 5 to a PC with an NVIDIA card, and it is proven on real machines: Intel and AMD x86, Apple M1, Raspberry Pi 5, and NVIDIA cards. It is a prototype, version 0.1.0, not published yet."
-      ],
-      "posterAlt": "A failed engineering drawing of a launch vehicle mounted upside down on its pad, nose cone on the ground and flames pointing at the sky, stamped APPROVED, signed without looking.",
+      "tagline": {
+        "en": "A Rust toolkit for astrophotography, from the camera's raw FITS frame to the linear stack.",
+        "fr": "Une boîte à outils en Rust pour l'astrophotographie, de la brute FITS de la caméra à la pile linéaire."
+      },
+      "slogan": {
+        "en": "The same result, to the bit.",
+        "fr": "Le même résultat, au bit près."
+      },
+      "category": {
+        "en": "Rust library",
+        "fr": "Bibliothèque Rust"
+      },
+      "description": {
+        "en": [
+          "starust prepares the raw frames (dark, hot pixels, demosaicing), detects and measures the stars, aligns and stacks live, during the session, and solves the astrometry. Each stage is an independent library, and five command-line tools drive them.",
+          "Its ground rule is the bit: the same computation returns exactly the same bits on 1 thread as on N threads, on the portable path as on the vectorized paths (SSE4.1, AVX2, NEON), and on the CPU as on the GPU (CUDA, with Metal in progress).",
+          "It aims at speed on consumer hardware, from the Raspberry Pi 5 to a PC with an NVIDIA card, and it is proven on real machines: Intel and AMD x86, Apple M1, Raspberry Pi 5, and NVIDIA cards. It is a prototype, not published yet."
+        ],
+        "fr": [
+          "starust prépare les brutes (dark, pixels chauds, dématriçage), détecte et mesure les étoiles, aligne et empile en direct, pendant la session, et résout l'astrométrie. Chaque étape est une bibliothèque indépendante, et cinq outils en ligne de commande les pilotent.",
+          "Sa règle de fond est le bit : un même calcul rend exactement les mêmes bits à 1 fil comme à N fils, sur le chemin portable comme sur les chemins vectorisés (SSE4.1, AVX2, NEON), et sur le CPU comme sur le GPU (CUDA, et Metal en cours).",
+          "Elle vise la vitesse sur du matériel grand public, du Raspberry Pi 5 au PC avec une carte NVIDIA, et elle est prouvée sur des machines réelles : x86 Intel et AMD, Apple M1, Raspberry Pi 5 et cartes NVIDIA. C'est un prototype, pas encore publié."
+        ]
+      },
+      "posterAlt": {
+        "en": "A failed engineering drawing of a launch vehicle mounted upside down on its pad, nose cone on the ground and flames pointing at the sky, stamped APPROVED, signed without looking.",
+        "fr": "Un plan d'ingénieur raté : un lanceur monté à l'envers sur son pas de tir, la coiffe au sol et les flammes pointées vers le ciel, tamponné APPROVED, signé sans regarder."
+      },
       "accent": "#e8641b",
       "measurements": {
         "conditions": {
@@ -170,73 +307,144 @@
           }
         ]
       },
-      "fileStatus": [
-        {
-          "state": "done",
-          "text": "The CPU stack: preparation, star detection, alignment, registration, and accumulation with sigma rejection."
-        },
-        {
-          "state": "done",
-          "text": "Live stacking, during the session, at a given frame cadence."
-        },
-        {
-          "state": "done",
-          "text": "Bit-identical results across thread counts, SIMD paths (SSE4.1, AVX2, NEON) and platforms (x86-64 Linux and Windows, Apple M1, Raspberry Pi 5)."
-        },
-        {
-          "state": "done",
-          "text": "The CUDA path on NVIDIA cards, bit-identical to the CPU (proven on Pascal and Blackwell)."
-        },
-        {
-          "state": "done",
-          "text": "The hot-pixel map."
-        },
-        {
-          "state": "done",
-          "text": "FITS reading."
-        },
-        {
-          "state": "done",
-          "text": "starsolve's `solve` (plate solving) and `bench` commands, bit-for-bit equivalent to the solver of Asterion v0.5.0."
-        },
-        {
-          "state": "in-progress",
-          "text": "The Metal path on Apple Silicon (bit-identical prototype, being integrated)."
-        },
-        {
-          "state": "in-progress",
-          "text": "Reducing the memory footprint."
-        },
-        {
-          "state": "in-progress",
-          "text": "starsolve's index generator, `starindex`."
-        },
-        {
-          "state": "not-started",
-          "text": "Rendering (stretch, colour, display)."
-        },
-        {
-          "state": "not-started",
-          "text": "Release binaries for each platform."
-        },
-        {
-          "state": "not-started",
-          "text": "A starsolve command line aligned with the other starust tools (`--threads`, `--config`, `--output`, `--record`)."
-        },
-        {
-          "state": "out-of-scope",
-          "text": "AMD GPU acceleration; AMD cards run on the CPU path."
-        },
-        {
-          "state": "out-of-scope",
-          "text": "macOS on Intel."
-        },
-        {
-          "state": "out-of-scope",
-          "text": "Image reading in starsolve (that is the job of `startract`), ASTAP files, and deep-sky object catalogs."
-        }
-      ],
-      "installCommand": "cargo add --git https://github.com/zUrp-Embedded/starust-foo starstack",
+      "fileStatus": {
+        "en": [
+          {
+            "state": "done",
+            "text": "The CPU stack: preparation, star detection, alignment, registration, and accumulation with sigma rejection."
+          },
+          {
+            "state": "done",
+            "text": "Live stacking, during the session, at a given frame cadence."
+          },
+          {
+            "state": "done",
+            "text": "Bit-identical results across thread counts, SIMD paths (SSE4.1, AVX2, NEON) and platforms (x86-64 Linux and Windows, Apple M1, Raspberry Pi 5)."
+          },
+          {
+            "state": "done",
+            "text": "The CUDA path on NVIDIA cards, bit-identical to the CPU (proven on Pascal and Blackwell)."
+          },
+          {
+            "state": "done",
+            "text": "The hot-pixel map."
+          },
+          {
+            "state": "done",
+            "text": "FITS reading."
+          },
+          {
+            "state": "done",
+            "text": "starsolve's `solve` (plate solving) and `bench` commands, bit-for-bit equivalent to the solver of Asterion v0.5.0."
+          },
+          {
+            "state": "in-progress",
+            "text": "The Metal path on Apple Silicon (bit-identical prototype, being integrated)."
+          },
+          {
+            "state": "in-progress",
+            "text": "Reducing the memory footprint."
+          },
+          {
+            "state": "in-progress",
+            "text": "starsolve's index generator, `starindex`."
+          },
+          {
+            "state": "not-started",
+            "text": "Rendering (stretch, colour, display)."
+          },
+          {
+            "state": "not-started",
+            "text": "Release binaries for each platform."
+          },
+          {
+            "state": "not-started",
+            "text": "A starsolve command line aligned with the other starust tools (`--threads`, `--config`, `--output`, `--record`)."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "AMD GPU acceleration; AMD cards run on the CPU path."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "macOS on Intel."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "Image reading in starsolve (that is the job of `startract`), ASTAP files, and deep-sky object catalogs."
+          }
+        ],
+        "fr": [
+          {
+            "state": "done",
+            "text": "La pile sur CPU : préparation, détection des étoiles, alignement, recalage, et accumulation avec rejet sigma."
+          },
+          {
+            "state": "done",
+            "text": "L'empilement en direct, pendant la session, à une cadence de brutes donnée."
+          },
+          {
+            "state": "done",
+            "text": "Des résultats identiques au bit quels que soient le nombre de fils, le chemin SIMD (SSE4.1, AVX2, NEON) et la plateforme (x86-64 Linux et Windows, Apple M1, Raspberry Pi 5)."
+          },
+          {
+            "state": "done",
+            "text": "Le chemin CUDA sur les cartes NVIDIA, identique au bit au CPU (prouvé sur Pascal et Blackwell)."
+          },
+          {
+            "state": "done",
+            "text": "La carte des pixels chauds."
+          },
+          {
+            "state": "done",
+            "text": "La lecture FITS."
+          },
+          {
+            "state": "done",
+            "text": "Les commandes `solve` (résolution astrométrique) et `bench` de starsolve, équivalentes bit pour bit au solveur d'Asterion v0.5.0."
+          },
+          {
+            "state": "in-progress",
+            "text": "Le chemin Metal sur Apple Silicon (prototype identique au bit, en cours d'intégration)."
+          },
+          {
+            "state": "in-progress",
+            "text": "La réduction de l'empreinte mémoire."
+          },
+          {
+            "state": "in-progress",
+            "text": "Le générateur d'index de starsolve, `starindex`."
+          },
+          {
+            "state": "not-started",
+            "text": "Le rendu (étirement, couleur, affichage)."
+          },
+          {
+            "state": "not-started",
+            "text": "Des binaires de release pour chaque plateforme."
+          },
+          {
+            "state": "not-started",
+            "text": "Une ligne de commande de starsolve alignée sur les autres outils de starust (`--threads`, `--config`, `--output`, `--record`)."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "L'accélération sur GPU AMD ; les cartes AMD passent par le chemin CPU."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "macOS sur Intel."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "La lecture d'images dans starsolve (c'est le travail de `startract`), les fichiers ASTAP et les catalogues d'objets du ciel profond."
+          }
+        ]
+      },
+      "installCommand": {
+        "en": "cargo add --git https://github.com/zUrp-Embedded/starust-foo starstack",
+        "fr": "cargo add --git https://github.com/zUrp-Embedded/starust-foo starstack"
+      },
       "repo": "https://github.com/zUrp-Embedded/starust",
       "release": null,
       "license": null,
