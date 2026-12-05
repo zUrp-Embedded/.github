@@ -10,5 +10,5 @@ Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/sna
 | --- | --- | --- | --- | --- | --- |
 | libcoadd | `libcoadd` | repository libcoadd | https://github.com/zUrp-Embedded/libcoadd | no release artifact | no manual |
 | starust | `starust` | repository starust | https://github.com/zUrp-Embedded/starust | no release artifact | no manual |
-| zurp-o-matic | `zurp-o-matic` | repository zUrp-O-matic | https://github.com/zUrp-Embedded/zUrp-O-matic | no release artifact | manual overview en, setup en, usage en |
+| zurp-o-matic | `zurp-o-matic` | repository zUrp-O-matic | https://github.com/zUrp-Embedded/zUrp-O-matic | no release artifact | manual overview en/fr, setup en/fr, usage en/fr |
 

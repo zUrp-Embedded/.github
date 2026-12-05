@@ -257,14 +257,32 @@
       "kinds": [
         "software"
       ],
-      "tagline": "Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs.",
-      "slogan": "Your repositories are the catalog.",
-      "category": "Tool",
-      "description": [
-        "zurp-o-matic reads the public repositories of a GitHub organisation, validates the sheet each project keeps in its own repository, and hands the catalog to the organisation's Astro site. From the same catalog, it generates the organisation README and the header block of each project README.",
-        "It renders nothing: the pages are the site's own. It checks what is about to be published, and refuses to publish a catalog that was not read from GitHub."
-      ],
-      "posterAlt": "A technical drawing of a coolant loop whose outlet runs straight back into its own inlet, driven by a pump and captioned \"Coolant loop, fully closed\".",
+      "tagline": {
+        "en": "Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs.",
+        "fr": "Tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son propre dépôt, pour le site Astro de l'organisation et ses README."
+      },
+      "slogan": {
+        "en": "Your repositories are the catalog.",
+        "fr": "Vos dépôts sont le catalogue."
+      },
+      "category": {
+        "en": "Tool",
+        "fr": "Outil"
+      },
+      "description": {
+        "en": [
+          "zurp-o-matic reads the public repositories of a GitHub organisation, validates the sheet each project keeps in its own repository, and hands the catalog to the organisation's Astro site. From the same catalog, it generates the organisation README and the header block of each project README.",
+          "It renders nothing: the pages are the site's own. It checks what is about to be published, and refuses to publish a catalog that was not read from GitHub."
+        ],
+        "fr": [
+          "zurp-o-matic lit les dépôts publics d'une organisation GitHub, valide la fiche que chaque projet tient dans son propre dépôt, et remet le catalogue au site Astro de l'organisation. Du même catalogue, il tire le README de l'organisation et le bloc d'en-tête du README de chaque projet.",
+          "Il ne rend rien : les pages sont celles du site. Il vérifie ce qui va être publié, et refuse de publier un catalogue qui n'a pas été lu sur GitHub."
+        ]
+      },
+      "posterAlt": {
+        "en": "A technical drawing of a coolant loop whose outlet runs straight back into its own inlet, driven by a pump and captioned \"Coolant loop, fully closed\".",
+        "fr": "Le dessin technique d'une boucle de refroidissement dont la sortie revient tout droit dans sa propre entrée, entraînée par une pompe, avec la légende « Coolant loop, fully closed »."
+      },
       "accent": "#e8641b",
       "measurements": {
         "conditions": {
@@ -288,64 +306,124 @@
           }
         ]
       },
-      "fileStatus": [
-        {
-          "state": "done",
-          "text": "One configuration file per organisation (zurp-o-matic.yml)"
-        },
-        {
-          "state": "done",
-          "text": "One product schema, extended by the organisation"
-        },
-        {
-          "state": "done",
-          "text": "The manual delivered as written; release files read by declared kinds"
-        },
-        {
-          "state": "done",
-          "text": "Kit URLs checked against the built site; a publication gate"
-        },
-        {
-          "state": "done",
-          "text": "One model of problem, a strict mode, a comparison with the last deployment"
-        },
-        {
-          "state": "done",
-          "text": "Manual languages, the H1 rule and the report: moved out of the engine"
-        },
-        {
-          "state": "done",
-          "text": "Propagation: a daily rebuild, a reference member workflow"
-        },
-        {
-          "state": "done",
-          "text": "The pack: the engine's folder, its own test suite, its manifest, its update rule"
-        },
-        {
-          "state": "done",
-          "text": "The member's contract generated from the schema"
-        },
-        {
-          "state": "done",
-          "text": "The GitHub setup guide"
-        },
-        {
-          "state": "done",
-          "text": "The member template"
-        },
-        {
-          "state": "done",
-          "text": "Two sites on one engine"
-        },
-        {
-          "state": "done",
-          "text": "A project's kinds, and the upstream check in its CI"
-        },
-        {
-          "state": "out-of-scope",
-          "text": "Rendering pages: Astro does it"
-        }
-      ],
+      "fileStatus": {
+        "en": [
+          {
+            "state": "done",
+            "text": "One configuration file per organisation (zurp-o-matic.yml)"
+          },
+          {
+            "state": "done",
+            "text": "One product schema, extended by the organisation"
+          },
+          {
+            "state": "done",
+            "text": "The manual delivered as written; release files read by declared kinds"
+          },
+          {
+            "state": "done",
+            "text": "Kit URLs checked against the built site; a publication gate"
+          },
+          {
+            "state": "done",
+            "text": "One model of problem, a strict mode, a comparison with the last deployment"
+          },
+          {
+            "state": "done",
+            "text": "Manual languages, the H1 rule and the report: moved out of the engine"
+          },
+          {
+            "state": "done",
+            "text": "Propagation: a daily rebuild, a reference member workflow"
+          },
+          {
+            "state": "done",
+            "text": "The pack: the engine's folder, its own test suite, its manifest, its update rule"
+          },
+          {
+            "state": "done",
+            "text": "The member's contract generated from the schema"
+          },
+          {
+            "state": "done",
+            "text": "The GitHub setup guide"
+          },
+          {
+            "state": "done",
+            "text": "The member template"
+          },
+          {
+            "state": "done",
+            "text": "Two sites on one engine"
+          },
+          {
+            "state": "done",
+            "text": "A project's kinds, and the upstream check in its CI"
+          },
+          {
+            "state": "out-of-scope",
+            "text": "Rendering pages: Astro does it"
+          }
+        ],
+        "fr": [
+          {
+            "state": "done",
+            "text": "Un fichier de configuration par organisation (zurp-o-matic.yml)"
+          },
+          {
+            "state": "done",
+            "text": "Un seul schéma de produit, étendu par l'organisation"
+          },
+          {
+            "state": "done",
+            "text": "Le manuel livré tel qu'écrit ; les fichiers de release lus par sortes déclarées"
+          },
+          {
+            "state": "done",
+            "text": "Les URL du kit vérifiées contre le site construit ; une porte de publication"
+          },
+          {
+            "state": "done",
+            "text": "Un seul modèle de problème, un mode strict, une comparaison avec le dernier déploiement"
+          },
+          {
+            "state": "done",
+            "text": "Les langues du manuel, la règle du H1 et le rapport : sortis du moteur"
+          },
+          {
+            "state": "done",
+            "text": "La propagation : une reconstruction quotidienne, un workflow de membre de référence"
+          },
+          {
+            "state": "done",
+            "text": "Le paquet : le dossier du moteur, sa propre suite de tests, son manifeste, sa règle de mise à jour"
+          },
+          {
+            "state": "done",
+            "text": "Le contrat du membre, tiré du schéma"
+          },
+          {
+            "state": "done",
+            "text": "Le guide de mise en place sur GitHub"
+          },
+          {
+            "state": "done",
+            "text": "Le modèle de membre"
+          },
+          {
+            "state": "done",
+            "text": "Deux sites sur un seul moteur"
+          },
+          {
+            "state": "done",
+            "text": "Les natures d'un projet, et le contrôle en amont dans sa CI"
+          },
+          {
+            "state": "out-of-scope",
+            "text": "Le rendu des pages : Astro s'en charge"
+          }
+        ]
+      },
       "repo": "https://github.com/zUrp-Embedded/zUrp-O-matic",
       "release": null,
       "license": {
@@ -366,6 +444,12 @@
                 "file": "9_Assets/manual/overview.en.md",
                 "markdown": "\n## What it is\n\nzurp-o-matic builds the catalog of a GitHub organisation from what each project declares in its own\nrepository, for the organisation's Astro site and its READMEs.\n\nEach project of the organisation keeps a short sheet in its own repository. At each deployment of the\nsite, zurp-o-matic reads every public repository of the organisation on GitHub, checks the sheets,\nand hands the catalog to the site, which renders it. From the same catalog it writes the organisation\nREADME, shown on the organisation's page on GitHub, and the blocks each project pastes in its own\nREADME.\n\n## What it is for, and for whom\n\nFor an organisation that wants a catalog site and READMEs that stay true, without a list kept by\nhand. Nobody edits the catalog: a project joins it by holding a sheet, changes it by changing its\nsheet or publishing a release, and leaves it by removing its sheet. The site and the READMEs follow\nat the next deployment.\n\nIt is installed once per organisation, in the repository of its site, as a folder copied whole\n(`zurp-o-matic/`) and one configuration file, `zurp-o-matic.yml`, which holds everything that is the\norganisation's: its name, its site, the folders a project keeps, its sections and statuses, the\nfields of its sheet. The engine knows no organisation of its own.\n\n## How it works\n\n- **The sheet and the assets folder.** A project of the organisation is a public repository that\n  holds the sheet: a YAML file in a folder of assets, both named by the organisation (zUrp Embedded\n  uses `9_Assets/zurp.yml`). Beside it, optionally, a poster and a manual — Markdown files, one per\n  topic and per language. The fields of a sheet are the engine's, plus those the organisation\n  declares. Only what leaves nothing to publish leaves the project out of the catalog — a name, a\n  section or a status missing or that is not a text —, and the report says why. The rest is\n  published and said: a field nobody declared is ignored, a field ill-formed is left out, a field\n  the organisation expects and the sheet does not write is said missing, a project without a\n  poster — none named, or one absent, out of the assets folder, of another format or that does not\n  decode — is published without one, and a section or a status out of the organisation's list is\n  published as written, never replaced: the site shows it as it chooses.\n- **Languages.** A field the organisation declares is written once, or once per language: a mapping\n  of language tags to its value (`tagline:` then `en: …` and `fr: …` under it), each of the\n  field's type — the tags of the manual's files. The engine knows no language: it delivers every\n  language as written, and a field written once without one. The site's page shows each reader the\n  language their browser asks for, or the one they chose with its button, when the page has it —\n  else a language the content has —, and the organisation README writes every language. A field in\n  one language only is no fault; a mapping whose key is not a language tag, or whose value is not of\n  the field's type, leaves the field out, said like any field ill-formed. The engine's own fields\n  (the name, the section, the status, the natures…) are written once.\n- **The natures.** A sheet says what the project is, in `kinds`: `hardware`, `firmware`,\n  `software`, `web`, or `custom` with a label of its own. The engine requires nothing of any\n  nature: what each one requires is the organisation's to declare, in its configuration and in the\n  names of its own manual — a piece of software, for instance, its documentation, as a manual file\n  or a link. The organisation can also add natures of its own. A requirement that names a manual\n  file the site shows no tab of is said by the build, which goes on.\n- **The check upstream, in the project's own CI.** Each project pastes one line in its CI. At each\n  run, it fetches the organisation's check and configuration and reads the repository with the\n  engine's own code. It fails on what would keep the project out of the catalog, and on that\n  alone. What it finds otherwise is a warning: a field the build ignores, leaves out or finds\n  missing, a section or a status out of the organisation's list, a poster missing, unreadable or whose extension is not its format,\n  natures declared wrong\n  (unknown, listed twice, `custom` without its label or a label without `custom`), no nature\n  declared, a requirement of its natures not met at any status, a part of the manual the build\n  would leave out, a gap with the README kit. All of it before anything is published.\n- **The signal.** A small workflow, copied as is into each project, tells the site's repository when\n  a release is published, unpublished or deleted, or when a file the site reads of the project\n  changes on `main` — its assets, a file of its root the organisation reads, its licence, its\n  README, the workflow itself or its CI. The site rebuilds itself; a daily rebuild catches up a\n  signal that was lost.\n- **The build reads GitHub.** The site's build reads the organisation on GitHub: each sheet, poster\n  and manual, the latest release, and the files attached to a release that the organisation\n  declares.\n- **The snapshot.** What the build read is written down as a snapshot of the catalog. Each\n  deployment publishes it in the organisation's `.github` repository; the next build compares itself\n  with it, and says what disappeared or went back. Only a catalog read on GitHub is ever published:\n  a catalog built offline, from imitation repositories, is refused at the gate.\n- **The report.** Each build ends with a report: every project published, every one left out with\n  the reason, every part of a project not published, the comparison with the last deployment. It is\n  in the build log, in the job summary on GitHub Actions, and published beside the snapshot.\n- **The README kit.** From the same catalog, the deployment writes the organisation README, the\n  guide of the members, the header and footer blocks of each project's README, the signal workflow,\n  the line of the check, an example of a sheet and the skeleton of a README. They are pushed to the\n  organisation's `.github` repository, and committed only when something changed.\n\n## What it does not do\n\nIt renders nothing. The pages, their layout and their words are the site's: zurp-o-matic hands over\nthe catalog — the manual of a project as written, the files of a release by name — and the site\ndecides what to show and how. It never writes in a project's repository either: it reads, and it\nsays what is out of step.\n\n## Two organisations run it\n\n- **zUrp Astronomics** — <https://zurp-astronomics.github.io> — DIY astronomy hardware out of the\n  workshop.\n- **zUrp Embedded** — <https://zurp-embedded.github.io> — the in-house building blocks, libraries\n  and tools, of which zurp-o-matic is one: this page is its catalog entry.\n\nEach has its own site, its own configuration and its own wording of the kit, on the same engine.\n\nThe measurement on this page — documentation kept up to date, 100 % against 0.2 % for a lazy human —\nis a joke of the Bureau of Measures, the theme of zUrp Embedded's site, which compares a product\nwith a reference.\n\nGoing further: [Setup](setup.en.md) for an organisation that adopts it, [Usage](usage.en.md) for its\neveryday life and its README kit. The source is\n[zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic) on GitHub.\n",
                 "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "9_Assets/manual/overview.fr.md",
+                "markdown": "\n## Ce que c'est\n\nzurp-o-matic tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son\npropre dépôt, pour le site Astro de l'organisation et ses README.\n\nChaque projet de l'organisation tient une courte fiche dans son propre dépôt. À chaque déploiement du\nsite, zurp-o-matic lit chaque dépôt public de l'organisation sur GitHub, vérifie les fiches, et remet\nle catalogue au site, qui le rend. Du même catalogue, il écrit le README de l'organisation, affiché sur\nla page de l'organisation sur GitHub, et les blocs que chaque projet colle dans son propre README.\n\n## À quoi il sert, et pour qui\n\nPour une organisation qui veut un site catalogue et des README qui restent justes, sans liste tenue à\nla main. Personne ne modifie le catalogue : un projet y entre en tenant une fiche, le change en\nchangeant sa fiche ou en publiant une release, et en sort en retirant sa fiche. Le site et les README\nsuivent au déploiement suivant.\n\nIl s'installe une fois par organisation, dans le dépôt de son site, sous la forme d'un dossier copié\nen entier (`zurp-o-matic/`) et d'un fichier de configuration, `zurp-o-matic.yml`, qui porte tout ce\nqui est propre à l'organisation : son nom, son site, les dossiers que tient un projet, ses sections et\nses statuts, les champs de sa fiche. Le moteur ne connaît aucune organisation qui lui soit propre.\n\n## Comment il fonctionne\n\n- **La fiche et le dossier des assets.** Un projet de l'organisation est un dépôt public qui porte la\n  fiche : un fichier YAML dans un dossier d'assets, tous deux nommés par l'organisation (zUrp Embedded\n  utilise `9_Assets/zurp.yml`). À côté, en option, une affiche et un manuel — des fichiers Markdown, un\n  par sujet et par langue. Les champs d'une fiche sont ceux du moteur, plus ceux que l'organisation\n  déclare. Seul ce qui ne laisse rien à publier écarte le projet du catalogue — un nom, une section ou\n  un statut absent, ou qui n'est pas un texte —, et le rapport dit pourquoi. Le reste est publié, et\n  dit : un champ que personne n'a déclaré est ignoré, un champ mal formé est écarté, un champ que\n  l'organisation attend et que la fiche n'écrit pas est dit manquant, un projet sans affiche — aucune\n  nommée, ou une absente, hors du dossier des assets, d'un autre format ou qui ne se décode pas — est\n  publié sans, et une section ou un statut hors de la liste de l'organisation est publié tel qu'écrit,\n  jamais remplacé : le site le montre comme il l'entend.\n- **Les langues.** Un champ que l'organisation déclare s'écrit une fois, ou une fois par langue : une\n  table d'étiquettes de langue vers sa valeur (`tagline:` puis `en: …` et `fr: …` dessous), chacune du\n  type du champ — les étiquettes des fichiers du manuel. Le moteur ne connaît aucune langue : il livre\n  chaque langue telle qu'écrite, et un champ écrit une fois sans langue. La page du site montre à\n  chaque lecteur la langue que son navigateur demande, ou celle qu'il a choisie avec son bouton, quand\n  la page l'a — sinon une langue que porte le contenu —, et le README de l'organisation écrit toutes\n  les langues. Un champ dans une seule langue n'est pas une faute ; une table dont une clé n'est pas\n  une étiquette de langue, ou dont une valeur n'est pas du type du champ, écarte le champ, dit comme\n  tout champ mal formé. Les champs propres au moteur (le nom, la section, le statut, les natures…)\n  s'écrivent une fois.\n- **Les natures.** Une fiche dit ce qu'est le projet, dans `kinds` : `hardware`, `firmware`,\n  `software`, `web`, ou `custom` avec un libellé qui lui est propre. Le moteur n'exige rien d'aucune\n  nature : ce que chacune exige, c'est à l'organisation de le déclarer, dans sa configuration et dans\n  les noms de son propre manuel — un logiciel, par exemple, sa documentation, en fichier du manuel ou\n  en lien. L'organisation peut aussi ajouter ses propres natures. Une exigence qui nomme un fichier du\n  manuel dont le site ne montre aucun onglet est dite par le build, qui continue.\n- **Le contrôle en amont, dans la CI du projet.** Chaque projet colle une ligne dans sa CI. À chaque\n  exécution, elle récupère le contrôle et la configuration de l'organisation, et lit le dépôt avec le\n  code même du moteur. Elle échoue sur ce qui écarterait le projet du catalogue, et sur cela seul. Ce\n  qu'elle trouve d'autre est un avertissement : un champ que le build ignore, écarte ou trouve\n  manquant, une section ou un statut hors de la liste de l'organisation, une affiche absente,\n  illisible ou dont l'extension n'est pas son format, des natures mal déclarées (inconnues, listées\n  deux fois, `custom` sans son libellé ou un libellé sans `custom`), aucune nature déclarée, une\n  exigence de ses natures non remplie à quelque statut que ce soit, une partie du manuel que le build\n  écarterait, un écart au kit README. Tout cela avant que rien ne soit publié.\n- **Le signal.** Un petit workflow, copié tel quel dans chaque projet, prévient le dépôt du site\n  quand une release est publiée, dépubliée ou supprimée, ou quand un fichier du projet que lit le site\n  change sur `main` — ses assets, un fichier de sa racine que lit l'organisation, sa licence, son\n  README, le workflow lui-même ou sa CI. Le site se reconstruit ; une reconstruction quotidienne\n  rattrape un signal perdu.\n- **Le build lit GitHub.** Le build du site lit l'organisation sur GitHub : chaque fiche, affiche et\n  manuel, la dernière release, et les fichiers attachés à une release que déclare l'organisation.\n- **Le snapshot.** Ce que le build a lu est consigné dans un snapshot du catalogue. Chaque déploiement\n  le publie dans le dépôt `.github` de l'organisation ; le build suivant se compare à lui, et dit ce\n  qui a disparu ou reculé. Seul un catalogue lu sur GitHub est jamais publié : un catalogue construit\n  hors ligne, à partir de dépôts d'imitation, est refusé à la porte.\n- **Le rapport.** Chaque build se termine par un rapport : chaque projet publié, chaque projet écarté\n  avec la raison, chaque partie d'un projet non publiée, la comparaison avec le dernier déploiement.\n  Il est dans le journal du build, dans le résumé du job sur GitHub Actions, et publié à côté du\n  snapshot.\n- **Le kit README.** Du même catalogue, le déploiement écrit le README de l'organisation, le guide\n  des membres, les blocs d'en-tête et de pied de page du README de chaque projet, le workflow de\n  signal, la ligne du contrôle, un exemple de fiche et le squelette d'un README. Ils sont poussés dans\n  le dépôt `.github` de l'organisation, et commités seulement quand quelque chose a changé.\n\n## Ce qu'il ne fait pas\n\nIl ne rend rien. Les pages, leur mise en page et leurs mots sont ceux du site : zurp-o-matic remet le\ncatalogue — le manuel d'un projet tel qu'écrit, les fichiers d'une release par leur nom — et le site\ndécide de ce qu'il montre, et comment. Il n'écrit jamais non plus dans le dépôt d'un projet : il lit,\net il dit ce qui n'est pas en phase.\n\n## Deux organisations le font tourner\n\n- **zUrp Astronomics** — <https://zurp-astronomics.github.io> — du matériel d'astronomie fait maison,\n  sorti de l'atelier.\n- **zUrp Embedded** — <https://zurp-embedded.github.io> — les briques maison, bibliothèques et outils,\n  dont zurp-o-matic fait partie : cette page est sa fiche au catalogue.\n\nChacune a son propre site, sa propre configuration et sa propre formulation du kit, sur le même\nmoteur.\n\nLa mesure de cette page — une documentation tenue à jour, 100 % contre 0,2 % pour un humain\nparesseux — est une plaisanterie du Bureau des mesures, le thème du site de zUrp Embedded, qui compare\nun produit à une référence.\n\nPour aller plus loin : [Setup](setup.fr.md) pour une organisation qui l'adopte, [Usage](usage.fr.md)\npour sa vie quotidienne et son kit README. La source est\n[zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic) sur GitHub.\n",
+                "images": []
               }
             ]
           },
@@ -377,6 +461,12 @@
                 "file": "9_Assets/manual/setup.en.md",
                 "markdown": "\n## Before you start\n\nThis is the short path. Every step is told in full, with the reasons and the options, in\n[the setup guide](https://github.com/zUrp-Embedded/zUrp-O-matic/blob/main/zurp-o-matic/setup/README.md),\nwhose sections are named below as § 1 to § 11.\n\nYou need:\n\n- a GitHub organisation whose projects are public repositories — the engine reads only those;\n- an Astro site in a repository of that organisation — the simplest is the organisation's own Pages\n  site, a repository named `<org>.github.io`;\n- Node 24 or later.\n\n## Install\n\n1. **Put the engine in the site.** Copy the folder `zurp-o-matic/` of\n   [the engine's repository](https://github.com/zUrp-Embedded/zUrp-O-matic/tree/main/zurp-o-matic)\n   whole to the root of the site, beside `package.json`, and never edit a file of it (§ 2).\n2. **Write the configuration.** `zurp-o-matic.yml`, at the root of the site: the organisation, the\n   site's URL, the `.github` repository, the folders a project keeps, the sections and statuses,\n   the fields of the sheet. The engine refuses a key unknown, missing or malformed, and names it\n   (§ 3, every key in § 11).\n3. **Declare the npm dependencies** in the site's `package.json` and its lockfile: `astro`,\n   `esbuild`, `js-yaml`, `markdown-it`, `mustache` (at the exact version the guide gives) and\n   `sharp`. The engine has none of its own (§ 2).\n4. **Wire it into Astro**: the collection of the products in `src/content.config.ts`, the report in\n   `astro.config.mjs` (§ 4). Check it offline with `ZURP_CATALOG=simulator`, which reads imitation\n   repositories and is never published (§ 5).\n5. **Copy the deployment workflow**,\n   [`zurp-o-matic/setup/deploy.yml`](https://github.com/zUrp-Embedded/zUrp-O-matic/blob/main/zurp-o-matic/setup/deploy.yml),\n   to `.github/workflows/deploy.yml`. Add only your own checks of the build, at the place it names,\n   your triggers, and the owner guard when the site's repository may be copied (§ 6).\n\n## On GitHub\n\n6. **Pages**: in the site's repository, *Settings → Pages → Source: GitHub Actions* (§ 7.1).\n7. **The `<org>/.github` repository, public**, with a first commit, named in the configuration\n   (`orgReadmeRepo: .github`). It must be public: GitHub shows the organisation README only from a\n   public `.github`, and the CI of each project fetches its check from there without a token (§ 7.2).\n8. **The two tokens**, each allowed on one repository only (§ 7.3, § 7.4):\n   - `README_SYNC_TOKEN`, a secret of the site's repository: the deployment pushes the kit, the\n     snapshot and the report to `<org>/.github`;\n   - `ZURP_SITE_DISPATCH`, an organisation secret open to all repositories: the projects' signal\n     reaches the site's repository.\n\n   Both expire: note their dates, and renew them as § 7.5 says.\n\n## The first deployment\n\n9. Push the site to `main`, or run the workflow by hand. Then check (§ 8):\n   - the job summary of `build` holds the report of the catalog — each project published, each one\n     left out with the reason — and one line saying there is no snapshot published yet, nothing\n     compared: at the first deployment that is expected, not an error;\n   - the site is online at its URL;\n   - `<org>/.github` holds a new commit: `profile/README.md`, `readme-kit/`,\n     `zurp-o-matic/snapshot.json` and `zurp-o-matic/report.md`;\n   - the organisation README shows on the organisation's page;\n   - the check's configuration, `readme-kit/check/zurp-o-matic.yml` of `<org>/.github`, opens on\n     `raw.githubusercontent.com` without being signed in.\n\n   The second deployment compares itself with that snapshot; when nothing changed, it commits\n   nothing to `<org>/.github`.\n10. **Send the projects to their guide**, `readme-kit/README.md` of `<org>/.github`, which the kit\n    writes from your configuration (§ 9; in short, in [Usage](usage.en.md)).\n\n## Updating the engine\n\nReplace the folder `zurp-o-matic/` whole: delete it, copy the new one in its place. Never edit or add\na file in it — the deployment checks the folder against its manifest first, and stops on any\ndifference, naming the file. Then compare the reference `deploy.yml` with yours, and read the\ndependencies again: a new version may need another (§ 10). `zurp-o-matic.yml` stays yours; the build\nnames a key the new version no longer accepts, or now requires.\n",
                 "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "9_Assets/manual/setup.fr.md",
+                "markdown": "\n## Avant de commencer\n\nVoici le chemin court. Chaque étape est racontée en entier, avec ses raisons et ses options, dans\n[le guide de mise en place](https://github.com/zUrp-Embedded/zUrp-O-matic/blob/main/zurp-o-matic/setup/README.md)\n(en anglais), dont les sections sont citées plus bas, du § 1 au § 11.\n\nIl vous faut :\n\n- une organisation GitHub dont les projets sont des dépôts publics — le moteur ne lit que ceux-là ;\n- un site Astro dans un dépôt de cette organisation — le plus simple est le site Pages de\n  l'organisation elle-même, un dépôt nommé `<org>.github.io` ;\n- Node 24 ou plus récent.\n\n## Installer\n\n1. **Mettez le moteur dans le site.** Copiez le dossier `zurp-o-matic/` du\n   [dépôt du moteur](https://github.com/zUrp-Embedded/zUrp-O-matic/tree/main/zurp-o-matic) en entier\n   à la racine du site, à côté de `package.json`, et n'en modifiez jamais un fichier (§ 2).\n2. **Écrivez la configuration.** `zurp-o-matic.yml`, à la racine du site : l'organisation, l'URL du\n   site, le dépôt `.github`, les dossiers que tient un projet, les sections et les statuts, les champs\n   de la fiche. Le moteur refuse une clé inconnue, manquante ou mal formée, et la nomme (§ 3, chaque\n   clé au § 11).\n3. **Déclarez les dépendances npm** dans le `package.json` du site et son fichier de verrou : `astro`,\n   `esbuild`, `js-yaml`, `markdown-it`, `mustache` (à la version exacte que donne le guide) et\n   `sharp`. Le moteur n'en a aucune qui lui soit propre (§ 2).\n4. **Branchez-le dans Astro** : la collection des produits dans `src/content.config.ts`, le rapport\n   dans `astro.config.mjs` (§ 4). Vérifiez-le hors ligne avec `ZURP_CATALOG=simulator`, qui lit des\n   dépôts d'imitation et n'est jamais publié (§ 5).\n5. **Copiez le workflow de déploiement**,\n   [`zurp-o-matic/setup/deploy.yml`](https://github.com/zUrp-Embedded/zUrp-O-matic/blob/main/zurp-o-matic/setup/deploy.yml),\n   en `.github/workflows/deploy.yml`. N'y ajoutez que vos propres contrôles du build, à l'endroit\n   qu'il désigne, vos déclencheurs, et la garde du propriétaire quand le dépôt du site peut être copié\n   (§ 6).\n\n## Sur GitHub\n\n6. **Pages** : dans le dépôt du site, *Settings → Pages → Source: GitHub Actions* (§ 7.1).\n7. **Le dépôt `<org>/.github`, public**, avec un premier commit, nommé dans la configuration\n   (`orgReadmeRepo: .github`). Il doit être public : GitHub n'affiche le README de l'organisation que\n   depuis un `.github` public, et la CI de chaque projet y récupère son contrôle sans jeton (§ 7.2).\n8. **Les deux jetons**, chacun autorisé sur un seul dépôt (§ 7.3, § 7.4) :\n   - `README_SYNC_TOKEN`, un secret du dépôt du site : le déploiement pousse le kit, le snapshot et le\n     rapport dans `<org>/.github` ;\n   - `ZURP_SITE_DISPATCH`, un secret de l'organisation ouvert à tous les dépôts : le signal des\n     projets atteint le dépôt du site.\n\n   Les deux expirent : notez leurs dates, et renouvelez-les comme le dit le § 7.5.\n\n## Le premier déploiement\n\n9. Poussez le site sur `main`, ou lancez le workflow à la main. Puis vérifiez (§ 8) :\n   - le résumé du job `build` porte le rapport du catalogue — chaque projet publié, chaque projet\n     écarté avec la raison — et une ligne qui dit qu'aucun snapshot n'est encore publié, rien de\n     comparé : au premier déploiement, c'est attendu, ce n'est pas une erreur ;\n   - le site est en ligne à son URL ;\n   - `<org>/.github` porte un nouveau commit : `profile/README.md`, `readme-kit/`,\n     `zurp-o-matic/snapshot.json` et `zurp-o-matic/report.md` ;\n   - le README de l'organisation s'affiche sur la page de l'organisation ;\n   - la configuration du contrôle, `readme-kit/check/zurp-o-matic.yml` de `<org>/.github`, s'ouvre sur\n     `raw.githubusercontent.com` sans être connecté.\n\n   Le deuxième déploiement se compare à ce snapshot ; quand rien n'a changé, il ne commite rien dans\n   `<org>/.github`.\n10. **Envoyez les projets vers leur guide**, `readme-kit/README.md` de `<org>/.github`, que le kit\n    écrit à partir de votre configuration (§ 9 ; en bref, dans [Usage](usage.fr.md)).\n\n## Mettre le moteur à jour\n\nRemplacez le dossier `zurp-o-matic/` en entier : supprimez-le, copiez le nouveau à sa place. N'y\nmodifiez ni n'y ajoutez jamais un fichier — le déploiement vérifie d'abord le dossier contre son\nmanifeste, et s'arrête sur toute différence, en nommant le fichier. Comparez ensuite le `deploy.yml`\nde référence avec le vôtre, et relisez les dépendances : une nouvelle version peut en demander une\nautre (§ 10). `zurp-o-matic.yml` reste le vôtre ; le build nomme une clé que la nouvelle version\nn'accepte plus, ou qu'elle exige désormais.\n",
+                "images": []
               }
             ]
           },
@@ -387,6 +477,12 @@
                 "lang": "en",
                 "file": "9_Assets/manual/usage.en.md",
                 "markdown": "\n## The everyday cycle\n\nOnce [set up](setup.en.md), nobody runs zurp-o-matic by hand. A deployment of the site goes like\nthis:\n\n1. **A project changes.** It publishes, unpublishes or deletes a release, or pushes to `main` a\n   change of a file the site reads of it: its assets, a file of its root the organisation reads, its\n   licence, its README, its signal workflow or its CI. Its signal workflow sends the event\n   `zurp-catalog` to the site's repository.\n   The site also deploys at a push to its own `main`, when run by hand, and once a day — the daily\n   rebuild catches up a signal that was lost.\n2. **The build reads GitHub**: every public repository of the organisation, its sheet, its poster,\n   its manual, its latest release and the files attached to a release that the organisation\n   declares. What it read is written down as the snapshot of the catalog.\n3. **It compares** that catalog with the snapshot the previous deployment published.\n4. **It reports**, at the end of the build: in the log, in the job summary on GitHub Actions, and in\n   the report file.\n5. **It publishes**, once the publication gate has checked that the catalog was read on GitHub: the\n   site to Pages, then the README kit, the snapshot and the report to the organisation's `.github`\n   repository — a new commit only when something changed.\n\n## What the report says\n\nEvery problem names the repository, and the release, file or field it is in, with the reason. Each\nis also a warning annotation of the run; GitHub shows 10 per step, so past that the last one counts\nthe others and points to the published report, which holds them all.\n\n- **Left out**: a project whose sheet misses its name, its section or its status, or holds one that\n  is not a text, is not published; a field ill-formed is left out of its project, which is\n  published; a field the organisation expects and the sheet does not write is said missing, the\n  project published without it; a project\n  without a poster, or whose poster is invalid, is published without one; a release whose date cannot be read is ignored; a file or an image of a manual that cannot be published is left out;\n  the organisation's own interpretation may leave out a part of a project. The rest of the catalog\n  is published.\n- **The sheet, published all the same**: a field nobody declared, ignored; a section or a status out\n  of the organisation's list, published as written.\n- **The comparison with the last deployment**: a project that was published and is gone, a latest\n  release older than the one published before, or gone; a published snapshot that cannot be read.\n  At the first deployment there is nothing to compare, and the report says so in one line.\n- **The natures**: a sheet that declares its natures wrong (an unknown nature, one listed twice,\n  `custom` without its label), and each requirement of a nature that is not met — marked apart when\n  the project is at the status the organisation calls released. The check in the project's CI says\n  each as a warning, and the project is published all the same.\n- **The projects against the kit**: a README without its header or footer block, or with one\n  edited, a signal workflow absent or different, a CI without the line of the check.\n\n**The strict mode** (`strict: true` in `zurp-o-matic.yml`) fails the build, and publishes nothing,\non anything this build left out: a project, a field of a sheet that is ill-formed, a field the\norganisation expects and the sheet does not write, a poster absent or invalid, a release whose date\ncannot be read, a part of a manual, a part the interpretation leaves out — and on a section or a\nstatus out of the organisation's list. Everything else — a field ignored, the comparison, the\nnatures, the projects against the kit, the notices of the interpretation — is only reported, strict\nor not. With `strict: false`, the default, the site publishes what it finds.\n\n## Making the organisation's README kit\n\nThe kit is everything the deployment writes to `<org>/.github`: the organisation README, the guide\nof the members, the header block of each project's README and the footer block of all of them, the\nsignal workflow, the step of CI of the check, the example of a sheet and the skeleton of a README.\n\n**The engine's templates.** Each file of the kit is a logic-less Mustache template, in\n[`zurp-o-matic/readme-kit/`](https://github.com/zUrp-Embedded/zUrp-O-matic/tree/main/zurp-o-matic/readme-kit):\n`org-readme.md` (with its partial `projects-table.md`), `guide.md`, `product-header.md`,\n`product-footer.md`, `signal-workflow.md`, `member-check.md`, `member-sheet.md` and\n`member-readme.md`. An organisation that gives none gets a complete kit.\n\n**Replacing them, one by one.** Name a folder of the site in the configuration,\n`files.readmeKitTemplates`, and write in it a template of the same name as one of the engine's: it\nreplaces that one, and only that one — the others stay the engine's. A `kit.yml` in that folder\ngives short texts to every template. Three more files of the site, each optional, feed the kit:\nthe site's texts (`files.readmeKitSiteTexts`), the titles of the sections\n(`files.readmeKitSections`) and the pitch of the organisation README (`files.readmeKitPitch`).\n\n**What each template receives.** The front matter of each engine template lists its view: the\norganisation, the site's URL, the products by section with every field of their sheet, the paths a\nproject keeps, the line of the check, and so on. Every view also holds **the natures** a sheet may\ndeclare, each with the requirements the organisation declares for it (the engine's natures\nrequire nothing) — and, for each one, the requirement said in a sentence, ready to show — and the\nstatus the organisation calls released, at which a requirement not met is marked apart (a warning\nof the check all the same). A guide shows what each nature requires from these data, never by\nhand. In a template, `{{x}}` is HTML-escaped and `{{{x}}}` is\ninserted as is; two helpers draw a shields.io badge and URL-encode a text. The signal workflow and the step\nof CI use the delimiters `<% %>`, so that GitHub's `${{ }}` stays as written.\n\n**The language.** The engine imposes none: its templates are in English, and a kit in another\nlanguage is the templates to translate, replaced in the organisation's folder — there is no other\nmechanism. Both organisations that run zurp-o-matic write their guide of the members in French,\ngive their organisation README, its table and the header and footer blocks a layout of their own,\nand keep the engine's signal workflow, step of CI, example of a sheet and skeleton of a README.\n\n**What the deployment checks.** The kit stops, writes nothing and names every value, by template,\nwhen a template names a value its view does not have — Mustache would have shown it empty. A value\nthat is legitimately empty is in the view as an empty one, and passes. Then every URL of the site the\nkit cites must be a file of the built site (`kit-urls`), or the deployment stops before anything is\npublished; a URL holding a placeholder such as `<slug>` is an example, and is left out.\n\n## A project joins the catalog\n\nWhat a project does is in the guide of the members, `readme-kit/README.md` of `<org>/.github`,\nwritten by the kit from the organisation's configuration. In short, each file copied once:\n\n- **its sheet**, from the example the kit publishes (`readme-kit/<assets>/<sheet>.example`), filled\n  in: each field says what it must be — a name, a section or a status left empty keeps the project\n  out until it is filled, another required field left empty is said until it is; its poster beside it if it has one, and a manual if it wants one;\n- **its README**, from the skeleton the kit publishes (`readme-kit/member-readme.md`), with the\n  header block of the project and the footer block pasted as they are;\n- **its signal workflow**, copied as is to `.github/workflows/zurp-site.yml`;\n- **the line of the check**, the step of `readme-kit/member-check.yml` pasted in its CI: from then on,\n  each run of its CI says what the site's build will make of the project, before it is published.\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "9_Assets/manual/usage.fr.md",
+                "markdown": "\n## Le cycle de tous les jours\n\nUne fois [mis en place](setup.fr.md), personne ne lance zurp-o-matic à la main. Un déploiement du site\nse déroule ainsi :\n\n1. **Un projet change.** Il publie, dépublie ou supprime une release, ou pousse sur `main` une\n   modification d'un fichier du projet que lit le site : ses assets, un fichier de sa racine que lit\n   l'organisation, sa licence, son README, son workflow de signal ou sa CI. Son workflow de signal\n   envoie l'événement `zurp-catalog` au dépôt du site.\n   Le site se déploie aussi à un push sur son propre `main`, quand on le lance à la main, et une fois\n   par jour — la reconstruction quotidienne rattrape un signal perdu.\n2. **Le build lit GitHub** : chaque dépôt public de l'organisation, sa fiche, son affiche, son\n   manuel, sa dernière release et les fichiers attachés à une release que déclare l'organisation. Ce\n   qu'il a lu est consigné dans le snapshot du catalogue.\n3. **Il compare** ce catalogue au snapshot qu'a publié le déploiement précédent.\n4. **Il fait son rapport**, à la fin du build : dans le journal, dans le résumé du job sur GitHub\n   Actions, et dans le fichier du rapport.\n5. **Il publie**, une fois que la porte de publication a vérifié que le catalogue a été lu sur\n   GitHub : le site sur Pages, puis le kit README, le snapshot et le rapport dans le dépôt `.github`\n   de l'organisation — un nouveau commit seulement quand quelque chose a changé.\n\n## Ce que dit le rapport\n\nChaque problème nomme le dépôt, et la release, le fichier ou le champ où il se trouve, avec la raison.\nChacun est aussi une annotation d'avertissement de l'exécution ; GitHub en montre 10 par étape, donc\nau-delà, la dernière compte les autres et renvoie au rapport publié, qui les porte toutes.\n\n- **Écarté** : un projet dont la fiche n'a pas son nom, sa section ou son statut, ou en porte un qui\n  n'est pas un texte, n'est pas publié ; un champ mal formé est écarté de son projet, qui est publié ;\n  un champ que l'organisation attend et que la fiche n'écrit pas est dit manquant, le projet publié\n  sans lui ; un projet sans affiche, ou dont l'affiche est invalide, est publié sans ; une release\n  dont la date ne peut pas être lue est ignorée ; un fichier ou une image d'un manuel qui ne peut pas\n  être publié est écarté ; l'interprétation propre à l'organisation peut écarter une partie d'un\n  projet. Le reste du catalogue est publié.\n- **La fiche, publiée quand même** : un champ que personne n'a déclaré, ignoré ; une section ou un\n  statut hors de la liste de l'organisation, publié tel qu'écrit.\n- **La comparaison avec le dernier déploiement** : un projet qui était publié et qui a disparu, une\n  dernière release plus ancienne que celle publiée avant, ou disparue ; un snapshot publié qui ne peut\n  pas être lu. Au premier déploiement, il n'y a rien à comparer, et le rapport le dit en une ligne.\n- **Les natures** : une fiche qui déclare mal ses natures (une nature inconnue, une listée deux fois,\n  `custom` sans son libellé), et chaque exigence d'une nature qui n'est pas remplie — marquée à part\n  quand le projet est au statut que l'organisation appelle publié. Le contrôle dans la CI du projet\n  dit chacune en avertissement, et le projet est publié quand même.\n- **Les projets face au kit** : un README sans son bloc d'en-tête ou de pied de page, ou avec l'un\n  d'eux retouché, un workflow de signal absent ou différent, une CI sans la ligne du contrôle.\n\n**Le mode strict** (`strict: true` dans `zurp-o-matic.yml`) fait échouer le build, et ne publie rien,\nsur tout ce que ce build a écarté : un projet, un champ d'une fiche mal formé, un champ que\nl'organisation attend et que la fiche n'écrit pas, une affiche absente ou invalide, une release dont\nla date ne peut pas être lue, une partie d'un manuel, une partie que l'interprétation écarte — et sur\nune section ou un statut hors de la liste de l'organisation. Tout le reste — un champ ignoré, la\ncomparaison, les natures, les projets face au kit, les notes de l'interprétation — est seulement\nrapporté, strict ou non. Avec `strict: false`, la valeur par défaut, le site publie ce qu'il trouve.\n\n## Faire le kit README de l'organisation\n\nLe kit, c'est tout ce que le déploiement écrit dans `<org>/.github` : le README de l'organisation, le\nguide des membres, le bloc d'en-tête du README de chaque projet et le bloc de pied de page de tous, le\nworkflow de signal, l'étape de CI du contrôle, l'exemple de fiche et le squelette d'un README.\n\n**Les gabarits du moteur.** Chaque fichier du kit est un gabarit Mustache sans logique, dans\n[`zurp-o-matic/readme-kit/`](https://github.com/zUrp-Embedded/zUrp-O-matic/tree/main/zurp-o-matic/readme-kit) :\n`org-readme.md` (avec son partiel `projects-table.md`), `guide.md`, `product-header.md`,\n`product-footer.md`, `signal-workflow.md`, `member-check.md`, `member-sheet.md` et\n`member-readme.md`. Une organisation qui n'en donne aucun reçoit un kit complet.\n\n**Les remplacer, un par un.** Nommez un dossier du site dans la configuration,\n`files.readmeKitTemplates`, et écrivez-y un gabarit du même nom que l'un de ceux du moteur : il\nremplace celui-là, et celui-là seul — les autres restent ceux du moteur. Un `kit.yml` dans ce dossier\ndonne de courts textes à tous les gabarits. Trois autres fichiers du site, chacun facultatif,\nnourrissent le kit : les textes du site (`files.readmeKitSiteTexts`), les titres des sections\n(`files.readmeKitSections`) et l'accroche du README de l'organisation (`files.readmeKitPitch`).\n\n**Ce que reçoit chaque gabarit.** Le front matter de chaque gabarit du moteur liste sa vue :\nl'organisation, l'URL du site, les produits par section avec chaque champ de leur fiche, les chemins\nque tient un projet, la ligne du contrôle, et ainsi de suite. Chaque vue porte aussi **les natures**\nqu'une fiche peut déclarer, chacune avec les exigences que l'organisation déclare pour elle (les\nnatures du moteur n'exigent rien) — et, pour chacune, l'exigence dite en une phrase, prête à montrer —,\nainsi que le statut que l'organisation appelle publié, auquel une exigence non remplie est marquée à\npart (un avertissement du contrôle quand même). Un guide montre ce qu'exige chaque nature à partir de\nces données, jamais à la main. Dans un gabarit, `{{x}}` est échappé en HTML et `{{{x}}}` est inséré\ntel quel ; deux aides dessinent un badge shields.io et encodent un texte pour une URL. Le workflow de\nsignal et l'étape de CI utilisent les délimiteurs `<% %>`, pour que le `${{ }}` de GitHub reste tel\nqu'écrit.\n\n**La langue.** Le moteur n'en impose aucune : ses gabarits sont en anglais, et un kit dans une autre\nlangue, ce sont les gabarits à traduire, remplacés dans le dossier de l'organisation — il n'y a pas\nd'autre mécanisme. Les deux organisations qui font tourner zurp-o-matic écrivent leur guide des\nmembres en français, donnent à leur README d'organisation, à son tableau et aux blocs d'en-tête et de\npied de page une mise en page qui leur est propre, et gardent le workflow de signal, l'étape de CI,\nl'exemple de fiche et le squelette de README du moteur.\n\n**Ce que vérifie le déploiement.** Le kit s'arrête, n'écrit rien et nomme chaque valeur, gabarit par\ngabarit, quand un gabarit nomme une valeur que sa vue n'a pas — Mustache l'aurait montrée vide. Une\nvaleur légitimement vide est dans la vue comme une valeur vide, et passe. Ensuite, chaque URL du site\nque cite le kit doit être un fichier du site construit (`kit-urls`), sinon le déploiement s'arrête\navant que rien ne soit publié ; une URL qui porte un paramètre à remplir comme `<slug>` est un\nexemple, et elle est laissée de côté.\n\n## Un projet entre au catalogue\n\nCe que fait un projet est dans le guide des membres, `readme-kit/README.md` de `<org>/.github`, écrit\npar le kit à partir de la configuration de l'organisation. En bref, chaque fichier copié une fois :\n\n- **sa fiche**, à partir de l'exemple que publie le kit (`readme-kit/<assets>/<sheet>.example`),\n  remplie : chaque champ dit ce qu'il doit être — un nom, une section ou un statut laissé vide écarte\n  le projet tant qu'il n'est pas rempli, un autre champ obligatoire laissé vide est dit tant qu'il ne\n  l'est pas ; son affiche à côté s'il en a une, et un manuel s'il en veut un ;\n- **son README**, à partir du squelette que publie le kit (`readme-kit/member-readme.md`), avec le\n  bloc d'en-tête du projet et le bloc de pied de page collés tels quels ;\n- **son workflow de signal**, copié tel quel en `.github/workflows/zurp-site.yml` ;\n- **la ligne du contrôle**, l'étape de `readme-kit/member-check.yml` collée dans sa CI : dès lors,\n  chaque exécution de sa CI dit ce que le build du site fera du projet, avant qu'il soit publié.\n",
                 "images": []
               }
             ]
