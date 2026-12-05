@@ -5,7 +5,7 @@
 
 # zUrp Embedded
 
-*Low-tech, DIY, moon-shot embedded systems.*
+*Talent optional. Quitting isn’t.*
 
 ![status](https://img.shields.io/badge/status-work_in_progress-orange)
 ![license](https://img.shields.io/badge/license-GPL--3.0-blue)
