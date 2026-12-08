@@ -149,6 +149,14 @@ adresses :
 - https://zurp-embedded.github.io/brand/placeholders/locked-gear-train.webp (Gear train, infinite torque)
 - https://zurp-embedded.github.io/brand/placeholders/upside-down-rocket.webp (Launch vehicle, inverted)
 - https://zurp-embedded.github.io/brand/placeholders/self-fed-pipe.webp (Coolant loop, fully closed)
+- https://zurp-embedded.github.io/brand/placeholders/insulated-heat-sink.webp (Heat sink, thermally insulated)
+- https://zurp-embedded.github.io/brand/placeholders/shielded-antenna.webp (Antenna, fully shielded)
+- https://zurp-embedded.github.io/brand/placeholders/night-sundial.webp (Sundial, night edition)
+- https://zurp-embedded.github.io/brand/placeholders/rigid-robot-arm.webp (Robotic arm, 0 degrees of freedom)
+- https://zurp-embedded.github.io/brand/placeholders/welded-fuse.webp (Fuse, welded)
+- https://zurp-embedded.github.io/brand/placeholders/double-headed-screw.webp (Screw, double-headed)
+- https://zurp-embedded.github.io/brand/placeholders/one-rung-ladder.webp (Ladder, single-rung)
+- https://zurp-embedded.github.io/brand/placeholders/reversible-connector.webp (Connector, rectangular, final revision)
 
 Pour en poser une dans un dépôt qui n'a pas encore son affiche, et que l'en-tête de son README la
 montre :
