@@ -14,7 +14,7 @@
 # name — required; text.
 name:
 
-# section — required; text: one of `libraries`, `tools`, `future`.
+# section — required; text: one of `libraries`, `tools`, `homologation`, `future`.
 section:
 
 # status — required; text: one of `wip`, `future`, `released`.

@@ -72,7 +72,7 @@ publié, et dit :
 - **une section ou un statut écrit hors du vocabulaire est publié tel qu'écrit**, jamais remplacé
   par une autre valeur : un `status:` qui n'est aucun de
   `wip`, `future`, `released`, une `section:` qui n'est aucune de
-  `libraries`, `tools`, `future`. Le site l'affiche sous son nom, après
+  `libraries`, `tools`, `homologation`, `future`. Le site l'affiche sous son nom, après
   les valeurs connues : une telle section a son étagère sur l'accueil, titrée par sa valeur, après
   celles du catalogue (plusieurs entre elles par leur nom) ; un tel statut est dit par sa valeur
   dans la case STATUS de la page du produit et dans son badge de statut, gris. Le contrôle en CI du
