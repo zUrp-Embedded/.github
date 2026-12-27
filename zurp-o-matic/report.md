@@ -4,7 +4,7 @@ Source: GitHub (zUrp-Embedded, authenticated) — 4 product(s) published, 0 skip
 
 Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 0 notice (nothing left out).
 
-Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json), 3 product(s) — 0 problem(s).
+Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json), 4 product(s) — 0 problem(s).
 
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
