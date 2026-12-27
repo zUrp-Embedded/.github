@@ -835,21 +835,11 @@
       "posterFile": "zurp-o-matic.webp"
     }
   ],
-  "problems": [
-    {
-      "kind": "product-gone",
-      "severity": "unpublished",
-      "repo": "libcoadd",
-      "release": null,
-      "file": null,
-      "field": null,
-      "message": "product libcoadd: published by the last deployment (zUrp-Embedded/.github, zurp-o-matic/snapshot.json), not in this catalog — no member repository holds it any more (removed, renamed, made private, or its sheet deleted)"
-    }
-  ],
+  "problems": [],
   "comparison": {
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",
     "state": "compared",
-    "products": 4
+    "products": 3
   }
 }
