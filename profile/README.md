@@ -49,7 +49,14 @@ Welcome to DIY hell. We build embedded systems with the discipline of a space ag
 
 ### Released ✅
 
-*Soon ©️*
+#### Homologation
+
+<table>
+<tr>
+<td width="112"><a href="https://zurp-embedded.github.io/seedfault/"><img src="https://zurp-embedded.github.io/brand/posters/seedfault.webp" alt="seedfault poster" width="100"></a></td>
+<td><b><a href="https://zurp-embedded.github.io/seedfault/">seedfault</a></b> — An automatic wild strawberry planter, for clearings that deserve better than a beaver. / Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor. <a href="https://github.com/zUrp-Embedded/seedfault"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a><br><sub>Based on Beaver / Castor</sub></td>
+</tr>
+</table>
 
 ---
 

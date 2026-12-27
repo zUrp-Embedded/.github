@@ -213,6 +213,320 @@
       "posterFile": "libcoadd.webp"
     },
     {
+      "slug": "seedfault",
+      "origin": "repository seedfault",
+      "name": "seedfault",
+      "section": "homologation",
+      "status": "released",
+      "kinds": [
+        "software"
+      ],
+      "tagline": {
+        "en": "An automatic wild strawberry planter, for clearings that deserve better than a beaver.",
+        "fr": "Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor."
+      },
+      "slogan": {
+        "en": "Fewer teeth, more strawberries.",
+        "fr": "Moins de dents, plus de fraises."
+      },
+      "category": {
+        "en": "Automatic planter",
+        "fr": "Planteur automatique"
+      },
+      "description": {
+        "en": [
+          "seedfault is an automatic wild strawberry planter. It crosses a clearing, picks a spot, sets one wild strawberry plant, and moves on to the next spot. It never fells a tree to get there.",
+          "This product is fictional. The repository contains no code and no hardware, and no planter exists. The figures on this page are test data, not measurements."
+        ],
+        "fr": [
+          "seedfault est un planteur automatique de fraises des bois. Il traverse une clairière, choisit un emplacement, y pose un plant de fraisier des bois, et passe à l'emplacement suivant. Il n'abat jamais un arbre pour y arriver.",
+          "Ce produit est fictif. Le dépôt ne contient ni code ni matériel, et aucun planteur n'existe. Les chiffres de cette page sont des données de test, pas des mesures."
+        ]
+      },
+      "basedOn": {
+        "en": "Beaver",
+        "fr": "Castor"
+      },
+      "posterAlt": {
+        "en": "Provisional poster: an engineering drawing of a bicycle with square wheels, stamped APPROVED, under the slogan “Trust me, I'm an engineer”.",
+        "fr": "Affiche provisoire : un plan d'ingénieur d'une bicyclette à roues carrées, tamponné APPROVED, sous le slogan « Trust me, I'm an engineer »."
+      },
+      "accent": "#4a6fa5",
+      "measurements": {
+        "en": {
+          "illustrative": true,
+          "conditions": {
+            "machine": "Paper planter (it does not exist), 1 ha test clearing, loamy soil, dry weather",
+            "runs": 3,
+            "statistic": "median",
+            "date": "2026-12-05",
+            "commit": "5eed5ed"
+          },
+          "results": [
+            {
+              "quantity": "Wild strawberry plants set per hour",
+              "value": 240,
+              "unit": "plants/h",
+              "protocol": "BENCHMARKS.md#planting-rate",
+              "reference": {
+                "name": "Beaver reseeding a clearing",
+                "value": 3,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Plants still alive after 30 days",
+              "value": 41,
+              "unit": "%",
+              "protocol": "BENCHMARKS.md#survival",
+              "reference": {
+                "name": "Beaver reseeding a clearing",
+                "value": 88,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Trees felled per hectare planted",
+              "value": 0.2,
+              "unit": "trees/ha",
+              "protocol": "BENCHMARKS.md#trees-felled",
+              "reference": {
+                "name": "Beaver reseeding a clearing",
+                "value": 37,
+                "better": "lower"
+              }
+            },
+            {
+              "quantity": "Strawberries eaten by the operator during calibration",
+              "value": 1.2,
+              "unit": "kg",
+              "protocol": "BENCHMARKS.md#calibration"
+            }
+          ]
+        },
+        "fr": {
+          "illustrative": true,
+          "conditions": {
+            "machine": "Planteur sur le papier (il n'existe pas), clairière d'essai de 1 ha, sol limoneux, temps sec",
+            "runs": 3,
+            "statistic": "médiane",
+            "date": "2026-12-05",
+            "commit": "5eed5ed"
+          },
+          "results": [
+            {
+              "quantity": "Plants de fraisier des bois posés par heure",
+              "value": 240,
+              "unit": "plants/h",
+              "protocol": "BENCHMARKS.md#cadence-de-plantation",
+              "reference": {
+                "name": "Castor qui repeuple une clairière",
+                "value": 3,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Plants encore vivants après 30 jours",
+              "value": 41,
+              "unit": "%",
+              "protocol": "BENCHMARKS.md#survie-des-plants",
+              "reference": {
+                "name": "Castor qui repeuple une clairière",
+                "value": 88,
+                "better": "higher"
+              }
+            },
+            {
+              "quantity": "Arbres abattus par hectare planté",
+              "value": 0.2,
+              "unit": "arbres/ha",
+              "protocol": "BENCHMARKS.md#arbres-abattus",
+              "reference": {
+                "name": "Castor qui repeuple une clairière",
+                "value": 37,
+                "better": "lower"
+              }
+            },
+            {
+              "quantity": "Fraises mangées par l'opérateur pendant le calibrage",
+              "value": 1.2,
+              "unit": "kg",
+              "protocol": "BENCHMARKS.md#calibrage"
+            }
+          ]
+        }
+      },
+      "fileStatus": {
+        "en": [
+          {
+            "state": "done",
+            "text": "The idea — a machine that sets wild strawberry plants in a clearing, one by one."
+          },
+          {
+            "state": "done",
+            "text": "The bench data, the protocol, and the beaver to measure against."
+          },
+          {
+            "state": "done",
+            "text": "The test plot. We replant the same strawberry there each time the method changes."
+          },
+          {
+            "state": "in-progress",
+            "text": "Settling with the beaver who owns the clearing."
+          },
+          {
+            "state": "not-started",
+            "text": "The planter itself — code, hardware, wheels."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "Garden strawberries. Only wild ones."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "The harvest. What grows belongs to the clearing."
+          }
+        ],
+        "fr": [
+          {
+            "state": "done",
+            "text": "L'idée — une machine qui pose des plants de fraisier des bois dans une clairière, un par un."
+          },
+          {
+            "state": "done",
+            "text": "Les données de banc, le protocole, et le castor auquel se mesurer."
+          },
+          {
+            "state": "done",
+            "text": "La parcelle d'essai. Nous y replantons la même fraise chaque fois que la méthode change."
+          },
+          {
+            "state": "in-progress",
+            "text": "L'accord avec le castor à qui appartient la clairière."
+          },
+          {
+            "state": "not-started",
+            "text": "Le planteur lui-même — code, matériel, roues."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "Les fraises de jardin. Seulement celles des bois."
+          },
+          {
+            "state": "out-of-scope",
+            "text": "La récolte. Ce qui pousse appartient à la clairière."
+          }
+        ]
+      },
+      "repo": "https://github.com/zUrp-Embedded/seedfault",
+      "release": {
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-27T13:14:13.000Z"
+      },
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0"
+      },
+      "artifacts": null,
+      "repoFiles": {
+        "LICENSE-HARDWARE": null
+      },
+      "manual": {
+        "tabs": [
+          {
+            "id": "assembly",
+            "files": [
+              {
+                "lang": "en",
+                "file": "9_Assets/manual/assembly.en.md",
+                "markdown": "\nThe planter does not exist. This makes the assembly longer, not harder: we have never seen a part\nfail to fit.\n\n![Exploded view of the planter: a crate of wild strawberry plants, a chassis, a planting arm, wheels in dashed lines and a bell, beside a tree that is not a part](images/planter-exploded.png)\n\n## Parts\n\n1. **Crate of wild strawberry plants**, one. The only part that grows.\n2. **Chassis**, one. Straight on paper, which it has never left.\n3. **Planting arm**, one. The point goes down.\n4. **Wheels**, four. Not started. The drawing asks whether they are round; so do we.\n5. **Bell**, one. It warns the beaver.\n\nThe tree on the drawing is not a part. Do not fell it.\n\n## Assembly\n\n1. Lay the chassis flat, outside the clearing.\n2. Fix the planting arm under the middle of the chassis, point down.\n3. Fit the wheels, two at each end. As they are not started, this step is quick.\n4. Set the crate on the chassis, above the arm, leaves up.\n5. Hang the bell at one end of the chassis, where the beaver will hear it.\n\n## Final check\n\n- The bell rings.\n- No part is left over. If one is, and it is a tree, put it back.\n- The drawing still awaits the beaver's approval. Go through [Setup](setup.en.md) before entering\n  the clearing.\n",
+                "images": [
+                  {
+                    "src": "images/planter-exploded.png",
+                    "target": "9_Assets/manual/images/planter-exploded.png"
+                  }
+                ]
+              },
+              {
+                "lang": "fr",
+                "file": "9_Assets/manual/assembly.fr.md",
+                "markdown": "\nLe planteur n'existe pas. Le montage en est plus long, pas plus difficile : nous n'avons jamais vu\nune pièce refuser de s'emboîter.\n\n![Vue éclatée du planteur : une caisse de plants de fraisier des bois, un châssis, un bras planteur, des roues en pointillés et une cloche, à côté d'un arbre qui n'est pas une pièce](images/planter-exploded.png)\n\n## Pièces\n\n1. **Caisse de plants de fraisier des bois**, une. La seule pièce qui pousse.\n2. **Châssis**, un. Droit sur le papier, qu'il n'a jamais quitté.\n3. **Bras planteur**, un. La pointe va vers le bas.\n4. **Roues**, quatre. Pas commencées. La planche demande si elles sont rondes ; nous aussi.\n5. **Cloche**, une. Elle prévient le castor.\n\nL'arbre de la planche n'est pas une pièce. Ne pas l'abattre.\n\n## Montage\n\n1. Poser le châssis à plat, hors de la clairière.\n2. Fixer le bras planteur sous le milieu du châssis, pointe en bas.\n3. Monter les roues, deux à chaque bout. Comme elles ne sont pas commencées, l'étape est rapide.\n4. Poser la caisse sur le châssis, au-dessus du bras, feuilles en haut.\n5. Accrocher la cloche à un bout du châssis, là où le castor l'entendra.\n\n## Dernière vérification\n\n- La cloche sonne.\n- Il ne reste aucune pièce. S'il en reste une, et que c'est un arbre, la remettre en place.\n- La planche attend encore l'accord du castor. Passer par la [mise en place](setup.fr.md) avant\n  d'entrer dans la clairière.\n",
+                "images": [
+                  {
+                    "src": "images/planter-exploded.png",
+                    "target": "9_Assets/manual/images/planter-exploded.png"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "overview",
+            "files": [
+              {
+                "lang": "en",
+                "file": "9_Assets/manual/overview.en.md",
+                "markdown": "\nseedfault is an automatic wild strawberry planter. It crosses a clearing, picks a spot, sets one\nwild strawberry plant, and moves on to the next spot. It fells no tree on the way.\n\n**It is a fictional product.** There is no code, no hardware and no planter. We wrote the manual\nfirst, so that the planter would have something to live up to.\n\n## What it does\n\n- It sets wild strawberry plants, one per spot.\n- It goes from one edge of the clearing to the other, and around the trees.\n- It rings before it moves, out of regard for the beaver.\n\n## What it does not do\n\n- It does not plant garden strawberries.\n- It does not harvest. What grows belongs to the clearing.\n- It does not replace the beaver, who keeps the lead on plant survival in our test data.\n\n## Where to start\n\n1. [Assembly](assembly.en.md): put together a planter that does not exist.\n2. [Setup](setup.en.md): settle with the beaver who owns the clearing.\n3. [Usage](usage.en.md): taste, plant, weigh.\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "9_Assets/manual/overview.fr.md",
+                "markdown": "\nseedfault est un planteur automatique de fraises des bois. Il traverse une clairière, choisit un\nemplacement, y pose un plant de fraisier des bois, et passe à l'emplacement suivant. Il n'abat pas\nd'arbre en chemin.\n\n**C'est un produit fictif.** Il n'y a ni code, ni matériel, ni planteur. Nous avons écrit le manuel\nd'abord, pour fixer le niveau : au planteur de se montrer à la hauteur.\n\n## Ce qu'il fait\n\n- Il pose des plants de fraisier des bois, un par emplacement.\n- Il va d'une lisière à l'autre de la clairière, en contournant les arbres.\n- Il sonne avant de bouger, par égard pour le castor.\n\n## Ce qu'il ne fait pas\n\n- Il ne plante pas de fraises de jardin.\n- Il ne récolte pas. Ce qui pousse appartient à la clairière.\n- Il ne remplace pas le castor, qui garde l'avantage sur la survie des plants dans nos données de test.\n\n## Par où commencer\n\n1. [Assemblage](assembly.fr.md) : monter un planteur qui n'existe pas.\n2. [Mise en place](setup.fr.md) : s'entendre avec le castor à qui appartient la clairière.\n3. [Utilisation](usage.fr.md) : goûter, planter, peser.\n",
+                "images": []
+              }
+            ]
+          },
+          {
+            "id": "setup",
+            "files": [
+              {
+                "lang": "en",
+                "file": "9_Assets/manual/setup.en.md",
+                "markdown": "\nThe clearing belongs to a beaver. It was there before us, and it works for free. Nothing enters\nuntil we have settled with it: not the planter, not the operator.\n\n## At the edge\n\n1. Stop the planter at the edge of the clearing.\n2. Ring the bell once, then wait. A beaver does not hurry for a bell.\n3. Show the crate of plants first, and the planting arm last.\n4. Read the terms aloud.\n\n## The terms\n\n- We fell no tree. The beaver fells the ones it likes.\n- We ring before each start.\n- Between the planter and a tree, we leave room for one beaver.\n- What grows belongs to the clearing, and the clearing belongs to the beaver.\n\n## Reading the answer\n\n- **The beaver goes back to work**: it agrees. Go on to [Usage](usage.en.md).\n- **The beaver slaps its tail**: it does not agree. Start again from the bell.\n- **The beaver fells a tree across the path**: this is a counter-offer. Go around it.\n\nThe talks are still in progress. Until they end, the planter stays at the edge, which is easy for a\nplanter that does not exist.\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "9_Assets/manual/setup.fr.md",
+                "markdown": "\nLa clairière appartient à un castor. Il était là avant nous, et il travaille gratuitement. Rien n'y\nentre tant que nous ne nous sommes pas entendus avec lui : ni le planteur, ni l'opérateur.\n\n## À la lisière\n\n1. Arrêter le planteur à la lisière de la clairière.\n2. Sonner la cloche une fois, puis attendre. Un castor ne se presse pas pour une cloche.\n3. Montrer la caisse de plants en premier, et le bras planteur en dernier.\n4. Lire les conditions à voix haute.\n\n## Les conditions\n\n- Nous n'abattons aucun arbre. Le castor abat ceux qui lui plaisent.\n- Nous sonnons avant chaque départ.\n- Entre le planteur et un arbre, nous laissons la place d'un castor.\n- Ce qui pousse appartient à la clairière, et la clairière appartient au castor.\n\n## Lire la réponse\n\n- **Le castor retourne au travail** : il est d'accord. Passer à l'[utilisation](usage.fr.md).\n- **Le castor frappe de la queue** : il n'est pas d'accord. Reprendre à la cloche.\n- **Le castor abat un arbre en travers du chemin** : c'est une contre-proposition. La contourner.\n\nLes discussions sont toujours en cours. Tant qu'elles durent, le planteur reste à la lisière, ce qui\nest facile pour un planteur qui n'existe pas.\n",
+                "images": []
+              }
+            ]
+          },
+          {
+            "id": "usage",
+            "files": [
+              {
+                "lang": "en",
+                "file": "9_Assets/manual/usage.en.md",
+                "markdown": "\nThe beaver has agreed and the bell is hung. We calibrate, we plant, we weigh, in that order: a\nplanter that has not been calibrated plants whatever it likes.\n\n## Calibrate\n\nThe planter must tell a wild strawberry from everything else in the clearing. The operator checks\neach case by tasting it.\n\n1. Show the planter something red.\n2. Let it decide whether it is a wild strawberry.\n3. Taste, and tell it whether it was right. Do not taste what you cannot name: the answer is no.\n4. Start again until the planter stops making mistakes, or the operator stops being hungry.\n\n## Plant\n\n1. Ring the bell.\n2. Start from one edge, with a full crate.\n3. Set one plant at each spot. A plant counts when its roots are covered.\n4. Go around the trees, and around the beaver.\n5. Stop at the other edge. What comes up is no longer our business, but we go and look.\n\n## Weigh\n\n1. Weigh the strawberries set aside for the calibration, before and after.\n2. The difference is in the operator. Write it down, even if the operator disputes it.\n\nThe product sheet says 1.2 kg. This is test data, not a measurement: nobody has eaten anything yet,\nand the operator regrets it. The weighing is described in [`BENCHMARKS.md`](../../BENCHMARKS.md#calibration).\n",
+                "images": []
+              },
+              {
+                "lang": "fr",
+                "file": "9_Assets/manual/usage.fr.md",
+                "markdown": "\nLe castor est d'accord et la cloche est accrochée. Nous calibrons, nous plantons, nous pesons, dans\ncet ordre : un planteur qui n'est pas calibré plante ce qui lui plaît.\n\n## Calibrer\n\nLe planteur doit distinguer une fraise des bois de tout le reste de la clairière. L'opérateur\nvérifie chaque cas en le goûtant.\n\n1. Montrer au planteur quelque chose de rouge.\n2. Le laisser décider si c'est une fraise des bois.\n3. Goûter, et lui dire s'il avait raison. Ne pas goûter ce qu'on ne sait pas nommer : la réponse est non.\n4. Recommencer jusqu'à ce que le planteur ne se trompe plus, ou que l'opérateur n'ait plus faim.\n\n## Planter\n\n1. Sonner la cloche.\n2. Partir d'une lisière, avec une caisse pleine.\n3. Poser un plant à chaque emplacement. Un plant compte quand ses racines sont couvertes.\n4. Contourner les arbres, et le castor.\n5. S'arrêter à l'autre lisière. Ce qui lève ne nous regarde plus, mais nous allons voir.\n\n## Peser\n\n1. Peser les fraises mises de côté pour le calibrage, avant et après.\n2. La différence est dans l'opérateur. La noter, même si l'opérateur la conteste.\n\nLa fiche du produit dit 1,2 kg. C'est une donnée de test, pas une mesure : personne n'a encore rien\nmangé, et l'opérateur le regrette. La pesée est décrite dans [`BENCHMARKS.md`](../../BENCHMARKS.md#calibrage).\n",
+                "images": []
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "source": "9_Assets/manual/images/planter-exploded.png",
+            "file": "4a6532557c364e58bb063fb672cbc65a68068c1f5f77a3f5b8d8421c6696404a.png",
+            "size": 181347,
+            "sha256": "4a6532557c364e58bb063fb672cbc65a68068c1f5f77a3f5b8d8421c6696404a",
+            "width": 1600,
+            "height": 1100
+          }
+        ]
+      },
+      "posterPath": "9_Assets/seedfault.webp",
+      "posterFile": "seedfault.webp"
+    },
+    {
       "slug": "starust",
       "origin": "repository starust",
       "name": "starust",
