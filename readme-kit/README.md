@@ -1,7 +1,7 @@
 # Kit README — mode d'emploi
 
 **Date** : 2026-10-03
-**Dernière révision** : 2026-12-05
+**Dernière révision** : 2026-12-27
 **Statut** : généré par `zurp-o-matic/readme-kit.mjs` (dépôt du site) à chaque déploiement — ne pas éditer à la main
 **Référencé par** : `.github/workflows/deploy.yml` du site (job « README de l'org »), `readme-kit/README.md` du site
 
@@ -25,8 +25,9 @@ Le travail est fait par le workflow GitHub Actions `.github/workflows/deploy.yml
 site : construction, déploiement, puis copie du kit ici (job « README de l'org »). Il tourne à chaque
 push sur `main` du site, à chaque signal `zurp-catalog` envoyé par un dépôt
 produit (son workflow de signal : release publiée, dépubliée ou supprimée, ce que le site lit du
-dépôt modifié sur `main` — § 5, « Le workflow de signal »), ou à la main (onglet **Actions** du
-site → « Deploy to GitHub Pages » → **Run workflow**).
+dépôt modifié sur `main` — § 5, « Le workflow de signal »), une fois par jour (ce rebuild quotidien
+rattrape un signal perdu), ou à la main (onglet **Actions** du site → « Deploy to GitHub Pages » →
+**Run workflow**).
 
 ## Démarrer un projet
 
@@ -66,7 +67,8 @@ publié, et dit :
   vide, un texte hors de sa forme, une liste vide, une adresse qui n'est pas `https://`) : le
   produit est publié sans lui ;
 - **un champ que la fiche ne connaît pas est ignoré** (une faute de frappe, un champ d'une autre
-  organisation, un champ que le site déduit) : le produit est publié sans lui ;
+  organisation, un champ que le site déduit) : le produit est publié sans lui. Un champ que le
+  projet veut se demande (« Demander une section, un onglet ou un champ de fiche », ci-dessous) ;
 - **une section ou un statut écrit hors du vocabulaire est publié tel qu'écrit**, jamais remplacé
   par une autre valeur : un `status:` qui n'est aucun de
   `wip`, `future`, `released`, une `section:` qui n'est aucune de
@@ -74,13 +76,40 @@ publié, et dit :
   les valeurs connues : une telle section a son étagère sur l'accueil, titrée par sa valeur, après
   celles du catalogue (plusieurs entre elles par leur nom) ; un tel statut est dit par sa valeur
   dans la case STATUS de la page du produit et dans son badge de statut, gris. Le contrôle en CI du
-  dépôt l'écrit en avertissement, et passe. Une faute de frappe se corrige dans la fiche ; une section ou un statut que le projet veut se demande aux mainteneurs
-  du site, qui l'ajoutent au vocabulaire ou répondent. Une section ou un statut absent, ou qui
-  n'est pas un texte, laisse toujours le projet hors du catalogue.
+  dépôt l'écrit en avertissement, et passe. Une faute de frappe se corrige dans la fiche ; une
+  section que le projet veut se demande aux mainteneurs du site, un statut au responsable de
+  l'organisation (« Demander une section, un onglet ou un champ de fiche », ci-dessous). Une section
+  ou un statut absent, ou qui n'est pas un texte, laisse toujours le projet hors du catalogue.
 
 Chaque cas est nommé, avec son champ, par le rapport du build du site (résumé du job `build` de son
 déploiement, onglet **Actions**) et par le contrôle en CI du dépôt (§ 5, « Le contrôle en CI ») : en
 erreur ce qui laisse le projet hors du catalogue, en avertissement le reste.
+
+## Demander une section, un onglet ou un champ de fiche
+
+Un projet peut avoir besoin d'un élément de forme que le site n'a pas : une section du catalogue, un
+onglet du manuel, un champ de la fiche. Il le demande aux mainteneurs du site, en disant ce que
+l'élément porterait. La règle est la même pour les trois : un élément est admis s'il remplit ces
+quatre conditions.
+
+1. **Il n'existe pas déjà sous un autre nom.** Sinon, la réponse est d'utiliser celui qui existe.
+2. **Son nom est général** : il peut servir à d'autres produits que celui qui le demande.
+3. **Il a ses titres en anglais et en français**, les deux langues du site.
+4. **Sa place est fixée une fois pour toutes**, la même partout.
+
+**Qui répond.** Les mainteneurs du site jugent une demande de forme : ils ajoutent
+l'élément, ou répondent qu'il n'est pas admis. Une demande de fond — un nouveau statut, le rangement
+d'un produit — et la contestation d'une réponse vont au responsable de l'organisation, pas aux
+mainteneurs du site.
+
+**En attendant**, le site ne traite pas les trois de la même façon : une section hors du vocabulaire
+est publiée telle qu'écrite, avec un avertissement, et un champ inconnu est ignoré et signalé
+(« Démarrer un projet », ci-dessus) ; un onglet hors du vocabulaire n'est pas publié, et il est
+signalé (§ 7, « Demander un onglet »).
+
+**Où la norme est écrite.** Dans la configuration du site (`zurp-o-matic.yml`, dans son dépôt) pour
+ce que la machine vérifie, dans ce guide pour le reste. Entre ce guide et un autre document, ce
+guide gagne.
 
 ## 1. README de l'organisation
 
@@ -839,10 +868,9 @@ fait un.
 
 Un dépôt qui a besoin d'une page de manuel que le site n'affiche pas — un onglet absent du
 vocabulaire — ne l'invente pas : il le signale aux mainteneurs du site, en disant
-ce que la page porterait. Les mainteneurs du site ajoutent ce qu'il faut : un onglet entre au
-vocabulaire s'il n'existe pas déjà sous un autre nom, et s'il peut servir à d'autres produits que
-celui qui le demande. L'onglet sert alors à tous les produits, avec le même titre sur toutes les
-pages : le projet écrit son fichier, et le site le publie au build suivant.
+ce que la page porterait. L'onglet est admis, ou non, selon la règle commune (« Demander une
+section, un onglet ou un champ de fiche », avant le § 1). Une fois qu'il est au vocabulaire, le
+projet écrit son fichier, et le site le publie au build suivant.
 
 Tant que l'onglet n'existe pas, son fichier est signalé au build et n'est pas publié : le reste
 du manuel l'est.
@@ -854,7 +882,8 @@ produit, quels fichiers de manuel ont été lus et dans quelle langue, puis chaq
 en nommant le dépôt et le fichier :
 
 - un fichier hors vocabulaire : un `.md` de `9_Assets/manual/` dont le nom n'est pas celui d'un
-  onglet (voir « Demander un onglet ») ;
+  onglet ; un onglet que le projet veut se demande (« Demander une section, un onglet ou un champ de
+  fiche », avant le § 1) ;
 - une image écartée : absente, hors de `9_Assets/`, d'un autre format ou illisible ;
 - un titre de niveau 1 (`# …`) ;
 - un fichier illisible (pas du texte UTF-8).
