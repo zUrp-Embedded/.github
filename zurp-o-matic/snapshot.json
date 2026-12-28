@@ -212,8 +212,8 @@
       },
       "repo": "https://github.com/zUrp-Embedded/seedfault",
       "release": {
-        "tag": "v1.0.0",
-        "publishedAt": "2026-12-27T13:14:13.000Z"
+        "tag": "v1.0.1",
+        "publishedAt": "2026-12-28T13:27:14.000Z"
       },
       "license": {
         "spdx_id": "GPL-3.0",
