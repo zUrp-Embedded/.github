@@ -58,6 +58,6 @@ Welcome to DIY hell. We build embedded systems with the discipline of a space ag
 
 <div align="center">
 
-*zUrp Embedded — a subsidiary of zUrp Industries.*
+*zUrp Embedded — a division of zUrp Industries.*
 
 </div>
