@@ -835,7 +835,17 @@
       "posterFile": "zurp-o-matic.webp"
     }
   ],
-  "problems": [],
+  "problems": [
+    {
+      "kind": "org-notice",
+      "severity": "notice",
+      "repo": "starust",
+      "release": null,
+      "file": null,
+      "field": null,
+      "message": "repository starust: English and French are expected in the sheet and the manual — written once, without a language: field `measurements` — published as written"
+    }
+  ],
   "comparison": {
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",

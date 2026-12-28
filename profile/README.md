@@ -19,7 +19,7 @@
 
 ## 👋 Hi here
 
-Welcome to DIY hell. We build embedded systems with the discipline of a space agency and the headcount of one developer. Low-tech by conviction, over-engineered by principle.
+Welcome to metrology hell. Please take a number. We build embedded systems with the discipline of a space agency and the headcount of one developer. Someone else gets the box.
 
 ## 🚀 Projects
 
