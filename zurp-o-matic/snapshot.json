@@ -329,8 +329,8 @@
       ],
       "docs": "https://github.com/zUrp-Embedded/starust/tree/main/7_Docs",
       "tagline": {
-        "en": "A Rust toolkit for astrophotography, from the camera's raw FITS frame to the linear stack.",
-        "fr": "Une boîte à outils en Rust pour l'astrophotographie, de la brute FITS de la caméra à la pile linéaire."
+        "en": "The last stacking library you'll ever need.",
+        "fr": "La dernière bibliothèque d'empilement dont vous aurez besoin."
       },
       "slogan": {
         "en": "The same result, to the bit.",
