@@ -573,7 +573,9 @@ nomme, avec le dépôt et le champ. Le reste de la fiche est publié.
 Chaque champ de la fiche propre à l'organisation — `tagline`, `slogan`, `category`, `description`,
 `basedOn`, `posterAlt`, et les trois données ci-dessus — s'écrit une fois, ou **une fois par
 langue** : sous le champ, une ligne par langue, son étiquette de langue (`en`, `fr`, `pt-BR`…) puis
-sa valeur. Les champs du moteur (`name`, `section`, `status`, `poster`) s'écrivent une fois.
+sa valeur. Les champs du moteur (`name`, `section`, `status`, `poster`) s'écrivent une fois. Le site
+n'affiche `description` nulle part : il est inutile de l'écrire (une fiche qui l'écrit déjà peut le
+garder).
 
 ```yaml
 tagline:
@@ -608,12 +610,12 @@ category:
   onglet **Actions**) le signale, en un seul avis par produit, qui nomme les champs et les onglets
   concernés et la langue absente. Pour la fiche, l'avis compte :
   - un champ écrit par langue, sans le français ou sans l'anglais ;
-  - `tagline`, `description`, `measurements` et `fileStatus` écrits une seule fois, sans langue.
+  - `tagline`, `measurements` et `fileStatus` écrits une seule fois, sans langue.
 
-  Il ne compte jamais `installCommand`, une commande, ni un champ absent ; `slogan`, `category`,
-  `basedOn` et `posterAlt` peuvent s'écrire une seule fois : un nom ou une blague vaut souvent dans
-  toutes les langues. Une étiquette régionale vaut sa langue (`fr-CA` est du français). **Le contrôle
-  en CI du dépôt ne donne pas cet avis** : seul le rapport du build du site le porte.
+  Il ne compte jamais `installCommand`, une commande, ni `description`, ni un champ absent ; `slogan`,
+  `category`, `basedOn` et `posterAlt` peuvent s'écrire une seule fois : un nom ou une blague vaut
+  souvent dans toutes les langues. Une étiquette régionale vaut sa langue (`fr-CA` est du français).
+  **Le contrôle en CI du dépôt ne donne pas cet avis** : seul le rapport du build du site le porte.
 - **Une langue fautive** (une étiquette qui n'en est pas une) écarte le champ entier, signalé, comme
   un champ mal formé.
 
