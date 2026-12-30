@@ -13,11 +13,3 @@ Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/sna
 | LCARS-fleet | `lcars-fleet` | repository LCARS-fleet | https://github.com/zUrp-Embedded/LCARS-fleet | no release artifact | manual example en/fr, overview en/fr, setup en/fr, usage en/fr |
 | seedfault | `seedfault` | repository seedfault | https://github.com/zUrp-Embedded/seedfault | no release artifact | manual assembly en/fr, overview en/fr, setup en/fr, usage en/fr |
 
-## Members against the README kit
-
-4 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 1 notice(s), nothing left out of the publication.
-
-### Members out of step with the README kit (the product is published)
-
-- repository LCARS-fleet, README.md: no header block — paste readme-kit/repos/lcars-fleet.md of the README kit once, as is
-
