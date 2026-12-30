@@ -852,6 +852,7 @@ tous les produits. Le voici, dans l'ordre de la page ; chaque onglet est un fich
 | onglet | fichier | ce qu'il porte |
 |---|---|---|
 | Overview | `overview.<langue>.md` | la vitrine du produit : ce qu'il est, ce qu'il fait |
+| Example | `example.<langue>.md` | un cas réel, suivi du début à la fin |
 | Assembly | `assembly.<langue>.md` | l'assemblage : souder, imprimer, monter |
 | Setup | `setup.<langue>.md` | la configuration : brancher, installer, régler |
 | Usage | `usage.<langue>.md` | l'utilisation |
@@ -920,7 +921,7 @@ de chacun sont servies.
 
 ### Les ancres
 
-Chaque onglet a son ancre, stable, son nom de fichier sans la langue : `https://zurp-embedded.github.io/<slug>/#overview`, `https://zurp-embedded.github.io/<slug>/#assembly`, `https://zurp-embedded.github.io/<slug>/#setup`, `https://zurp-embedded.github.io/<slug>/#usage`.
+Chaque onglet a son ancre, stable, son nom de fichier sans la langue : `https://zurp-embedded.github.io/<slug>/#overview`, `https://zurp-embedded.github.io/<slug>/#example`, `https://zurp-embedded.github.io/<slug>/#assembly`, `https://zurp-embedded.github.io/<slug>/#setup`, `https://zurp-embedded.github.io/<slug>/#usage`.
 Elle mène à son bloc sur la page du produit et l'affiche, quand le produit écrit cet onglet ; une
 ancre posée dans un bloc (`#conditions`, la phrase des conditions de mesure) affiche ce bloc.
 
