@@ -353,6 +353,7 @@ site déployé.
 |---|---|---|---|
 | starust | [`repos/starust.md`](repos/starust.md) | [zUrp-Embedded/starust](https://github.com/zUrp-Embedded/starust) | https://zurp-embedded.github.io/brand/social/starust.jpg |
 | zurp-o-matic | [`repos/zurp-o-matic.md`](repos/zurp-o-matic.md) | [zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic) | https://zurp-embedded.github.io/brand/social/zurp-o-matic.jpg |
+| LCARS-fleet | [`repos/lcars-fleet.md`](repos/lcars-fleet.md) | [zUrp-Embedded/LCARS-fleet](https://github.com/zUrp-Embedded/LCARS-fleet) | https://zurp-embedded.github.io/brand/social/lcars-fleet.jpg |
 | seedfault | [`repos/seedfault.md`](repos/seedfault.md) | [zUrp-Embedded/seedfault](https://github.com/zUrp-Embedded/seedfault) | https://zurp-embedded.github.io/brand/social/seedfault.jpg |
 
 ## 4. Avatar de l'organisation

@@ -45,6 +45,15 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 
 ### Released ✅
 
+#### Tools
+
+<table>
+<tr>
+<td width="112"><a href="https://zurp-embedded.github.io/lcars-fleet/"><img src="https://zurp-embedded.github.io/brand/posters/lcars-fleet.webp" alt="LCARS-fleet poster" width="100"></a></td>
+<td><b><a href="https://zurp-embedded.github.io/lcars-fleet/">LCARS-fleet</a></b> — Runs Claude Code agents on your machine and checks their work before merging it. / Fait travailler des agents Claude Code sur votre machine, et contrôle leur travail avant de le fusionner. <a href="https://github.com/zUrp-Embedded/LCARS-fleet"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
+</tr>
+</table>
+
 #### Homologation
 
 <table>
