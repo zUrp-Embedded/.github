@@ -791,7 +791,7 @@
               "protocol": "9_Assets/MEASUREMENTS.md#time-to-put-an-organisations-site-online",
               "reference": {
                 "name": "Human without zurp-o-matic",
-                "value": 26280,
+                "value": 4800,
                 "better": "lower"
               }
             }
@@ -813,7 +813,7 @@
               "protocol": "9_Assets/MEASUREMENTS.fr.md#durée-de-mise-en-ligne-du-site-dune-organisation",
               "reference": {
                 "name": "Humain sans zurp-o-matic",
-                "value": 26280,
+                "value": 4800,
                 "better": "lower"
               }
             }
