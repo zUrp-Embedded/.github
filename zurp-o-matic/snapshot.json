@@ -13,14 +13,7 @@
       "kinds": [
         "software"
       ],
-      "tagline": {
-        "en": "Runs Claude Code agents on your machine and checks their work before merging it.",
-        "fr": "Fait travailler des agents Claude Code sur votre machine, et contrôle leur travail avant de le fusionner."
-      },
-      "slogan": {
-        "en": "Firmware-as-a-Service",
-        "fr": "Firmware-as-a-Service"
-      },
+      "tagline": "Firmware-as-a-Service",
       "category": {
         "en": "Coding agent fleet controller",
         "fr": "Contrôleur de flotte d'agents de codage"
@@ -1014,19 +1007,19 @@
   ],
   "problems": [
     {
-      "kind": "comparison-impossible",
+      "kind": "org-notice",
       "severity": "notice",
-      "repo": ".github",
+      "repo": "LCARS-fleet",
       "release": null,
-      "file": "zurp-o-matic/snapshot.json",
+      "file": null,
       "field": null,
-      "message": "the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 14, this engine compares contract 15 only — comparison impossible, nothing compared"
+      "message": "repository LCARS-fleet: English and French are expected in the sheet and the manual — written once, without a language: field `tagline` — published as written"
     }
   ],
   "comparison": {
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",
-    "state": "impossible",
-    "products": null
+    "state": "compared",
+    "products": 4
   }
 }
