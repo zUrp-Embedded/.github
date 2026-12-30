@@ -440,7 +440,8 @@ site déployé.
 
 ## 4. Avatar de l'organisation
 
-L'avatar (le sticker Low-Tech & DIY, dessin complet sur un carré blanc, 480 × 480 px, PNG) est servi par le site à
+L'avatar (le logo de l'organisation, entier : une case de formulaire vide et, hors d'elle à dessein, une coche
+orange, sur fond brun rouille ; 480 × 480 px, PNG) est servi par le site à
 https://zurp-embedded.github.io/brand/avatar.png : enregistre l'image, puis téléverse-la dans les **Settings** de l'organisation
 (https://github.com/organizations/zUrp-Embedded/settings/profile), rubrique **Profile picture** (**Edit → Upload a photo…**). Il est produit
 par le build du site : en ligne une fois le site déployé.
