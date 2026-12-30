@@ -757,7 +757,7 @@
       "origin": "repository zUrp-O-matic",
       "name": "zurp-o-matic",
       "section": "tools",
-      "status": "wip",
+      "status": "released",
       "kinds": [
         "software"
       ],
@@ -882,7 +882,7 @@
           },
           {
             "state": "done",
-            "text": "Two sites on one engine"
+            "text": "Three sites on one engine: zUrp Astronomics, zUrp Embedded, zUrp SoftWorks"
           },
           {
             "state": "done",
@@ -940,7 +940,7 @@
           },
           {
             "state": "done",
-            "text": "Deux sites sur un seul moteur"
+            "text": "Trois sites sur un seul moteur : zUrp Astronomics, zUrp Embedded, zUrp SoftWorks"
           },
           {
             "state": "done",
@@ -954,8 +954,8 @@
       },
       "repo": "https://github.com/zUrp-Embedded/zUrp-O-matic",
       "release": {
-        "tag": "v1.0.0-beta.1",
-        "publishedAt": "2026-12-10T16:57:19.000Z"
+        "tag": "v1.0.0",
+        "publishedAt": "2026-12-30T08:58:07.000Z"
       },
       "license": {
         "spdx_id": "GPL-3.0",
@@ -973,13 +973,13 @@
               {
                 "lang": "en",
                 "file": "9_Assets/manual/overview.en.md",
-                "markdown": "\n## What it is\n\nzurp-o-matic builds the catalog of a GitHub organisation from what each project declares in its own\nrepository, for the organisation's Astro site and its READMEs. Nobody keeps the catalog: a project\njoins it by putting down its sheet, changes it by changing the sheet or publishing a release, and\nleaves it by removing the sheet. The site and the READMEs follow at the next deployment.\n\n## How it works\n\n- **The sheet.** Each project keeps a short YAML sheet in its repository and, if it wants, a poster\n  and a manual. Its fields, its sections, its statuses and what each nature of project requires are\n  those the organisation declares in its configuration, `zurp-o-matic.yml`.\n- **The build reads GitHub.** At each deployment, the engine reads every public repository of the\n  organisation, checks the sheets and hands the catalog to the site, which renders it. Its report\n  says what is published, what is left out and why, and what changed since the previous deployment.\n- **The check upstream.** One line in each project's CI reads its repository with the engine's code,\n  before anything is published: it fails on what would keep the project out, and warns of the rest.\n- **The signal.** A small workflow, copied into each project, tells the site when the project changes.\n- **The README kit.** From the same catalog, the deployment writes the organisation README, the guide\n  of its members and the blocks each project pastes in its own README.\n\nWhat leaves a project out, what is only a warning and what the strict mode changes are in the\norganisation's guide of the members, and in the setup guide (see [Setup](setup.en.md)).\n\n## What it does not do\n\nIt renders nothing: the pages, their layout and their words are the site's. It never writes in a\nproject's repository: it reads, and says what is out of step.\n\n## Two organisations run it\n\n- **zUrp Astronomics** — <https://zurp-astronomics.github.io> — DIY astronomy hardware.\n- **zUrp Embedded** — <https://zurp-embedded.github.io> — the in-house building blocks, zurp-o-matic among them.\n\nThe measurement on this page, documentation kept up to date at 100 % against 0.2 % for a lazy human,\nis a joke of the Bureau of Measures, the theme of zUrp Embedded's site.\n\n[Setup](setup.en.md) to install it, [Usage](usage.en.md) to use it. The source:\n[zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic).\n",
+                "markdown": "\n## What it is\n\nzurp-o-matic builds the catalog of a GitHub organisation from what each project declares in its own\nrepository, for the organisation's Astro site and its READMEs. Nobody keeps the catalog: a project\njoins it by putting down its sheet, changes it by changing the sheet or publishing a release, and\nleaves it by removing the sheet. The site and the READMEs follow at the next deployment.\n\n## How it works\n\n- **The sheet.** Each project keeps a short YAML sheet in its repository and, if it wants, a poster\n  and a manual. Its fields, its sections, its statuses and what each nature of project requires are\n  those the organisation declares in its configuration, `zurp-o-matic.yml`.\n- **The build reads GitHub.** At each deployment, the engine reads every public repository of the\n  organisation, checks the sheets and hands the catalog to the site, which renders it. Its report\n  says what is published, what is left out and why, and what changed since the previous deployment.\n- **The check upstream.** One line in each project's CI reads its repository with the engine's code,\n  before anything is published: it fails on what would keep the project out, and warns of the rest.\n- **The signal.** A small workflow, copied into each project, tells the site when the project changes.\n- **The README kit.** From the same catalog, the deployment writes the organisation README, the guide\n  of its members and the blocks each project pastes in its own README.\n\nWhat leaves a project out, what is only a warning and what the strict mode changes are in the\norganisation's guide of the members, and in the setup guide (see [Setup](setup.en.md)).\n\n## What it does not do\n\nIt renders nothing: the pages, their layout and their words are the site's. It never writes in a\nproject's repository: it reads, and says what is out of step.\n\n## Three organisations run it\n\n- **zUrp Astronomics** — <https://zurp-astronomics.github.io> — DIY astronomy hardware.\n- **zUrp Embedded** — <https://zurp-embedded.github.io> — the in-house building blocks, zurp-o-matic among them.\n- **zUrp SoftWorks** — <https://zurp-softworks.github.io> — professional software for the personal computer.\n\nThe measurement on this page, documentation kept up to date at 100 % against 0.2 % for a lazy human,\nis a joke of the Bureau of Measures, the theme of zUrp Embedded's site.\n\n[Setup](setup.en.md) to install it, [Usage](usage.en.md) to use it. The source:\n[zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic).\n",
                 "images": []
               },
               {
                 "lang": "fr",
                 "file": "9_Assets/manual/overview.fr.md",
-                "markdown": "\n## Ce que c'est\n\nzurp-o-matic tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son\npropre dépôt, pour le site Astro de l'organisation et ses README. Personne ne tient le catalogue : un\nprojet y entre en posant sa fiche, le change en la changeant ou en publiant une release, et en sort\nen la retirant. Le site et les README suivent au déploiement suivant.\n\n## Comment il fonctionne\n\n- **La fiche.** Chaque projet tient dans son dépôt une courte fiche YAML, et, s'il veut, une affiche\n  et un manuel. Ses champs, ses sections, ses statuts et ce qu'exige chaque nature de projet sont\n  ceux que déclare l'organisation dans sa configuration, `zurp-o-matic.yml`.\n- **Le build lit GitHub.** À chaque déploiement, le moteur lit chaque dépôt public de l'organisation,\n  vérifie les fiches et remet le catalogue au site, qui le rend. Son rapport dit ce qui est publié, ce\n  qui est écarté et pourquoi, et ce qui a changé depuis le déploiement précédent.\n- **Le contrôle en amont.** Une ligne dans la CI de chaque projet lit son dépôt avec le code du moteur,\n  avant toute publication : elle échoue sur ce qui écarterait le projet, et avertit du reste.\n- **Le signal.** Un petit workflow, copié dans chaque projet, prévient le site quand le projet change.\n- **Le kit README.** Du même catalogue, le déploiement écrit le README de l'organisation, le guide de\n  ses membres et les blocs que chaque projet colle dans son propre README.\n\nCe qui écarte un projet, ce qui n'est qu'un avertissement et ce que change le mode strict sont dans\nle guide des membres de l'organisation, et dans le guide de mise en place (voir [Setup](setup.fr.md)).\n\n## Ce qu'il ne fait pas\n\nIl ne rend rien : les pages, leur mise en page et leurs mots sont ceux du site. Il n'écrit jamais dans\nle dépôt d'un projet : il lit, et dit ce qui n'est pas en phase.\n\n## Deux organisations le font tourner\n\n- **zUrp Astronomics** — <https://zurp-astronomics.github.io> — du matériel d'astronomie fait maison.\n- **zUrp Embedded** — <https://zurp-embedded.github.io> — les briques maison, dont zurp-o-matic.\n\nLa mesure de cette page, une documentation tenue à jour à 100 % contre 0,2 % pour un humain\nparesseux, est une plaisanterie du Bureau des mesures, le thème du site de zUrp Embedded.\n\n[Setup](setup.fr.md) pour l'installer, [Usage](usage.fr.md) pour s'en servir. La source :\n[zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic).\n",
+                "markdown": "\n## Ce que c'est\n\nzurp-o-matic tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son\npropre dépôt, pour le site Astro de l'organisation et ses README. Personne ne tient le catalogue : un\nprojet y entre en posant sa fiche, le change en la changeant ou en publiant une release, et en sort\nen la retirant. Le site et les README suivent au déploiement suivant.\n\n## Comment il fonctionne\n\n- **La fiche.** Chaque projet tient dans son dépôt une courte fiche YAML, et, s'il veut, une affiche\n  et un manuel. Ses champs, ses sections, ses statuts et ce qu'exige chaque nature de projet sont\n  ceux que déclare l'organisation dans sa configuration, `zurp-o-matic.yml`.\n- **Le build lit GitHub.** À chaque déploiement, le moteur lit chaque dépôt public de l'organisation,\n  vérifie les fiches et remet le catalogue au site, qui le rend. Son rapport dit ce qui est publié, ce\n  qui est écarté et pourquoi, et ce qui a changé depuis le déploiement précédent.\n- **Le contrôle en amont.** Une ligne dans la CI de chaque projet lit son dépôt avec le code du moteur,\n  avant toute publication : elle échoue sur ce qui écarterait le projet, et avertit du reste.\n- **Le signal.** Un petit workflow, copié dans chaque projet, prévient le site quand le projet change.\n- **Le kit README.** Du même catalogue, le déploiement écrit le README de l'organisation, le guide de\n  ses membres et les blocs que chaque projet colle dans son propre README.\n\nCe qui écarte un projet, ce qui n'est qu'un avertissement et ce que change le mode strict sont dans\nle guide des membres de l'organisation, et dans le guide de mise en place (voir [Setup](setup.fr.md)).\n\n## Ce qu'il ne fait pas\n\nIl ne rend rien : les pages, leur mise en page et leurs mots sont ceux du site. Il n'écrit jamais dans\nle dépôt d'un projet : il lit, et dit ce qui n'est pas en phase.\n\n## Trois organisations le font tourner\n\n- **zUrp Astronomics** — <https://zurp-astronomics.github.io> — du matériel d'astronomie fait maison.\n- **zUrp Embedded** — <https://zurp-embedded.github.io> — les briques maison, dont zurp-o-matic.\n- **zUrp SoftWorks** — <https://zurp-softworks.github.io> — des logiciels professionnels pour l'ordinateur personnel.\n\nLa mesure de cette page, une documentation tenue à jour à 100 % contre 0,2 % pour un humain\nparesseux, est une plaisanterie du Bureau des mesures, le thème du site de zUrp Embedded.\n\n[Setup](setup.fr.md) pour l'installer, [Usage](usage.fr.md) pour s'en servir. La source :\n[zUrp-Embedded/zUrp-O-matic](https://github.com/zUrp-Embedded/zUrp-O-matic).\n",
                 "images": []
               }
             ]
@@ -1040,6 +1040,6 @@
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",
     "state": "compared",
-    "products": 3
+    "products": 4
   }
 }

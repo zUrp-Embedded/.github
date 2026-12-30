@@ -34,6 +34,8 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 </tr>
 </table>
 
+### Released ✅
+
 #### Tools
 
 <table>
@@ -41,13 +43,6 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 <td width="112"><a href="https://zurp-embedded.github.io/zurp-o-matic/"><img src="https://zurp-embedded.github.io/brand/posters/zurp-o-matic.webp" alt="zurp-o-matic poster" width="100"></a></td>
 <td><b><a href="https://zurp-embedded.github.io/zurp-o-matic/">zurp-o-matic</a></b> — Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs. / Tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son propre dépôt, pour le site Astro de l'organisation et ses README. <a href="https://github.com/zUrp-Embedded/zUrp-O-matic"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
 </tr>
-</table>
-
-### Released ✅
-
-#### Tools
-
-<table>
 <tr>
 <td width="112"><a href="https://zurp-embedded.github.io/lcars-fleet/"><img src="https://zurp-embedded.github.io/brand/posters/lcars-fleet.webp" alt="LCARS-fleet poster" width="100"></a></td>
 <td><b><a href="https://zurp-embedded.github.io/lcars-fleet/">LCARS-fleet</a></b> — Runs Claude Code agents on your machine and checks their work before merging it. / Fait travailler des agents Claude Code sur votre machine, et contrôle leur travail avant de le fusionner. <a href="https://github.com/zUrp-Embedded/LCARS-fleet"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
