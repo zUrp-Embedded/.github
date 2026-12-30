@@ -587,7 +587,7 @@
               "unit": "s",
               "protocol": "7_Docs/benchmarks.md#time-to-a-pretty-picture",
               "reference": {
-                "name": "un humain face à 37 curseurs et 25 outils : 3 jours d'errance, un disque plein et toujours rien sur Instagram",
+                "name": "un humain devant 37 curseurs et 25 outils : 3 jours d'errance, un disque plein et toujours rien sur Instagram",
                 "value": 259200,
                 "better": "lower"
               }
