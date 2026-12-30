@@ -953,8 +953,8 @@
       },
       "repo": "https://github.com/zUrp-Embedded/zUrp-O-matic",
       "release": {
-        "tag": "v1.0.0",
-        "publishedAt": "2026-12-30T08:58:07.000Z"
+        "tag": "v1.0.1",
+        "publishedAt": "2026-12-30T11:51:00.000Z"
       },
       "license": {
         "spdx_id": "GPL-3.0",
