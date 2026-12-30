@@ -2,9 +2,9 @@
 
 Source: GitHub (zUrp-Embedded, authenticated) — 4 product(s) published, 0 skipped, 0 release(s) ignored, 3 with a manual, 0 manual problem(s), 0 with release artifacts, 0 publishing some, 0 part(s) left out and 1 notice(s) of the organisation.
 
-Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 1 notice (nothing left out).
+Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 2 notice (nothing left out).
 
-Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json), 4 product(s) — 0 problem(s).
+Comparison: impossible with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json) — nothing compared, the reason in the problems.
 
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,10 @@ Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/sna
 ### Notices of the organisation
 
 - repository starust: English and French are expected in the sheet and the manual — written once, without a language: field `measurements` — published as written
+
+### Comparison with the last deployment impossible
+
+- the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 13, this engine compares contract 14 only — comparison impossible, nothing compared
 
 ## Members against the README kit
 

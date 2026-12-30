@@ -1,5 +1,5 @@
 {
-  "contract": 13,
+  "contract": 14,
   "source": "github",
   "org": "zUrp-Embedded",
   "read": "GitHub (zUrp-Embedded, authenticated)",
@@ -192,7 +192,8 @@
         "images": []
       },
       "posterPath": "9_Assets/lcars-fleet.webp",
-      "posterFile": "lcars-fleet.webp"
+      "posterFile": "lcars-fleet.webp",
+      "readmeImagePath": null
     },
     {
       "slug": "seedfault",
@@ -506,7 +507,8 @@
         ]
       },
       "posterPath": "9_Assets/seedfault.webp",
-      "posterFile": "seedfault.webp"
+      "posterFile": "seedfault.webp",
+      "readmeImagePath": null
     },
     {
       "slug": "starust",
@@ -750,7 +752,8 @@
       },
       "manual": null,
       "posterPath": "9_Assets/starust.webp",
-      "posterFile": "starust.webp"
+      "posterFile": "starust.webp",
+      "readmeImagePath": null
     },
     {
       "slug": "zurp-o-matic",
@@ -1022,7 +1025,8 @@
         "images": []
       },
       "posterPath": "9_Assets/zurp-o-matic.webp",
-      "posterFile": "zurp-o-matic.webp"
+      "posterFile": "zurp-o-matic.webp",
+      "readmeImagePath": null
     }
   ],
   "problems": [
@@ -1034,12 +1038,21 @@
       "file": null,
       "field": null,
       "message": "repository starust: English and French are expected in the sheet and the manual — written once, without a language: field `measurements` — published as written"
+    },
+    {
+      "kind": "comparison-impossible",
+      "severity": "notice",
+      "repo": ".github",
+      "release": null,
+      "file": "zurp-o-matic/snapshot.json",
+      "field": null,
+      "message": "the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json): a catalog snapshot of contract 13, this engine compares contract 14 only — comparison impossible, nothing compared"
     }
   ],
   "comparison": {
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",
-    "state": "compared",
-    "products": 4
+    "state": "impossible",
+    "products": null
   }
 }
