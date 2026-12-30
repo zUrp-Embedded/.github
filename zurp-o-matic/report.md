@@ -1,8 +1,8 @@
 ## Catalog of this build
 
-Source: GitHub (zUrp-Embedded, authenticated) — 4 product(s) published, 0 skipped, 0 release(s) ignored, 3 with a manual, 0 manual problem(s), 0 with release artifacts, 0 publishing some, 0 part(s) left out and 1 notice(s) of the organisation.
+Source: GitHub (zUrp-Embedded, authenticated) — 4 product(s) published, 0 skipped, 0 release(s) ignored, 3 with a manual, 0 manual problem(s), 0 with release artifacts, 0 publishing some, 0 part(s) left out and 0 notice(s) of the organisation.
 
-Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 1 notice (nothing left out).
+Problems: 0 unpublished (a product not published), 0 partial (a product published without one of its parts), 0 notice (nothing left out).
 
 Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/snapshot.json), 4 product(s) — 0 problem(s).
 
@@ -12,10 +12,6 @@ Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/sna
 | zurp-o-matic | `zurp-o-matic` | repository zUrp-O-matic | https://github.com/zUrp-Embedded/zUrp-O-matic | no release artifact | manual overview en/fr, setup en/fr, usage en/fr |
 | LCARS-fleet | `lcars-fleet` | repository LCARS-fleet | https://github.com/zUrp-Embedded/LCARS-fleet | no release artifact | manual overview en/fr, setup en/fr, usage en/fr |
 | seedfault | `seedfault` | repository seedfault | https://github.com/zUrp-Embedded/seedfault | no release artifact | manual assembly en/fr, overview en/fr, setup en/fr, usage en/fr |
-
-### Notices of the organisation
-
-- repository starust: English and French are expected in the sheet and the manual — written once, without a language: field `measurements` — published as written
 
 ## Members against the README kit
 

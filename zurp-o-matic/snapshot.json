@@ -550,60 +550,50 @@
       },
       "accent": "#e8641b",
       "measurements": {
-        "conditions": {
-          "machine": "Intel Core i7-7700HQ, 4 cores / 8 threads, laptop, Linux",
-          "runs": 1,
-          "statistic": "Total over the measurement window divided by the frames received; median for the latency",
-          "date": "2026-11-25",
-          "commit": "516779d"
+        "en": {
+          "conditions": {
+            "machine": "Intel Core Ultra 7 265H, NVIDIA RTX PRO 500 Blackwell",
+            "runs": 1,
+            "statistic": "by the stopwatch",
+            "date": "2026-12-30",
+            "commit": "9dd31e638"
+          },
+          "results": [
+            {
+              "quantity": "Time to a pretty picture, ready for Instagram (Pleiades, 2,143 FITS frames)",
+              "value": 38,
+              "unit": "s",
+              "protocol": "7_Docs/benchmarks.md#time-to-a-pretty-picture",
+              "reference": {
+                "name": "a human facing 37 sliders and 25 tools: 3 days adrift, a full disk, still nothing on Instagram",
+                "value": 259200,
+                "better": "lower"
+              }
+            }
+          ]
         },
-        "results": [
-          {
-            "quantity": "Energy per frame at 80 % load (CPU package, net of idle)",
-            "value": 11.47,
-            "unit": "J",
-            "protocol": "7_Docs/benchmarks.md#package-energy-per-frame",
-            "reference": {
-              "name": "ALS (Python, als-app fork)",
-              "value": 14.31,
-              "better": "lower"
+        "fr": {
+          "conditions": {
+            "machine": "Intel Core Ultra 7 265H, NVIDIA RTX PRO 500 Blackwell",
+            "runs": 1,
+            "statistic": "au chrono",
+            "date": "2026-12-30",
+            "commit": "9dd31e638"
+          },
+          "results": [
+            {
+              "quantity": "Temps pour avoir une jolie image, prête pour Instagram (Pléiades, 2 143 FITS)",
+              "value": 38,
+              "unit": "s",
+              "protocol": "7_Docs/benchmarks.md#time-to-a-pretty-picture",
+              "reference": {
+                "name": "un humain face à 37 curseurs et 25 outils : 3 jours d'errance, un disque plein et toujours rien sur Instagram",
+                "value": 259200,
+                "better": "lower"
+              }
             }
-          },
-          {
-            "quantity": "DRAM energy per frame at 80 % load (net of idle)",
-            "value": 0.44,
-            "unit": "J",
-            "protocol": "7_Docs/benchmarks.md#dram-energy-per-frame",
-            "reference": {
-              "name": "ALS (Python, als-app fork)",
-              "value": 0.83,
-              "better": "lower"
-            }
-          },
-          {
-            "quantity": "Frames processed per second at 80 % load",
-            "value": 2.53,
-            "unit": "frames/s",
-            "protocol": "7_Docs/benchmarks.md#frames-per-second",
-            "reference": {
-              "name": "ALS (Python, als-app fork)",
-              "value": 1.56,
-              "better": "higher"
-            }
-          },
-          {
-            "quantity": "Median live latency at 80 % load",
-            "value": 320.2,
-            "unit": "ms",
-            "protocol": "7_Docs/benchmarks.md#median-live-latency"
-          },
-          {
-            "quantity": "Peak memory (RSS) at 80 % load",
-            "value": 664,
-            "unit": "MB",
-            "protocol": "7_Docs/benchmarks.md#peak-memory"
-          }
-        ]
+          ]
+        }
       },
       "fileStatus": {
         "en": [
@@ -1035,17 +1025,7 @@
       "readmeImagePath": null
     }
   ],
-  "problems": [
-    {
-      "kind": "org-notice",
-      "severity": "notice",
-      "repo": "starust",
-      "release": null,
-      "file": null,
-      "field": null,
-      "message": "repository starust: English and French are expected in the sheet and the manual — written once, without a language: field `measurements` — published as written"
-    }
-  ],
+  "problems": [],
   "comparison": {
     "repo": "zUrp-Embedded/.github",
     "file": "zurp-o-matic/snapshot.json",
