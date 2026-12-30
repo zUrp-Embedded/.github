@@ -9,8 +9,8 @@ Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/sna
 | Product | Slug | Origin | Source link | Artifacts | Manual |
 | --- | --- | --- | --- | --- | --- |
 | starust | `starust` | repository starust | https://github.com/zUrp-Embedded/starust | no release artifact | no manual |
-| LCARS-fleet | `lcars-fleet` | repository LCARS-fleet | https://github.com/zUrp-Embedded/LCARS-fleet | no release artifact | manual example en/fr, overview en/fr, setup en/fr, usage en/fr |
 | zurp-o-matic | `zurp-o-matic` | repository zUrp-O-matic | https://github.com/zUrp-Embedded/zUrp-O-matic | no release artifact | manual overview en/fr, setup en/fr, usage en/fr |
+| LCARS-fleet | `lcars-fleet` | repository LCARS-fleet | https://github.com/zUrp-Embedded/LCARS-fleet | no release artifact | manual example en/fr, overview en/fr, setup en/fr, usage en/fr |
 | seedfault | `seedfault` | repository seedfault | https://github.com/zUrp-Embedded/seedfault | no release artifact | manual assembly en/fr, overview en/fr, setup en/fr, usage en/fr |
 
 ## Members against the README kit
