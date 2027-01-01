@@ -29,7 +29,7 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 
 <table>
 <tr>
-<td width="112"><a href="https://zurp-embedded.github.io/starust/"><img src="https://zurp-embedded.github.io/brand/posters/starust.webp" alt="starust poster" width="100"></a></td>
+<td width="112"><a href="https://zurp-embedded.github.io/starust/"><img src="https://zurp-embedded.github.io/brand/icons/starust.webp" alt="starust" width="100"></a></td>
 <td><b><a href="https://zurp-embedded.github.io/starust/">starust</a></b> — The last stacking library you'll ever need. / La dernière bibliothèque d'empilement dont vous aurez besoin. <a href="https://github.com/zUrp-Embedded/starust"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
 </tr>
 </table>

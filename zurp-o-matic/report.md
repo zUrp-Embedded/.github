@@ -17,3 +17,12 @@ Comparison: with the snapshot published (zUrp-Embedded/.github, zurp-o-matic/sna
 
 - repository LCARS-fleet: English and French are expected in the sheet and the manual — written once, without a language: field `tagline` — published as written
 
+## Members against the README kit
+
+4 member(s) checked against the README kit — the header and the footer blocks of their README.md, their signal workflow against readme-kit/zurp-site.yml, and their CI for the line of the check of readme-kit/member-check.yml: 2 notice(s), nothing left out of the publication.
+
+### Members out of step with the README kit (the product is published)
+
+- repository starust, README.md: no header block — paste readme-kit/repos/starust.md of the README kit once, as is
+- repository starust, README.md: no footer block — paste readme-kit/footer.md of the README kit once, as is
+
