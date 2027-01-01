@@ -59,6 +59,9 @@ category:
 # accent — optional; text: a #rrggbb colour — it matches the regular expression `^#[0-9a-fA-F]{6}$`.
 # accent:
 
+# icon — optional; text: the path, inside 9_Assets/ (no leading /, no ..), of a PNG, JPEG, WebP or AVIF file, written once, without a language — it matches the regular expression `^(?!(?:.*/)?\.{0,2}(?:/|$)).+\.(?:[pP][nN][gG]|[jJ][pP][eE]?[gG]|[wW][eE][bB][pP]|[aA][vV][iI][fF])$`.
+# icon:
+
 # measurements — optional; opaque: any YAML value, of the form the documentation of zUrp-Embedded gives.
 # measurements:
 
