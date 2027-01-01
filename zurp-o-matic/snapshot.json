@@ -35,6 +35,7 @@
         "fr": "Plan d'ingénieur d'un vélo à roues carrées, tamponné APPROVED, avec le slogan « Trust me, I'm an engineer »."
       },
       "accent": "#e8641b",
+      "icon": "icon.png",
       "measurements": {
         "en": {
           "conditions": {

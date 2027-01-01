@@ -44,7 +44,7 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 <td><b><a href="https://zurp-embedded.github.io/zurp-o-matic/">zurp-o-matic</a></b> — Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs. / Tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son propre dépôt, pour le site Astro de l'organisation et ses README. <a href="https://github.com/zUrp-Embedded/zUrp-O-matic"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
 </tr>
 <tr>
-<td width="112"><a href="https://zurp-embedded.github.io/lcars-fleet/"><img src="https://zurp-embedded.github.io/brand/posters/lcars-fleet.webp" alt="LCARS-fleet poster" width="100"></a></td>
+<td width="112"><a href="https://zurp-embedded.github.io/lcars-fleet/"><img src="https://zurp-embedded.github.io/brand/icons/lcars-fleet.webp" alt="LCARS-fleet" width="100"></a></td>
 <td><b><a href="https://zurp-embedded.github.io/lcars-fleet/">LCARS-fleet</a></b> — Firmware-as-a-Service <a href="https://github.com/zUrp-Embedded/LCARS-fleet"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
 </tr>
 </table>
