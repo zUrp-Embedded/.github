@@ -248,6 +248,7 @@
         "fr": "Affiche provisoire : un plan d'ingénieur de trois engrenages engrenés en triangle, donc bloqués, tamponné APPROVED, sous le slogan « Trust me, I'm an engineer »."
       },
       "accent": "#4a6fa5",
+      "icon": "seedfault-icon.webp",
       "measurements": {
         "en": {
           "illustrative": false,
