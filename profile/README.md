@@ -29,8 +29,8 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 
 <table>
 <tr>
-<td width="112"><a href="https://zurp-embedded.github.io/starust/"><img src="https://zurp-embedded.github.io/brand/icons/starust.webp" alt="starust" width="100"></a></td>
-<td><b><a href="https://zurp-embedded.github.io/starust/">starust</a></b> — The last stacking library you'll ever need. / La dernière bibliothèque d'empilement dont vous aurez besoin. <a href="https://github.com/zUrp-Embedded/starust"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
+<td width="112"><a href="https://github.com/zUrp-Embedded/starust"><img src="https://zurp-embedded.github.io/brand/icons/starust.webp" alt="starust" width="100"></a></td>
+<td><b><a href="https://github.com/zUrp-Embedded/starust">starust</a></b> — The last stacking library you'll ever need. / La dernière bibliothèque d'empilement dont vous aurez besoin. <a href="https://zurp-embedded.github.io/starust/"><img src="https://img.shields.io/badge/-Website-181717" alt="Website"></a></td>
 </tr>
 </table>
 
@@ -40,12 +40,12 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 
 <table>
 <tr>
-<td width="112"><a href="https://zurp-embedded.github.io/zurp-o-matic/"><img src="https://zurp-embedded.github.io/brand/posters/zurp-o-matic.webp" alt="zurp-o-matic poster" width="100"></a></td>
-<td><b><a href="https://zurp-embedded.github.io/zurp-o-matic/">zurp-o-matic</a></b> — Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs. / Tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son propre dépôt, pour le site Astro de l'organisation et ses README. <a href="https://github.com/zUrp-Embedded/zUrp-O-matic"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
+<td width="112"><a href="https://github.com/zUrp-Embedded/zUrp-O-matic"><img src="https://zurp-embedded.github.io/brand/posters/zurp-o-matic.webp" alt="zurp-o-matic poster" width="100"></a></td>
+<td><b><a href="https://github.com/zUrp-Embedded/zUrp-O-matic">zurp-o-matic</a></b> — Builds a GitHub organisation's catalog from what each project declares in its own repository, for the organisation's Astro site and its READMEs. / Tire le catalogue d'une organisation GitHub de ce que chaque projet déclare dans son propre dépôt, pour le site Astro de l'organisation et ses README. <a href="https://zurp-embedded.github.io/zurp-o-matic/"><img src="https://img.shields.io/badge/-Website-181717" alt="Website"></a></td>
 </tr>
 <tr>
-<td width="112"><a href="https://zurp-embedded.github.io/lcars-fleet/"><img src="https://zurp-embedded.github.io/brand/icons/lcars-fleet.webp" alt="LCARS-fleet" width="100"></a></td>
-<td><b><a href="https://zurp-embedded.github.io/lcars-fleet/">LCARS-fleet</a></b> — Firmware-as-a-Service <a href="https://github.com/zUrp-Embedded/LCARS-fleet"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a></td>
+<td width="112"><a href="https://github.com/zUrp-Embedded/LCARS-fleet"><img src="https://zurp-embedded.github.io/brand/icons/lcars-fleet.webp" alt="LCARS-fleet" width="100"></a></td>
+<td><b><a href="https://github.com/zUrp-Embedded/LCARS-fleet">LCARS-fleet</a></b> — Firmware-as-a-Service <a href="https://zurp-embedded.github.io/lcars-fleet/"><img src="https://img.shields.io/badge/-Website-181717" alt="Website"></a></td>
 </tr>
 </table>
 
@@ -53,8 +53,8 @@ Welcome to metrology hell. Please take a number. We build embedded systems with 
 
 <table>
 <tr>
-<td width="112"><a href="https://zurp-embedded.github.io/seedfault/"><img src="https://zurp-embedded.github.io/brand/posters/seedfault.webp" alt="seedfault poster" width="100"></a></td>
-<td><b><a href="https://zurp-embedded.github.io/seedfault/">seedfault</a></b> — An automatic wild strawberry planter, for clearings that deserve better than a beaver. / Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor. <a href="https://github.com/zUrp-Embedded/seedfault"><img src="https://img.shields.io/badge/-GitHub-181717?logo=github" alt="GitHub repository"></a><br><sub>Based on Beaver / Castor</sub></td>
+<td width="112"><a href="https://github.com/zUrp-Embedded/seedfault"><img src="https://zurp-embedded.github.io/brand/posters/seedfault.webp" alt="seedfault poster" width="100"></a></td>
+<td><b><a href="https://github.com/zUrp-Embedded/seedfault">seedfault</a></b> — An automatic wild strawberry planter, for clearings that deserve better than a beaver. / Un planteur automatique de fraises des bois, pour les clairières qui méritent mieux qu'un castor. <a href="https://zurp-embedded.github.io/seedfault/"><img src="https://img.shields.io/badge/-Website-181717" alt="Website"></a><br><sub>Based on Beaver / Castor</sub></td>
 </tr>
 </table>
 

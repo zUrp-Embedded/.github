@@ -1,7 +1,7 @@
 # Kit README — mode d'emploi
 
 **Date** : 2026-10-03
-**Dernière révision** : 2027-01-01
+**Dernière révision** : 2027-01-02
 **Statut** : généré par `zurp-o-matic/readme-kit.mjs` (dépôt du site) à chaque déploiement — ne pas éditer à la main
 **Référencé par** : `.github/workflows/deploy.yml` du site (job « README de l'org »), `readme-kit/README.md` du site
 
@@ -130,10 +130,10 @@ jeton : expiré, pas encore approuvé par l'organisation, ou branche protégée 
 site, lui, est déjà déployé à ce moment-là.
 
 **Où mènent les liens.** Dans la liste des projets, la miniature (l'icône que nomme la fiche, sinon
-l'affiche : § 2, « L'icône, facultative ») et le nom mènent tous deux à la page du produit sur le site
-(`https://zurp-embedded.github.io/<produit>/`). Le petit badge **GitHub** placé en fin de ligne (après
-l'accroche, quand le produit en a une), et lui seul, mène au dépôt du produit. Dans une section, le produit dont la release
-est la plus récente vient en tête ; les produits sans release suivent, par ordre alphabétique.
+l'affiche : § 2, « L'icône, facultative ») et le nom mènent tous deux au dépôt du produit. Le petit
+badge **Website** placé en fin de ligne (après l'accroche, quand le produit en a une), et lui seul,
+mène à la page du produit sur le site (`https://zurp-embedded.github.io/<produit>/`). Dans une section, le produit dont la
+release est la plus récente vient en tête ; les produits sans release suivent, par ordre alphabétique.
 
 ## 2. En-tête et pied de page de README de chaque produit
 
